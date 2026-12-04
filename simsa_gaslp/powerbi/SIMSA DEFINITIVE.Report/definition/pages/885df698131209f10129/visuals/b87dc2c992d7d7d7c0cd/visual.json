@@ -1,0 +1,74 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "name": "b87dc2c992d7d7d7c0cd",
+  "position": {
+    "x": 655.09981851179668,
+    "y": 125.44464609800363,
+    "z": 3,
+    "height": 113.82940108892922,
+    "width": 290.38112522686026,
+    "tabOrder": 3
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_municipio"
+                    }
+                  },
+                  "Property": "Volumen total (ton)"
+                }
+              },
+              "queryRef": "dim_municipio.Volumen total (ton)",
+              "nativeQueryRef": "Volumen total (ton)"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "dim_municipio"
+                  }
+                },
+                "Property": "Volumen total (ton)"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "f7ba6b1ee9ffa2b2b98c",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_municipio"
+              }
+            },
+            "Property": "Volumen total (ton)"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

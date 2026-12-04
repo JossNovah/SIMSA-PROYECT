@@ -1,0 +1,283 @@
+﻿id_tramite,fecha_admon_tramite,tipo_permiso,tipo_solicitud,tipo_solicitud_modificacion,razon_social,numero_permiso,sin_numero_permiso,solicitudes_identicas
+1,2022-07-13,Almacenamiento,Tarifas,Revisión Quinquenal,"Almacenamientos Subterráneos del Sureste, S.A. de C.V.",G/355/LPA/2015,0,1
+2,2023-08-16,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Sonigas, S.A. de C.V.",S/P,1,1
+3,2023-12-11,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Grupo Energético Dino, S.A.P.I. de C.V.",S/P,1,1
+4,2024-03-14,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Intergas del Norte, S.A. de C.V.",S/P,1,1
+5,2024-04-16,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Combustibles Energeticos Alianza, S. de R.L. de C.V.",S/P,1,1
+6,2024-05-15,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Optigas Carburacion, S.A. de C.V.",S/P,1,1
+7,2024-05-22,Almacenamiento,Modificación,Modificación por cambio de control en la estructura,"Terminal Marítima Gas Tomza, S.A. de C.V.",G/029/LPA/2010,0,1
+8,2024-06-06,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Guval Gas, S.A. de C.V.",S/P,1,1
+9,2024-06-11,Expendio,Modificación,Modificación por cambio de control en la estructura,"Gas Comercial de Nuevo Casas Grandes, S.A. de C.V.",LP/16855/EXP/ES/2016,0,1
+10,2024-06-11,Expendio,Modificación,Modificación por cambio de control en la estructura,"Gas Comercial de Nuevo Casas Grandes, S.A. de C.V.",LP/16863/EXP/ES/2016,0,1
+11,2024-06-11,Expendio,Modificación,Modificación por cambio de control en la estructura,"Gas Vulcano, S.A. de C.V.",LP/16253/EXP/ES/2016,0,1
+12,2024-06-12,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Combustibles y Gases de Zacatecas, S.A. de C.V.",S/P,1,2
+13,2024-06-25,Distribución,Modificación,Modificación por cambio de control en la estructura,"Gas Tomza de Veracruz, S.A. de C.V.",LP/14805/DIST/PLA/2016,0,1
+14,2024-06-25,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Guval Gas, S.A. de C.V.",S/P,1,1
+15,2024-07-01,Expendio,Modificación,Modificación por cambio de control en la estructura,"Gas y Servicio, S.A. de C.V.",LP/16826/EXP/ES/2016,0,1
+16,2024-07-01,Expendio,Modificación,Modificación por cambio de control en la estructura,"Hidrogas de Chihuahua, S.A. de C.V.",LP/15710/EXP/ES/2016,0,1
+17,2024-07-01,Expendio,Modificación,Modificación por cambio de control en la estructura,"Hidrogas de Chihuahua, S.A. de C.V.",LP/16480/EXP/ES/2016,0,1
+18,2024-07-02,Distribución,Otorgamiento,Solicitud de Permiso de Distribución de Gas Licuado de Petróleo mediante Planta de Distribución,"Gas Licuado de Sabinas, S.A. de C.V.",S/P,1,1
+19,2024-07-02,Expendio,Modificación,Modificación por cambio de control en la estructura,"Gas Zaragoza En Ojinaga, S.A. de C.V.",LP/16799/EXP/ES/2016,0,1
+20,2024-07-02,Expendio,Modificación,Modificación por cambio de control en la estructura,"Hidrogas de Chihuahua, S.A. de C.V.",LP/16487/EXP/ES/2016,0,1
+21,2024-07-02,Expendio,Modificación,Modificación por cambio de control en la estructura,"Hidrogas de Chihuahua, S.A. de C.V.",LP/16836/EXP/ES/2016,0,1
+22,2024-07-02,Expendio,Modificación,Modificación por cambio de control en la estructura,"Hidrogas de Chihuahua, S.A. de C.V.",LP/17033/EXP/ES/2016,0,1
+23,2024-07-02,Expendio,Modificación,Modificación por cambio de control en la estructura,"Hidrogas de Chihuahua, S.A. de C.V.",LP/17139/EXP/ES/2016,0,1
+24,2024-07-02,Expendio,Modificación,Modificación por cambio de control en la estructura,"Hidrogas de Chihuahua, S.A. de C.V.",LP/17253/EXP/ES/2016,0,1
+25,2024-07-02,Expendio,Modificación,Modificación por cambio de control en la estructura,"Hidrogas de Chihuahua, S.A. de C.V.",LP/17255/EXP/ES/2016,0,1
+26,2024-07-02,Expendio,Modificación,Modificación por cambio de control en la estructura,"Hidrogas de Chihuahua, S.A. de C.V.",LP/17266/EXP/ES/2016,0,1
+27,2024-07-02,Expendio,Modificación,Modificación por cambio de control en la estructura,"Holbox Gas, S.A. de C.V.",LP/17717/EXP/ES/2016,0,1
+28,2024-07-02,Expendio,Modificación,Modificación por cambio de control en la estructura,"Uni-Gas, S.A. de C.V.",LP/17085/EXP/ES/2016,0,1
+29,2024-07-02,Expendio,Modificación,Modificación por cambio de control en la estructura,"Uni-Gas, S.A. de C.V.",LP/17151/EXP/ES/2016,0,1
+30,2024-07-02,Expendio,Modificación,Modificación por cambio de control en la estructura,"Uni-Gas, S.A. de C.V.",LP/23163/EXP/ES/2020,0,1
+31,2024-07-04,Expendio,Modificación,Modificación por cambio de control en la estructura,"Gas Butep, S.A. de C.V.",LP/22106/EXP/ES/2019,0,1
+32,2024-07-04,Expendio,Modificación,Modificación por cambio de control en la estructura,"Gas Vehicular Silza, S.A. de C.V.",LP/17023/EXP/ES/2016,0,1
+33,2024-07-05,Almacenamiento,Tarifas,Revisión Quinquenal,"Termi-Centro, S.A. de C.V.",G/354/LPA/2015,0,1
+34,2024-07-10,Distribución,Otorgamiento,Solicitud de Permiso de Distribución de Gas Licuado de Petróleo mediante Planta de Distribución,"Gasta Gas, S.A. de C.V.",S/P,1,1
+35,2024-07-11,Transporte,Otorgamiento,Solicitud de Permiso de Transporte de Gas Licuado de Petróleo por medios distintos a ductos,"Soluciones Soltrack, S.A. de C.V.",S/P,1,1
+36,2024-07-16,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Gas Express Nieto, S.A. de C.V.",S/P,1,1
+37,2024-07-16,Expendio,Modificación,Modificación por cesión,"Sonigas, S.A. de C.V.",LP/16779/EXP/ES/2016,0,1
+38,2024-07-16,Expendio,Modificación,Modificación por cesión,"Sonigas, S.A. de C.V.",LP/20089/EXP/ES/2017,0,1
+39,2024-07-17,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Gas Agra, S.A. de C.V.",S/P,1,1
+40,2024-07-17,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Regio Gas Central, S.A. de C.V.",S/P,1,1
+41,2024-07-17,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Sonigas, S.A. de C.V.",S/P,1,1
+42,2024-07-18,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Bienes Derivados del Sureste, S.A. de C. V",S/P,1,1
+43,2024-07-18,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Comercializadora y Distribuidora de Gas Supra, S.A.S. de C.V.",S/P,1,1
+44,2024-07-18,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Gas Express Nieto de México, S.A. de C.V.",S/P,1,1
+45,2024-07-18,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Gas Fugas, S.A. de C.V.",S/P,1,1
+46,2024-07-18,Expendio,Modificación,Modificación por cambio de control en la estructura,"Uni-Gas, S.A. de C.V.",LP/16903/EXP/ES/2016,0,1
+47,2024-07-30,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Gas Express Nieto de México, S.A. de C.V.",S/P,1,1
+48,2024-07-31,Distribución,Modificación,Modificación por cambio de control en la estructura,"Gas Butep, S.A. de C.V.",LP/14678/DIST/PLA/2016,0,1
+49,2024-07-31,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Gas Express Nieto, S.A. de C.V.",S/P,1,3
+50,2024-07-31,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Gas Sultana, S.A.",S/P,1,1
+51,2024-07-31,Transporte,Otorgamiento,Solicitud de Permiso de Transporte de Gas Licuado de Petróleo por medios distintos a ductos,"Gas Urban, S.A. de C.V.",S/P,1,1
+52,2024-07-31,Distribución,Modificación,Modificación por cambio de control en la estructura,"Mameme Gas, S.A. de C.V.",LP/20271/DIST/PLA/2017,0,1
+53,2024-07-31,Transporte,Otorgamiento,Solicitud de Permiso de Transporte de Gas Licuado de Petróleo por medios distintos a ductos,"Petro Oviedo, S.A. de C.V.",S/P,1,1
+54,2024-07-31,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Regio Gas, S.A. de C.V.",S/P,1,1
+55,2024-08-01,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"ECO-Eficientes en Gas L.P., S.A. de C.V.",S/P,1,1
+56,2024-08-01,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,Julio César Jaimes López,S/P,1,1
+57,2024-08-01,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Regio Gas Central, S.A. de C.V.",S/P,1,1
+58,2024-08-01,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Regio Gas, S.A. de C.V.",S/P,1,1
+59,2024-08-13,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Combustibles y Gases de Tepeji, S.A. de C.V.",S/P,1,1
+60,2024-08-13,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Distribuidora de Gas San Marcos, S.A. de C.V.",S/P,1,1
+61,2024-08-13,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"ECO-Eficientes en Gas L.P., S.A. de C.V.",S/P,1,1
+62,2024-08-13,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Gas Ocho Leones, S.A. de C.V.",S/P,1,1
+63,2024-08-13,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Gas Sultana, S.A.",S/P,1,1
+64,2024-08-13,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Regio Gas Central, S.A. de C.V.",S/P,1,1
+65,2024-08-13,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Servi Gas del Guadiana, S.A. de C.V.",S/P,1,2
+66,2024-08-14,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Distribuidora de Gas San Marcos, S.A. de C.V.",S/P,1,1
+67,2024-08-14,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,Guillermo Romero Carmona,S/P,1,1
+68,2024-08-15,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Gas del Atlántico, S.A. de C.V.",S/P,1,1
+69,2024-08-15,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,Lázaro López Vázquez,S/P,1,1
+70,2024-08-21,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Estaciones de Servicio de GLP Logas, S.A. de C.V.",S/P,1,1
+71,2024-08-21,Comercialización,Otorgamiento,Solicitud de Permiso de Comercialización de Gas Licuado de Petróleo,"Ovisal Comercializadora, S. de R.L.",S/P,1,1
+72,2024-08-22,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Distribuidora de Gas San Juan, S.A. de C.V.",S/P,1,1
+73,2024-08-22,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Gas de Veracruz Mabarak, S.A. de C.V.",S/P,1,1
+74,2024-08-22,Distribución,Otorgamiento,Solicitud de Permiso de Distribución de Gas Licuado de Petróleo mediante Planta de Distribución,"Servicio Leyva, S. A de C.V.",S/P,1,1
+75,2024-08-28,Distribución,Modificación,Modificación por cesión,Ethan Uriel Serrano Moctezuma,LP/20425/DIST/PLA/2017,0,1
+76,2024-08-29,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Regio Gas, S.A. de C.V.",S/P,1,1
+77,2024-09-03,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Comercializadora y Servicios en Gas L.P. Segas, S.A. de C.V.",S/P,1,1
+78,2024-09-03,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Gas del Atlántico, S.A. de C.V.",S/P,1,1
+79,2024-09-03,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Rivera Gas, S.A. de C.V.",S/P,1,1
+80,2024-09-04,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,Alfredo Noe de la Torre Guerrero,S/P,1,1
+81,2024-09-04,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Coragas, S.A. de C.V.",S/P,1,1
+82,2024-09-04,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Gas Global Corporativo, S.A. de C.V.",S/P,1,1
+83,2024-09-10,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,Benjamin Bravo Gonzalez,S/P,1,1
+84,2024-09-10,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Combustibles y Gases de Tepeji, S.A. de C.V.",S/P,1,1
+85,2024-09-11,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Combugas del Valle de México, S.A. de C.V.",S/P,1,1
+86,2024-09-11,Expendio,Modificación,Modificación por cesión,"Es Blue Propane, S.A. de C.V.",LP/19536/EXP/ES/2016,0,1
+87,2024-09-11,Expendio,Modificación,Modificación por cesión,"Es Blue Propane, S.A. de C.V.",LP/19537/EXP/ES/2016,0,1
+88,2024-09-11,Expendio,Modificación,Modificación por cesión,"Es Blue Propane, S.A. de C.V.",LP/19538/EXP/ES/2016,0,1
+89,2024-09-11,Expendio,Modificación,Modificación por cesión,"Es Blue Propane, S.A. de C.V.",LP/19767/EXP/ES/2016,0,1
+90,2024-09-11,Expendio,Modificación,Modificación por cesión,"Es Blue Propane, S.A. de C.V.",LP/19830/EXP/ES/2016,0,1
+91,2024-09-11,Transporte,Otorgamiento,Solicitud de Permiso de Transporte de Gas Licuado de Petróleo por medios distintos a ductos,"Petreos de Metepec, Hidalgo, S.A. de C.V.",S/P,1,1
+92,2024-09-12,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Control Gas Kala, S.A. de C.V.",S/P,1,1
+93,2024-09-18,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Total Hidrocarburos del Centro Alh Energy, S.A. de C.V.",S/P,1,1
+94,2024-09-19,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Gas del Papaloapan, S.A. de C.V.",S/P,1,1
+95,2024-09-23,Transporte,Otorgamiento,Solicitud de Permiso de Transporte de Gas Licuado de Petróleo por medios distintos a ductos,Auto Líneas Armex S.A. de C.V.,S/P,1,1
+96,2024-09-23,Transporte,Otorgamiento,Solicitud de Permiso de Transporte de Gas Licuado de Petróleo por medios distintos a ductos,Rafagas Logistica S.A. de C.V.,S/P,1,1
+97,2024-09-30,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,Abigail Peña Monroy,S/P,1,1
+98,2024-09-30,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Gas del Atlántico, S.A. de C.V.",S/P,1,2
+99,2024-10-03,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,Didiere Armando Aparicio Sánchez,S/P,1,1
+100,2024-10-03,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Gas del Atlántico, S.A. de C.V.",S/P,1,1
+101,2024-10-03,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Regio Gas Central, S.A. de C.V.",S/P,1,1
+102,2024-10-08,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Combustibles y Gases de Torreón, S.A. de C.V.",S/P,1,1
+103,2024-10-08,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Grupo Energético los Robles, S.A.P.I.",S/P,1,1
+104,2024-10-08,Distribución,Otorgamiento,Solicitud de Permiso de Distribución de Gas Licuado de Petróleo por medio de auto-tanques,"Propano del Golfo, S.A. de C.V.",S/P,1,1
+105,2024-10-08,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Transportadora Iamsa, S.A. de C.V.",S/P,1,1
+106,2024-10-09,Distribución,Otorgamiento,Solicitud de Permiso de Distribución de Gas Licuado de Petróleo por medio de auto-tanques,"Gasera Dolores de Tlaxcala, S.A. de C.V.",S/P,1,1
+107,2024-10-09,Distribución,Otorgamiento,Solicitud de Permiso de Distribución de Gas Licuado de Petróleo por medio de Vehículos de Reparto,"Propano de la Costa, S.A. de C.V.",S/P,1,1
+108,2024-10-09,Distribución,Otorgamiento,Solicitud de Permiso de Distribución de Gas Licuado de Petróleo por medio de auto-tanques,"Propano del Istmo, S.A. de C.V.",S/P,1,1
+109,2024-10-09,Distribución,Otorgamiento,Solicitud de Permiso de Distribución de Gas Licuado de Petróleo por medio de Vehículos de Reparto,"Propano del Istmo, S.A. de C.V.",S/P,1,1
+110,2024-10-10,Expendio,Modificación,Modificaciones por cambios técnicos,"Gas Elsa, S. de R.L. de C.V.",LP/16545/EXP/ES/2016,0,1
+111,2024-10-11,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Grupo Centurión Combustibles, S.A.P.I. de C.V.",S/P,1,1
+112,2024-10-11,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Super de GDL, S. de R.L. de C.V.",S/P,1,2
+113,2024-10-14,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,Nadia Gomez Avila,S/P,1,1
+114,2024-10-23,Expendio,Modificación,Modificaciones por cambios técnicos,"Gas Silza, S.A. de C.V.",LP/16557/EXP/ES/2016,0,1
+115,2024-10-24,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Gas Comercial de Camargo, S.A.",S/P,1,1
+116,2024-10-24,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Gas del Atlántico, S.A. de C.V.",S/P,1,3
+117,2024-10-24,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Regio Gas, S.A. de C.V.",S/P,1,1
+118,2024-10-29,Expendio,Modificación,Modificación por cesión,"Efe Gas, S.A. de C.V.",LP/20628/EXP/ES/2017,0,1
+119,2024-10-29,Expendio,Modificación,Modificación por cesión,"Efe Gas, S.A. de C.V.",LP/21631/EXP/ES/2018,0,1
+120,2024-10-29,Distribución,Otorgamiento,Solicitud de Permiso de Distribución de Gas Licuado de Petróleo mediante Planta de Distribución,"Gas Olimpo de Tezontepec, S.A. de C.V.",S/P,1,1
+121,2024-10-30,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Coragas, S.A. de C.V.",S/P,1,1
+122,2024-10-30,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Gas Cristo Rey, S.A. de C.V.",S/P,1,1
+123,2024-10-30,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Gas Natural y LP de Tehuacán, S.A. de C.V.",S/P,1,3
+124,2024-10-30,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Sonigas, S.A. de C.V.",S/P,1,1
+125,2024-11-06,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Sonigas, S.A. de C.V.",S/P,1,1
+126,2024-11-06,Distribución,Otorgamiento,Solicitud de Permiso de Distribución de Gas Licuado de Petróleo mediante Planta de Distribución,"Vipengas, S.A. de C.V.",S/P,1,1
+127,2024-11-06,Transporte,Otorgamiento,Solicitud de Permiso de Transporte de Gas Licuado de Petróleo por medios distintos a ductos,Álvaro Barrón Quiroz,S/P,1,1
+128,2024-11-07,Distribución,Otorgamiento,Solicitud de Permiso de Distribución de Gas Licuado de Petróleo mediante Planta de Distribución,"Gas Flores Gutiérrez, S. de R.L. de C.V.",S/P,1,1
+129,2024-11-07,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Planta Almacenadora de Gas, S.A. de C.V.",S/P,1,1
+130,2024-11-07,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Regio Gas, S.A. de C.V.",S/P,1,1
+131,2024-11-07,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,Ulises Israel Cruz Álvarez,S/P,1,1
+132,2024-11-11,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Gas del Atlántico, S.A. de C.V.",S/P,1,1
+133,2024-11-11,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Grupo Energético Clabic, S.A. de C.V.",S/P,1,1
+134,2024-11-11,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Super de GDL, S. de R.L. de C.V.",S/P,1,1
+135,2024-11-12,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Combustibles Energeticos Alianza, S. de R.L. de C.V.",S/P,1,1
+136,2024-11-12,Comercialización,Otorgamiento,Solicitud de Permiso de Comercialización de Gas Licuado de Petróleo,"Delagas de Sinaloa, S. de R.L. de C.V.",S/P,1,1
+137,2024-11-12,Comercialización,Otorgamiento,Solicitud de Permiso de Comercialización de Gas Licuado de Petróleo,"Intergas del Norte, S.A. de C.V.",S/P,1,1
+138,2024-11-12,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Sonigas, S.A. de C.V.",S/P,1,1
+139,2024-11-12,Distribución,Otorgamiento,Solicitud de Permiso de Distribución de Gas Licuado de Petróleo mediante Planta de Distribución,"Zama Gas, S.A. de C.V.",S/P,1,1
+140,2024-11-13,Expendio,Modificación,Modificación por cesión,"Es Blue Propane, S.A. de C.V.",LP/24671/EXP/ES/2022,0,1
+141,2024-11-15,Expendio,Modificación,Modificación por cesión,"Super Gas de Piedras Negras, S.A. de C.V.",LP/17448/EXP/ES/2016,0,1
+142,2024-11-15,Expendio,Modificación,Modificación por cesión,"Super Gas de Piedras Negras, S.A. de C.V.",LP/17449/EXP/ES/2016,0,1
+143,2024-11-15,Expendio,Modificación,Modificación por cesión,"Super Gas de Piedras Negras, S.A. de C.V.",LP/17459/EXP/ES/2016,0,1
+144,2024-11-19,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Gas Totonqui, S.A. de C.V.",S/P,1,1
+145,2024-11-19,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Gas del Atlántico, S.A. de C.V.",S/P,1,1
+146,2024-11-19,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,Jose David Ramos Casiano,S/P,1,1
+147,2024-11-20,Distribución,Otorgamiento,Solicitud de Permiso de Distribución de Gas Licuado de Petróleo mediante Planta de Distribución,"Gas Los Altoss, S.A. de C.V.",S/P,1,1
+148,2024-11-20,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Josna Gas, S.A. de C.V.",S/P,1,1
+149,2024-11-20,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Sonigas, S.A. de C.V.",S/P,1,1
+150,2024-11-26,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Carbu Gas del Centro, S.A. de C.V.",S/P,1,1
+151,2024-11-26,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Combustibles y Gases de Zacatecas, S.A. de C.V.",S/P,1,1
+152,2024-11-26,Expendio,Otorgamiento,Solicitud de Permiso de Despacho para Autoconsumo de Gas Licuado de Petróleo,"Diesgas, S.A. de C.V.",S/P,1,1
+153,2024-11-26,Comercialización,Otorgamiento,Solicitud de Permiso de Comercialización de Gas Licuado de Petróleo,"Gas RGL, S.A. de C.V.",S/P,1,1
+154,2024-11-26,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Gas Órbita, S.A. de C.V.",S/P,1,1
+155,2024-11-26,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Gasera Villa de Reyes, S.A. de C.V.",S/P,1,1
+156,2024-11-26,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Gema Gas, S.A. de C.V.",S/P,1,2
+157,2024-11-26,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Súper Gas de los Altos, S.A. de C.V.",S/P,1,1
+158,2024-11-27,Distribución,Otorgamiento,Solicitud de Permiso de Distribución de Gas Licuado de Petróleo por medio de auto-tanques,"Distribugas, S.A. de C.V.",S/P,1,1
+159,2024-11-28,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Sonigas, S.A. de C.V.",S/P,1,1
+160,2024-12-02,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,Liliana González Valdés,S/P,1,1
+161,2024-12-02,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Sonigas, S.A. de C.V.",S/P,1,1
+162,2024-12-03,Distribución,Modificación,Modificación por cesión,"Geo Gas, S.A. de C.V.",LP/25006/DIST/AUT/2023,0,1
+163,2024-12-04,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Distribuidora de Gas San Juan, S.A. de C.V.",S/P,1,1
+164,2024-12-05,Comercialización,Otorgamiento,Solicitud de Permiso de Comercialización de Gas Licuado de Petróleo,"Centmovi Hidrocarburos, S.A.P.I. de C.V.",S/P,1,1
+165,2024-12-10,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,Adolfo López Cruz,S/P,1,1
+166,2024-12-10,Distribución,Otorgamiento,Solicitud de Permiso de Distribución de Gas Licuado de Petróleo mediante Planta de Distribución,"Gas Abe-Xico, S.A. de C.V.",S/P,1,1
+167,2024-12-10,Distribución,Modificación,Modificaciones por cambios técnicos,"Gas Com, S.A. de C.V.",LP/13878/DIST/PLA/2016,0,1
+168,2024-12-10,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Regio Gas Central, S.A. de C.V.",S/P,1,1
+169,2024-12-10,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Sonigas, S.A. de C.V.",S/P,1,1
+170,2024-12-10,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Super de GDL, S. de R.L. de C.V.",S/P,1,1
+171,2024-12-11,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,José Alberto Laynes Perez,S/P,1,1
+172,2024-12-12,Expendio,Modificación,Modificaciones por cambios técnicos,"Dunas Gas, S.A. de C.V.",LP/17555/EXP/ES/2016,0,1
+173,2024-12-12,Expendio,Modificación,Modificaciones por cambios técnicos,"Super Gas de Acayucan, S.A. de C.V.",LP/15868/EXP/ES/2016,0,1
+174,2024-12-13,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,Bernabé Cázares González,S/P,1,1
+175,2024-12-13,Distribución,Otorgamiento,Solicitud de Permiso de Distribución de Gas Licuado de Petróleo por medio de auto-tanques,"Compañia de Gas de Colima, S.A. de C.V.",S/P,1,1
+176,2024-12-13,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Gas Tomza de Yucatán, S.A. de C.V.",S/P,1,1
+177,2024-12-13,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Gas Xcanche, S.A. de C.V.",S/P,1,1
+178,2024-12-13,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Guval Gas, S.A. de C.V.",S/P,1,1
+179,2024-12-13,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,Jaime Michel Vega Tellez,S/P,1,1
+180,2024-12-13,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,Josselin Lopez Aquino,S/P,1,1
+181,2024-12-13,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,José Alberto Laynes Perez,S/P,1,2
+182,2024-12-13,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Regio Gas, S.A. de C.V.",S/P,1,1
+183,2024-12-13,Distribución,Otorgamiento,Solicitud de Permiso de Distribución de Gas Licuado de Petróleo por medio de auto-tanques,Simagasmex S. de R.L. de C.V.,S/P,1,1
+184,2024-12-16,Expendio,Modificación,Modificaciones por cambios técnicos,"Combustibles y Gases de Acuña, S.A. de C.V.",LP/15538/EXP/ES/2016,0,1
+185,2025-01-03,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,Beatriz Marcelino Estrada,S/P,1,1
+186,2025-01-09,Comercialización,Otorgamiento,Solicitud de Permiso de Comercialización de Gas Licuado de Petróleo,"Comercializadora de Gas Valle del Yaqui, S.A. de C.V.",S/P,1,1
+187,2025-01-09,Comercialización,Otorgamiento,Solicitud de Permiso de Comercialización de Gas Licuado de Petróleo,"Comercializadora de Hidrocarburos Triple A, S.A. de C.V.",S/P,1,1
+188,2025-01-09,Distribución,Otorgamiento,Solicitud de Permiso de Distribución de Gas Licuado de Petróleo mediante Planta de Distribución,Euti Gas S.A. de C.V.,S/P,1,1
+189,2025-01-09,Distribución,Otorgamiento,Solicitud de Permiso de Distribución de Gas Licuado de Petróleo mediante Planta de Distribución,"Gas Azmitia, S.A. de C.V.",S/P,1,1
+190,2025-01-09,Distribución,Otorgamiento,Solicitud de Permiso de Distribución de Gas Licuado de Petróleo mediante Planta de Distribución,"Gas Com, S.A. de C.V.",S/P,1,1
+191,2025-01-14,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Gas Imperial, S.A. de C.V.",S/P,1,2
+192,2025-01-14,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Gas Tomza de Yucatán, S.A. de C.V.",S/P,1,1
+193,2025-01-14,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,José Alberto Laynes Perez,S/P,1,1
+194,2025-01-14,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Sonigas, S.A. de C.V.",S/P,1,1
+195,2025-01-15,Expendio,Modificación,Modificación por cesión,Gas de Provincia S. A. de C. V.,LP/15893/EXP/ES/2016,0,1
+196,2025-01-15,Expendio,Modificación,Modificaciones por cambios técnicos,"Mercantil Distribuidora, S. A. de C. V.",LP/15488/EXP/ES/2016,0,1
+197,2025-01-15,Expendio,Modificación,Modificaciones por cambios técnicos,"Mercantil Distribuidora, S. A. de C. V.",LP/15647/EXP/ES/2016,0,1
+198,2025-01-15,Expendio,Modificación,Modificaciones por cambios técnicos,"Mercantil Distribuidora, S. A. de C. V.",LP/16805/EXP/ES/2016,0,1
+199,2025-01-15,Expendio,Modificación,Modificaciones por cambios técnicos,"Mercantil Distribuidora, S. A. de C. V.",LP/17535/EXP/ES/2016,0,1
+200,2025-01-17,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Gas Express Nieto, S.A. de C.V.",S/P,1,1
+201,2025-01-17,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Gas Natural y LP de Tehuacán, S.A. de C.V.",S/P,1,1
+202,2025-01-17,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,José Alberto Laynes Perez,S/P,1,3
+203,2025-01-17,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Oztogas, S.A. de C.V.",S/P,1,1
+204,2025-01-17,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Transportadora Iamsa, S.A. de C.V.",S/P,1,1
+205,2025-01-20,Expendio,Modificación,Modificación por cesión,"Comercial del Valle del Yaqui, S.A. de C.V.",LP/15402/EXP/ES/2016,0,1
+206,2025-01-20,Expendio,Otorgamiento,Solicitud de Permiso de Despacho para Autoconsumo de Gas Licuado de Petróleo,"Compañía Cervecera de Obregón, S. de R.L. de C.V.",S/P,1,1
+207,2025-01-20,Distribución,Otorgamiento,Solicitud de Permiso de Distribución de Gas Licuado de Petróleo por medio de auto-tanques,"GAS Z&A, S.A. de C.V.",S/P,1,1
+208,2025-01-21,Distribución,Modificación,Modificación por cesión,"Efe Gas, S.A. de C.V.",LP/20154/DIST/PLA/2017,0,1
+209,2025-01-21,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Gas Imperial, S.A. de C.V.",S/P,1,1
+210,2025-01-21,Distribución,Otorgamiento,Solicitud de Permiso de Distribución de Gas Licuado de Petróleo por medio de auto-tanques,"Gas Totonqui, S.A. de C.V.",S/P,1,1
+211,2025-01-21,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Gas del Atlántico, S.A. de C.V.",S/P,1,2
+212,2025-01-21,Distribución,Otorgamiento,Solicitud de Permiso de Distribución de Gas Licuado de Petróleo por medio de auto-tanques,"Grupo Energético los Robles, S.A.P.I.",S/P,1,1
+213,2025-01-21,Distribución,Otorgamiento,Solicitud de Permiso de Distribución de Gas Licuado de Petróleo por medio de auto-tanques,"Markgas Grupo Gasero, S.A. de C.V.",S/P,1,1
+214,2025-01-21,Distribución,Otorgamiento,Solicitud de Permiso de Distribución de Gas Licuado de Petróleo mediante Planta de Distribución,"Prestadora de Gas, S.A. de C.V.",S/P,1,1
+215,2025-01-21,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Regio Gas Central, S.A. de C.V.",S/P,1,1
+216,2025-01-21,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Super Gas San Carlos del Norte, S.A. de C.V.",S/P,1,2
+217,2025-01-22,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Gas Tomza de Yucatán, S.A. de C.V.",S/P,1,1
+218,2025-01-22,Transporte,Tarifas,Ajuste Anual,"Tdf, S. de R.L. de C.V.",G/173/LPT/2005,0,1
+219,2025-01-23,Almacenamiento,Tarifas,Ajuste Anual,"Transportadora del Norte Sh, S. de R.L. de C.V.",G/276/LPA/2012,0,1
+220,2025-01-27,Almacenamiento,Tarifas,Revisión Quinquenal,"Terminal Marítima Gas Tomza, S.A. de C.V.",G/029/LPA/2010,0,1
+221,2025-01-28,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,Yazmin Chavez Rodriguez,S/P,1,1
+222,2025-02-07,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,José Alberto Laynes Perez,S/P,1,1
+223,2025-02-07,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Servi Gas del Guadiana, S.A. de C.V.",S/P,1,1
+224,2025-02-10,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Adrogas, S.A. de C.V.",S/P,1,2
+225,2025-02-10,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Boche Gas, S.A. de C.V.",S/P,1,1
+226,2025-02-10,Distribución,Modificación,Modificación por cesión,"Gas Milenium, S.A. de C.V.",LP/14083/DIST/PLA/2016,0,1
+227,2025-02-10,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Gas del Atlántico, S.A. de C.V.",S/P,1,1
+228,2025-02-10,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Mercantil Distribuidora, S.A. de C.V.",S/P,1,1
+229,2025-02-13,Expendio,Modificación,Modificaciones por cambios técnicos,"Combustibles de Victoria, S.A. de C.V.",LP/16056/EXP/ES/2016,0,1
+230,2025-02-17,Expendio,Modificación,Modificación por cesión,"Gas Milenium, S.A. de C.V.",LP/25875/EXP/ES/2024,0,1
+231,2025-02-18,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Gas Sultana, S.A.",S/P,1,1
+232,2025-02-25,Expendio,Modificación,Modificación por cesión,Jose Luis Peña Álvarez,LP/17374/EXP/ES/2016,0,1
+233,2025-02-25,Expendio,Modificación,Modificación por cesión,Juana Colín Alanís,LP/23431/EXP/ES/2020,0,1
+234,2025-02-25,Distribución,Otorgamiento,Solicitud de Permiso de Distribución de Gas Licuado de Petróleo mediante Planta de Distribución,"Transportadora Iamsa, S.A. de C.V.",S/P,1,1
+235,2025-02-26,Transporte,Otorgamiento,Solicitud de Permiso de Transporte de Gas Licuado de Petróleo por medios distintos a ductos,Claudia Segovia Castellano,S/P,1,1
+236,2025-02-27,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Adrogas, S.A. de C.V.",S/P,1,1
+237,2025-03-05,Distribución,Otorgamiento,Solicitud de Permiso de Distribución de Gas Licuado de Petróleo mediante Planta de Distribución,"Etrol del Noroeste, S.A. de C.V.",S/P,1,1
+238,2025-03-05,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Grupo Garpeña, S.A. de C.V.",S/P,1,1
+239,2025-03-05,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Mercantil Distribuidora, S.A. de C.V.",S/P,1,6
+240,2025-03-08,Almacenamiento,Tarifas,Revisión Quinquenal,"Termigas, S.A. de C.V.",G/021/LPA/2010,0,1
+241,2025-03-11,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,Emir Gonzalez Paredes,S/P,1,1
+242,2025-03-12,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Estación de Carburación de Gas LP San Pedro, S.A.S. de C.V.",S/P,1,1
+243,2025-03-12,Expendio,Modificación,Modificaciones por cambios técnicos,"Mercantil Distribuidora, S.A. de C.V.",LP/16176/EXP/ES/2016,0,1
+244,2025-03-12,Comercialización,Otorgamiento,Solicitud de Permiso de Comercialización de Gas Licuado de Petróleo,"Servimaver, S.A. de C.V.",S/P,1,1
+245,2025-03-12,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Sonigas, S.A. de C.V.",S/P,1,1
+246,2025-03-12,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Súper Gas de los Altos, S.A. de C.V.",S/P,1,1
+247,2025-03-18,Transporte,Tarifas,Revisión Quinquenal,"Ductos del Altiplano, S.A. de C.V.",G/177/LPT/2005,0,1
+248,2025-03-18,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Gas del Pacífico, S.A. de C.V.",S/P,1,1
+249,2025-03-18,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,Juan Manuel Lima Seynos,S/P,1,1
+250,2025-03-18,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Regio Gas, S.A. de C.V.",S/P,1,1
+251,2025-06-10,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Distribuidora de Gas Noel, S.A. de C.V.",S/P,1,1
+252,2025-06-11,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Distribuidora de Gas Noel, S.A. de C.V.",S/P,1,5
+253,2025-06-11,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Gas Cristo Rey, S.A. de C.V.",S/P,1,1
+254,2025-06-13,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Distribuidora de Gas Noel, S.A. de C.V.",S/P,1,1
+255,2025-06-16,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Distribuidora de Gas Noel, S.A. de C.V.",S/P,1,2
+256,2025-06-16,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Etigas, S.A. de C.V.",S/P,1,1
+257,2025-10-13,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,Bernabé Cázares González,S/P,1,1
+258,2025-10-17,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,Bernabé Cázares González,S/P,1,1
+259,2025-10-21,Almacenamiento,Modificación,Modificaciones por cambios técnicos,"Terminal Marítima Gas Tomza, S.A. de C.V.",G/029/LPA/2010,0,1
+260,2025-11-13,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,Felipe Angel Cortes Lopez,S/P,1,1
+261,2025-11-13,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Gas del Atlántico, S.A. de C.V.",S/P,1,2
+262,2025-11-14,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Gas Económico Metropolitano, S.A. de C.V.",S/P,1,1
+263,2025-11-14,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Regio Gas Central, S.A. de C.V.",S/P,1,1
+264,2025-11-18,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,Enrique Medrano Meza,S/P,1,1
+265,2025-11-19,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"ECO-Eficientes en Gas L.P., S.A. de C.V.",S/P,1,1
+266,2025-11-20,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Jeigas, S.A. de C.V.",S/P,1,1
+267,2025-11-21,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"ECO-Eficientes en Gas L.P., S.A. de C.V.",S/P,1,1
+268,2025-11-21,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Gas del Atlántico, S.A. de C.V.",S/P,1,1
+269,2025-11-21,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,Jesus Perez Esparza,S/P,1,1
+270,2025-11-21,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Regio Gas Central, S.A. de C.V.",S/P,1,2
+271,2025-11-25,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Mercantil Distribuidora, S.A. de C.V.",S/P,1,1
+272,2025-11-27,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Gas Express Nieto de México, S.A. de C.V.",S/P,1,1
+273,2025-11-28,Expendio,Modificación,Modificación por fusión,Lechera Guadalajara S.A. de C.V.,LP/18345/EXP/AUT/2016,0,1
+274,2025-12-02,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"ECO-Eficientes en Gas L.P., S.A. de C.V.",S/P,1,1
+275,2025-12-08,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,Isaías Rubén Escobar Delgado,S/P,1,1
+276,2025-12-10,Transporte,Otorgamiento,Solicitud de Permiso de Transporte de Gas Licuado de Petróleo por medios distintos a ductos,"Autotanques Boche, S.A. de C.V.",S/P,1,1
+277,2025-12-15,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Regio Gas, S.A. de C.V.",S/P,1,1
+278,2025-12-19,Expendio,Modificación,Modificación por cesión,"Gas Milenium, S.A. de C.V.",LP/25875/EXP/ES/2024,0,1
+279,2025-12-19,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,"Gema Gas, S.A. de C.V.",S/P,1,1
+280,2025-12-23,Expendio,Otorgamiento,Solicitud de Permiso de Expendio al Público de Gas Licuado de Petróleo mediante Estación de Servicio con fin Específico,Yerain Hernández García,S/P,1,1
+281,2025-12-26,Distribución,Modificación,Modificación por cesión,"Gas Milenium, S.A. de C.V.",LP/14083/DIST/PLA/2016,0,1
+282,2025-12-29,Distribución,Otorgamiento,Solicitud de Permiso de Distribución de Gas Licuado de Petróleo por medio de auto-tanques,"Gas Olimpo de Tezontepec, S.A. de C.V.",S/P,1,1

@@ -1,0 +1,97 @@
+-- ============================================================
+-- Tabla de medidas. Todas operan sobre fact_ventas.
+-- Crear en una tabla vacía llamada "_medidas".
+-- ============================================================
+
+Volumen total (kg) = SUM ( fact_ventas[volumen_vendido_kg] )
+
+Volumen total (ton) = DIVIDE ( [Volumen total (kg)], 1000 )
+
+Promedio por municipio (kg) = AVERAGE ( fact_ventas[volumen_vendido_kg] )
+
+Mediana por municipio (kg) = MEDIAN ( fact_ventas[volumen_vendido_kg] )
+
+Moda por municipio (kg) =
+VAR Frecuencias =
+    ADDCOLUMNS (
+        VALUES ( fact_ventas[volumen_vendido_kg] ),
+        "@conteo", CALCULATE ( COUNTROWS ( fact_ventas ) )
+    )
+VAR Maxima = MAXX ( Frecuencias, [@conteo] )
+RETURN
+    MAXX (
+        FILTER ( Frecuencias, [@conteo] = Maxima ),
+        fact_ventas[volumen_vendido_kg]
+    )
+
+Desviación estándar (kg) = STDEV.P ( fact_ventas[volumen_vendido_kg] )
+
+Coeficiente de variación =
+DIVIDE ( [Desviación estándar (kg)], [Promedio por municipio (kg)] )
+
+Volumen mínimo (kg) = MIN ( fact_ventas[volumen_vendido_kg] )
+
+Volumen máximo (kg) = MAX ( fact_ventas[volumen_vendido_kg] )
+
+Rango (kg) = [Volumen máximo (kg)] - [Volumen mínimo (kg)]
+
+Municipios con reporte =
+COUNTROWS ( VALUES ( fact_ventas[llave_municipio] ) )
+
+Participación del municipio =
+DIVIDE (
+    [Volumen total (kg)],
+    CALCULATE (
+        [Volumen total (kg)],
+        REMOVEFILTERS ( dim_municipio[municipio] )
+    )
+)
+
+Participación Comarca =
+DIVIDE (
+    CALCULATE ( [Volumen total (kg)], dim_municipio[es_comarca] = 1 ),
+    CALCULATE ( [Volumen total (kg)], REMOVEFILTERS () )
+)
+
+HHI Comarca =
+VAR TotalComarca =
+    CALCULATE ( [Volumen total (kg)], dim_municipio[es_comarca] = 1 )
+VAR PorMunicipio =
+    ADDCOLUMNS (
+        FILTER (
+            VALUES ( dim_municipio[llave_municipio] ),
+            CALCULATE ( MAX ( dim_municipio[es_comarca] ) ) = 1
+        ),
+        "@v", CALCULATE ( [Volumen total (kg)] )
+    )
+RETURN
+    IF (
+        TotalComarca = 0,
+        BLANK (),
+        SUMX ( PorMunicipio, DIVIDE ( [@v], TotalComarca ) ^ 2 ) * 10000
+    )
+
+Ranking municipio =
+RANKX ( ALL ( dim_municipio[municipio] ), [Volumen total (kg)], , DESC, DENSE )
+
+Registros imputados = SUM ( fact_ventas[volumen_imputado] )
+
+Registros en cero = SUM ( fact_ventas[reporte_cero] )
+
+-- ============================================================
+-- Oferta: permisos, trámites y tarifas
+-- ============================================================
+
+Permisos vigentes = COUNTROWS ( fact_permisos_vigentes )
+
+Inversión total = SUM ( fact_permisos_vigentes[inversion] )
+
+Capacidad total (litros) = SUM ( fact_permisos_vigentes[capacidad] )
+
+Permisos sin inversión = SUM ( fact_permisos_vigentes[sin_inversion] )
+
+Permisos vencidos al corte = SUM ( fact_permisos_vigentes[vencido_al_corte] )
+
+Trámites en curso = SUM ( fact_tramites[solicitudes_identicas] )
+
+Tarifa promedio (pesos/litro) = AVERAGE ( fact_tarifas[tarifa_equiv_pesos_litro] )

@@ -1,0 +1,27 @@
+2026-11-24 09:43:33,658 | INFO | Vigentes. Carga: 5620 filas, 14 columnas
+2026-11-24 09:43:34,123 | INFO | Vigentes. razon_social unificada: 8 filas cambiadas
+2026-11-24 09:43:34,125 | INFO | Vigentes. inversion: 3595 nulos (0 eran texto, p. ej. 'Ver nota')
+2026-11-24 09:43:34,128 | INFO | Vigentes. capacidad: 167 nulos (167 eran texto, p. ej. 'Ver nota')
+2026-11-24 09:43:34,130 | WARNING | Vigentes. inversion vacía en 3595 filas: son actividades sin infraestructura o sin dato; NO se imputa, queda nula con bandera
+2026-11-24 09:43:34,132 | INFO | Vigentes. fecha_otorga: 0 fechas inválidas
+2026-11-24 09:43:34,133 | INFO | Vigentes. fecha_inicio: 0 fechas inválidas
+2026-11-24 09:43:34,134 | INFO | Vigentes. fecha_venc: 0 fechas inválidas
+2026-11-24 09:43:34,135 | INFO | Vigentes. fecha_validacion: 0 fechas inválidas
+2026-11-24 09:43:34,136 | INFO | Vigentes. fecha_actualizacion: 0 fechas inválidas
+2026-11-24 09:43:34,137 | WARNING | Vigentes. Inicio anterior al otorgamiento: 1 fila(s)
+2026-11-24 09:43:34,137 | WARNING | Vigentes. Permisos con vencimiento anterior al corte: 6
+2026-11-24 09:43:34,138 | INFO | Vigentes. Duplicados por numero_permiso eliminados: 0
+2026-11-24 09:43:34,212 | INFO | Vigentes. Guardado: 5620 filas
+2026-11-24 09:43:34,222 | INFO | Trámites. Carga: 312 filas, 7 columnas
+2026-11-24 09:43:34,285 | INFO | Trámites. razon_social unificada: 0 filas cambiadas
+2026-11-24 09:43:34,293 | INFO | Trámites. Sin clasificar tras homologar: 0
+2026-11-24 09:43:34,295 | INFO | Trámites. fecha_admon_tramite: 0 fechas inválidas
+2026-11-24 09:43:34,300 | WARNING | Trámites. Filas idénticas colapsadas: 30 (el conteo original se conserva en solicitudes_identicas; suma=312)
+2026-11-24 09:43:34,307 | INFO | Trámites. Guardado: 282 filas (crudas: 312)
+2026-11-24 09:43:34,311 | INFO | Tarifas. Carga: 140 filas, 8 columnas
+2026-11-24 09:43:34,318 | INFO | Tarifas. tarifa nula tras conversión: 0
+2026-11-24 09:43:34,320 | INFO | Tarifas. Unidades distintas en origen: 11 -> 5 bases x 3 periodos
+2026-11-24 09:43:34,320 | WARNING | Tarifas. 45 filas en kg o tonelada no tienen equivalente en litros (falta densidad); quedan nulas en tarifa_equiv_pesos_litro
+2026-11-24 09:43:34,322 | INFO | Tarifas. Duplicados por id eliminados: 0
+2026-11-24 09:43:34,326 | INFO | Tarifas. Filas cuyo permiso existe en vigentes: 140 de 140
+2026-11-24 09:43:34,329 | INFO | Tarifas. Guardado: 140 filas

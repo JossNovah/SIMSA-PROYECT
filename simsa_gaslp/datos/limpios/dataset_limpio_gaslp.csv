@@ -1,0 +1,1174 @@
+﻿id_reporte,fecha_captura,anio,mes,estado,estado_clave,municipio,llave_municipio,region,es_comarca,volumen_vendido_kg,volumen_imputado,reporte_cero,fuente,observaciones
+813,2026-02-28,2026,2,Coahuila,COAH,Torreón,COAH-TORREÓN,Comarca Lagunera,1,965683.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+830,2026-02-28,2026,2,Durango,DGO,Gómez Palacio,DGO-GÓMEZ_PALACIO,Comarca Lagunera,1,595114.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+82,2026-02-28,2026,2,Durango,DGO,Lerdo,DGO-LERDO,Comarca Lagunera,1,361488.5,1,0,CNE - datos abiertos (lp_dis_vol_cil),sin registro en la fuente nacional
+739,2026-02-28,2026,2,Durango,DGO,Nazas,DGO-NAZAS,Comarca Lagunera,1,361488.5,1,0,CNE - datos abiertos (lp_dis_vol_cil),sin registro en la fuente nacional
+965,2026-02-28,2026,2,Coahuila,COAH,Matamoros,COAH-MATAMOROS,Comarca Lagunera,1,361488.5,1,0,CNE - datos abiertos (lp_dis_vol_cil),sin registro en la fuente nacional
+826,2026-02-28,2026,2,Coahuila,COAH,Francisco I. Madero,COAH-FRANCISCO_I._MADERO,Comarca Lagunera,1,127863.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+81,2026-02-28,2026,2,Coahuila,COAH,San Pedro,COAH-SAN_PEDRO,Comarca Lagunera,1,22770.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+901,2026-02-28,2026,2,Baja California,BC,Tijuana,BC-TIJUANA,Resto del país,0,3195516.63,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+132,2026-02-28,2026,2,Oaxaca,OAX,Oaxaca de Juárez,OAX-OAXACA_DE_JUÁREZ,Resto del país,0,2602068.1,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+509,2026-02-28,2026,2,Jalisco,JAL,Tonalá,JAL-TONALÁ,Resto del país,0,2338236.04,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+755,2026-02-28,2026,2,México,MEX,Ecatepec de Morelos,MEX-ECATEPEC_DE_MORELOS,Resto del país,0,1784034.02,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+248,2026-02-28,2026,2,Puebla,PUE,Puebla,PUE-PUEBLA,Resto del país,0,1131163.02,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1032,2026-02-28,2026,2,Michoacán,MICH,Morelia,MICH-MORELIA,Resto del país,0,1080702.58,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+734,2026-02-28,2026,2,Veracruz,VER,Veracruz,VER-VERACRUZ,Resto del país,0,1023523.2,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+178,2026-02-28,2026,2,Oaxaca,OAX,Villa de Etla,OAX-VILLA_DE_ETLA,Resto del país,0,1003678.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+539,2026-02-28,2026,2,Jalisco,JAL,Zapopan,JAL-ZAPOPAN,Resto del país,0,987567.28,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+530,2026-02-28,2026,2,México,MEX,Tlalnepantla de Baz,MEX-TLALNEPANTLA_DE_BAZ,Resto del país,0,931085.6,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+463,2026-02-28,2026,2,Sinaloa,SIN,Culiacán,SIN-CULIACÁN,Resto del país,0,906259.4,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+589,2026-02-28,2026,2,Yucatán,YUC,Mérida,YUC-MÉRIDA,Resto del país,0,869771.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+806,2026-02-28,2026,2,Guanajuato,GTO,Irapuato,GTO-IRAPUATO,Resto del país,0,832186.88,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1058,2026-02-28,2026,2,Baja California,BC,Mexicali,BC-MEXICALI,Resto del país,0,812200.5,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+195,2026-02-28,2026,2,Aguascalientes,AGS,Aguascalientes,AGS-AGUASCALIENTES,Resto del país,0,736813.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+14,2026-02-28,2026,2,Ciudad de México,CDMX,Iztapalapa,CDMX-IZTAPALAPA,Resto del país,0,718313.06,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+144,2026-02-28,2026,2,Durango,DGO,Durango,DGO-DURANGO,Resto del país,0,715016.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+672,2026-02-28,2026,2,Veracruz,VER,Emiliano Zapata,VER-EMILIANO_ZAPATA,Resto del país,0,714151.66,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+230,2026-02-28,2026,2,Ciudad de México,CDMX,Gustavo A. Madero,CDMX-GUSTAVO_A._MADERO,Resto del país,0,658019.39,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+717,2026-02-28,2026,2,Veracruz,VER,Xalapa,VER-XALAPA,Resto del país,0,646590.34,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+546,2026-02-28,2026,2,Ciudad de México,CDMX,La Magdalena Contreras,CDMX-LA_MAGDALENA_CONTRERAS,Resto del país,0,619433.43,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+96,2026-02-28,2026,2,Morelos,MOR,Cuernavaca,MOR-CUERNAVACA,Resto del país,0,617090.84,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+153,2026-02-28,2026,2,Sinaloa,SIN,Mazatlán,SIN-MAZATLÁN,Resto del país,0,617088.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+676,2026-02-28,2026,2,Sonora,SON,Hermosillo,SON-HERMOSILLO,Resto del país,0,612463.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+745,2026-02-28,2026,2,Puebla,PUE,San Pedro Cholula,PUE-SAN_PEDRO_CHOLULA,Resto del país,0,597128.65,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1025,2026-02-28,2026,2,Michoacán,MICH,Uruapan,MICH-URUAPAN,Resto del país,0,573291.03,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+868,2026-02-28,2026,2,Chihuahua,CHIH,Chihuahua,CHIH-CHIHUAHUA,Resto del país,0,560255.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+2,2026-02-28,2026,2,México,MEX,Nezahualcóyotl,MEX-NEZAHUALCÓYOTL,Resto del país,0,544184.36,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+93,2026-02-28,2026,2,Sinaloa,SIN,Ahome,SIN-AHOME,Resto del país,0,543177.49,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1014,2026-02-28,2026,2,Oaxaca,OAX,Heroica Ciudad de Huajuapan de León,OAX-HEROICA_CIUDAD_DE_HUAJUAPAN_DE_LEÓN,Resto del país,0,520971.03,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+584,2026-02-28,2026,2,Coahuila,COAH,Saltillo,COAH-SALTILLO,Resto del país,0,518350.42,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+920,2026-02-28,2026,2,Puebla,PUE,Tehuacán,PUE-TEHUACÁN,Resto del país,0,491028.74,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+319,2026-02-28,2026,2,Ciudad de México,CDMX,Tláhuac,CDMX-TLÁHUAC,Resto del país,0,485013.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+246,2026-02-28,2026,2,San Luis Potosí,SLP,San Luis Potosí,SLP-SAN_LUIS_POTOSÍ,Resto del país,0,481879.24,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+376,2026-02-28,2026,2,Ciudad de México,CDMX,Álvaro Obregón,CDMX-ÁLVARO_OBREGÓN,Resto del país,0,469449.96,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+197,2026-02-28,2026,2,Baja California,BC,Tecate,BC-TECATE,Resto del país,0,466491.1,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+517,2026-02-28,2026,2,Puebla,PUE,Amozoc,PUE-AMOZOC,Resto del país,0,462133.29,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+587,2026-02-28,2026,2,Querétaro,QRO,Querétaro,QRO-QUERÉTARO,Resto del país,0,452398.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+857,2026-02-28,2026,2,Guanajuato,GTO,León,GTO-LEÓN,Resto del país,0,451270.01,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+359,2026-02-28,2026,2,Chiapas,CHIS,Tapachula,CHIS-TAPACHULA,Resto del país,0,450940.3,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+469,2026-02-28,2026,2,México,MEX,Naucalpan de Juárez,MEX-NAUCALPAN_DE_JUÁREZ,Resto del país,0,445074.22,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1107,2026-02-28,2026,2,Sonora,SON,Cajeme,SON-CAJEME,Resto del país,0,436474.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+944,2026-02-28,2026,2,Oaxaca,OAX,San Pedro Mixtepec,OAX-SAN_PEDRO_MIXTEPEC,Resto del país,0,434487.5,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+214,2026-02-28,2026,2,Nayarit,NAY,Tepic,NAY-TEPIC,Resto del país,0,416801.52,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1178,2026-02-28,2026,2,Guanajuato,GTO,Villagrán,GTO-VILLAGRÁN,Resto del país,0,408283.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+150,2026-02-28,2026,2,Chiapas,CHIS,Tuxtla Gutiérrez,CHIS-TUXTLA_GUTIÉRREZ,Resto del país,0,397149.44,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+690,2026-02-28,2026,2,Baja California Sur,BCS,La Paz,BCS-LA_PAZ,Resto del país,0,384190.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+325,2026-02-28,2026,2,Ciudad de México,CDMX,Cuauhtémoc,CDMX-CUAUHTÉMOC,Resto del país,0,378606.76,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1141,2026-02-28,2026,2,Jalisco,JAL,Zapotlán el Grande,JAL-ZAPOTLÁN_EL_GRANDE,Resto del país,0,361656.79,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+36,2026-02-28,2026,2,Tabasco,TAB,Comalcalco,TAB-COMALCALCO,Resto del país,0,361488.5,1,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+107,2026-02-28,2026,2,Puebla,PUE,Jonotla,PUE-JONOTLA,Resto del país,0,361488.5,1,0,CNE - datos abiertos (lp_dis_vol_cil),
+108,2026-02-28,2026,2,Chiapas,CHIS,San Cristóbal de las Casas,CHIS-SAN_CRISTÓBAL_DE_LAS_CASAS,Resto del país,0,361488.5,1,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+257,2026-02-28,2026,2,Michoacán,MICH,Tacámbaro,MICH-TACÁMBARO,Resto del país,0,361488.5,1,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+423,2026-02-28,2026,2,Puebla,PUE,San Gregorio Atzompa,PUE-SAN_GREGORIO_ATZOMPA,Resto del país,0,361488.5,1,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+487,2026-02-28,2026,2,Jalisco,JAL,San Julián,JAL-SAN_JULIÁN,Resto del país,0,361488.5,1,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+561,2026-02-28,2026,2,México,MEX,Huixquilucan,MEX-HUIXQUILUCAN,Resto del país,0,361488.5,1,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+636,2026-02-28,2026,2,Baja California,BC,Ensenada,BC-ENSENADA,Resto del país,0,361488.5,1,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+704,2026-02-28,2026,2,Chiapas,CHIS,Villa Comaltitlán,CHIS-VILLA_COMALTITLÁN,Resto del país,0,361488.5,1,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+788,2026-02-28,2026,2,Oaxaca,OAX,Heroica Ciudad de Tlaxiaco,OAX-HEROICA_CIUDAD_DE_TLAXIACO,Resto del país,0,361488.5,1,0,CNE - datos abiertos (lp_dis_vol_cil),
+833,2026-02-28,2026,2,México,MEX,Teoloyucan,MEX-TEOLOYUCAN,Resto del país,0,361488.5,1,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+981,2026-02-28,2026,2,Nuevo León,NL,Monterrey,NL-MONTERREY,Resto del país,0,361488.5,1,0,CNE - datos abiertos (lp_dis_vol_cil),sin registro en la fuente nacional
+1009,2026-02-28,2026,2,Veracruz,VER,Nanchital de Lázaro Cárdenas del Río,VER-NANCHITAL_DE_LÁZARO_CÁRDENAS_DEL_RÍO,Resto del país,0,361488.5,1,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1067,2026-02-28,2026,2,Veracruz,VER,Paso del Macho,VER-PASO_DEL_MACHO,Resto del país,0,361488.5,1,0,CNE - datos abiertos (lp_dis_vol_cil),
+1119,2026-02-28,2026,2,Nuevo León,NL,Guadalupe,NL-GUADALUPE,Resto del país,0,361488.5,1,0,CNE - datos abiertos (lp_dis_vol_cil),sin registro en la fuente nacional
+1135,2026-02-28,2026,2,México,MEX,Atizapán de Zaragoza,MEX-ATIZAPÁN_DE_ZARAGOZA,Resto del país,0,361488.5,1,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+995,2026-02-28,2026,2,Baja California,BC,Playas de Rosarito,BC-PLAYAS_DE_ROSARITO,Resto del país,0,359418.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1035,2026-02-28,2026,2,Oaxaca,OAX,Santiago Pinotepa Nacional,OAX-SANTIAGO_PINOTEPA_NACIONAL,Resto del país,0,359032.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+237,2026-02-28,2026,2,Puebla,PUE,Acatlán,PUE-ACATLÁN,Resto del país,0,358687.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+482,2026-02-28,2026,2,Guerrero,GRO,Chilpancingo de los Bravo,GRO-CHILPANCINGO_DE_LOS_BRAVO,Resto del país,0,358532.78,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+397,2026-02-28,2026,2,Jalisco,JAL,Ixtlahuacán de los Membrillos,JAL-IXTLAHUACÁN_DE_LOS_MEMBRILLOS,Resto del país,0,354186.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+163,2026-02-28,2026,2,Campeche,CAMP,Campeche,CAMP-CAMPECHE,Resto del país,0,342445.48,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+20,2026-02-28,2026,2,Oaxaca,OAX,Santa María Huatulco,OAX-SANTA_MARÍA_HUATULCO,Resto del país,0,337833.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+603,2026-02-28,2026,2,Jalisco,JAL,Zapotlanejo,JAL-ZAPOTLANEJO,Resto del país,0,336064.58,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+495,2026-02-28,2026,2,Hidalgo,HGO,Pachuca de Soto,HGO-PACHUCA_DE_SOTO,Resto del país,0,336042.04,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+841,2026-02-28,2026,2,Michoacán,MICH,La Piedad,MICH-LA_PIEDAD,Resto del país,0,334273.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+650,2026-02-28,2026,2,Baja California Sur,BCS,Los Cabos,BCS-LOS_CABOS,Resto del país,0,330405.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1183,2026-02-28,2026,2,Guanajuato,GTO,San Miguel de Allende,GTO-SAN_MIGUEL_DE_ALLENDE,Resto del país,0,314730.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+159,2026-02-28,2026,2,Sinaloa,SIN,Navolato,SIN-NAVOLATO,Resto del país,0,313697.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+462,2026-02-28,2026,2,Querétaro,QRO,San Juan del Río,QRO-SAN_JUAN_DEL_RÍO,Resto del país,0,312452.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+523,2026-02-28,2026,2,Jalisco,JAL,Puerto Vallarta,JAL-PUERTO_VALLARTA,Resto del país,0,311286.6,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+357,2026-02-28,2026,2,Ciudad de México,CDMX,Tlalpan,CDMX-TLALPAN,Resto del país,0,310077.58,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1114,2026-02-28,2026,2,Michoacán,MICH,Lázaro Cárdenas,MICH-LÁZARO_CÁRDENAS,Resto del país,0,304757.65,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+685,2026-02-28,2026,2,Puebla,PUE,Teziutlán,PUE-TEZIUTLÁN,Resto del país,0,301405.42,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+651,2026-02-28,2026,2,México,MEX,Tianguistenco,MEX-TIANGUISTENCO,Resto del país,0,298305.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+648,2026-02-28,2026,2,Guanajuato,GTO,Dolores Hidalgo Cuna de la Independencia Nacional,GTO-DOLORES_HIDALGO_CUNA_DE_LA_INDEPENDENCIA_NACIONAL,Resto del país,0,297603.7,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+558,2026-02-28,2026,2,Querétaro,QRO,Pedro Escobedo,QRO-PEDRO_ESCOBEDO,Resto del país,0,296195.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+754,2026-02-28,2026,2,Sinaloa,SIN,Guasave,SIN-GUASAVE,Resto del país,0,292404.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+137,2026-02-28,2026,2,Zacatecas,ZAC,Sain Alto,ZAC-SAIN_ALTO,Resto del país,0,289110.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+400,2026-02-28,2026,2,Guanajuato,GTO,Celaya,GTO-CELAYA,Resto del país,0,284964.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+407,2026-02-28,2026,2,México,MEX,Tepetlaoxtoc,MEX-TEPETLAOXTOC,Resto del país,0,282472.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+232,2026-02-28,2026,2,Guanajuato,GTO,Salvatierra,GTO-SALVATIERRA,Resto del país,0,280287.15,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+408,2026-02-28,2026,2,Veracruz,VER,Córdoba,VER-CÓRDOBA,Resto del país,0,279803.88,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+776,2026-02-28,2026,2,Hidalgo,HGO,Tizayuca,HGO-TIZAYUCA,Resto del país,0,275456.04,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+64,2026-02-28,2026,2,San Luis Potosí,SLP,Soledad de Graciano Sánchez,SLP-SOLEDAD_DE_GRACIANO_SÁNCHEZ,Resto del país,0,272756.38,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+231,2026-02-28,2026,2,Sonora,SON,San Luis Río Colorado,SON-SAN_LUIS_RÍO_COLORADO,Resto del país,0,272080.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+133,2026-02-28,2026,2,Nayarit,NAY,Bahía de Banderas,NAY-BAHÍA_DE_BANDERAS,Resto del país,0,268472.71,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+727,2026-02-28,2026,2,Ciudad de México,CDMX,Coyoacán,CDMX-COYOACÁN,Resto del país,0,267212.11,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+821,2026-02-28,2026,2,Guerrero,GRO,Zihuatanejo de Azueta,GRO-ZIHUATANEJO_DE_AZUETA,Resto del país,0,265452.66,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+931,2026-02-28,2026,2,Querétaro,QRO,Corregidora,QRO-CORREGIDORA,Resto del país,0,265142.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+155,2026-02-28,2026,2,Oaxaca,OAX,Teotitlán de Flores Magón,OAX-TEOTITLÁN_DE_FLORES_MAGÓN,Resto del país,0,259326.03,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1030,2026-02-28,2026,2,Guanajuato,GTO,Uriangato,GTO-URIANGATO,Resto del país,0,257949.74,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+147,2026-02-28,2026,2,Ciudad de México,CDMX,Xochimilco,CDMX-XOCHIMILCO,Resto del país,0,256418.27,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1151,2026-02-28,2026,2,Michoacán,MICH,Pátzcuaro,MICH-PÁTZCUARO,Resto del país,0,254295.02,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+606,2026-02-28,2026,2,Sonora,SON,Agua Prieta,SON-AGUA_PRIETA,Resto del país,0,253173.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+317,2026-02-28,2026,2,Guanajuato,GTO,Pénjamo,GTO-PÉNJAMO,Resto del país,0,249814.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+312,2026-02-28,2026,2,Veracruz,VER,Orizaba,VER-ORIZABA,Resto del país,0,247726.27,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+23,2026-02-28,2026,2,Coahuila,COAH,Ramos Arizpe,COAH-RAMOS_ARIZPE,Resto del país,0,247104.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+346,2026-02-28,2026,2,Guerrero,GRO,Cuajinicuilapa,GRO-CUAJINICUILAPA,Resto del país,0,240185.11,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+616,2026-02-28,2026,2,Yucatán,YUC,Ticul,YUC-TICUL,Resto del país,0,229035.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+311,2026-02-28,2026,2,Guanajuato,GTO,Guanajuato,GTO-GUANAJUATO,Resto del país,0,225659.4,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+338,2026-02-28,2026,2,Veracruz,VER,Coatepec,VER-COATEPEC,Resto del país,0,224563.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+820,2026-02-28,2026,2,Guanajuato,GTO,Valle de Santiago,GTO-VALLE_DE_SANTIAGO,Resto del país,0,224390.52,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+844,2026-02-28,2026,2,Guanajuato,GTO,Acámbaro,GTO-ACÁMBARO,Resto del país,0,221961.34,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+305,2026-02-28,2026,2,Chihuahua,CHIH,Juárez,CHIH-JUÁREZ,Resto del país,0,217345.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+149,2026-02-28,2026,2,Morelos,MOR,Jiutepec,MOR-JIUTEPEC,Resto del país,0,217219.8,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1155,2026-02-28,2026,2,Veracruz,VER,Ixtaczoquitlán,VER-IXTACZOQUITLÁN,Resto del país,0,215405.4,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+916,2026-02-28,2026,2,Jalisco,JAL,Cocula,JAL-COCULA,Resto del país,0,214000.67,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+221,2026-02-28,2026,2,Guerrero,GRO,Taxco de Alarcón,GRO-TAXCO_DE_ALARCÓN,Resto del país,0,207575.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+541,2026-02-28,2026,2,Guerrero,GRO,Tepecoacuilco de Trujano,GRO-TEPECOACUILCO_DE_TRUJANO,Resto del país,0,206441.58,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+386,2026-02-28,2026,2,Veracruz,VER,Actopan,VER-ACTOPAN,Resto del país,0,206423.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+410,2026-02-28,2026,2,Puebla,PUE,San Andrés Cholula,PUE-SAN_ANDRÉS_CHOLULA,Resto del país,0,206295.15,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+65,2026-02-28,2026,2,México,MEX,Toluca,MEX-TOLUCA,Resto del país,0,204003.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+382,2026-02-28,2026,2,Jalisco,JAL,Autlán de Navarro,JAL-AUTLÁN_DE_NAVARRO,Resto del país,0,201799.15,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+518,2026-02-28,2026,2,Quintana Roo,QROO,Benito Juárez,QROO-BENITO_JUÁREZ,Resto del país,0,198098.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+118,2026-02-28,2026,2,Querétaro,QRO,Colón,QRO-COLÓN,Resto del país,0,190882.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+273,2026-02-28,2026,2,Chiapas,CHIS,Comitán de Domínguez,CHIS-COMITÁN_DE_DOMÍNGUEZ,Resto del país,0,188765.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+693,2026-02-28,2026,2,Oaxaca,OAX,Salina Cruz,OAX-SALINA_CRUZ,Resto del país,0,184620.24,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+750,2026-02-28,2026,2,Chiapas,CHIS,Huixtla,CHIS-HUIXTLA,Resto del país,0,182784.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+935,2026-02-28,2026,2,Michoacán,MICH,Cuitzeo,MICH-CUITZEO,Resto del país,0,180804.67,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+201,2026-02-28,2026,2,Oaxaca,OAX,San Juan Bautista Tuxtepec,OAX-SAN_JUAN_BAUTISTA_TUXTEPEC,Resto del país,0,180159.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+667,2026-02-28,2026,2,Ciudad de México,CDMX,Benito Juárez,CDMX-BENITO_JUÁREZ,Resto del país,0,176179.5,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+689,2026-02-28,2026,2,Sinaloa,SIN,Concordia,SIN-CONCORDIA,Resto del país,0,173050.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+870,2026-02-28,2026,2,México,MEX,Nicolás Romero,MEX-NICOLÁS_ROMERO,Resto del país,0,172128.27,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+344,2026-02-28,2026,2,Zacatecas,ZAC,Guadalupe,ZAC-GUADALUPE,Resto del país,0,168213.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1117,2026-02-28,2026,2,Chihuahua,CHIH,Cuauhtémoc,CHIH-CUAUHTÉMOC,Resto del país,0,168185.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+551,2026-02-28,2026,2,Guanajuato,GTO,Salamanca,GTO-SALAMANCA,Resto del país,0,166958.95,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+942,2026-02-28,2026,2,Veracruz,VER,Huatusco,VER-HUATUSCO,Resto del país,0,164581.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+658,2026-02-28,2026,2,Puebla,PUE,Chignahuapan,PUE-CHIGNAHUAPAN,Resto del país,0,163638.71,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+512,2026-02-28,2026,2,Jalisco,JAL,Tepatitlán de Morelos,JAL-TEPATITLÁN_DE_MORELOS,Resto del país,0,156520.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+429,2026-02-28,2026,2,Puebla,PUE,Huauchinango,PUE-HUAUCHINANGO,Resto del país,0,156476.04,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+30,2026-02-28,2026,2,Tabasco,TAB,Centro,TAB-CENTRO,Resto del país,0,154310.8,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1075,2026-02-28,2026,2,Sonora,SON,Nogales,SON-NOGALES,Resto del país,0,152035.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+633,2026-02-28,2026,2,Michoacán,MICH,Tarímbaro,MICH-TARÍMBARO,Resto del país,0,149959.85,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+873,2026-02-28,2026,2,Tlaxcala,TLAX,Huamantla,TLAX-HUAMANTLA,Resto del país,0,149450.94,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+409,2026-02-28,2026,2,México,MEX,Atlacomulco,MEX-ATLACOMULCO,Resto del país,0,149281.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+330,2026-02-28,2026,2,Zacatecas,ZAC,Jerez,ZAC-JEREZ,Resto del país,0,148769.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+84,2026-02-28,2026,2,Morelos,MOR,Cuautla,MOR-CUAUTLA,Resto del país,0,148165.42,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+336,2026-02-28,2026,2,Morelos,MOR,Temixco,MOR-TEMIXCO,Resto del país,0,146035.98,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+203,2026-02-28,2026,2,Jalisco,JAL,Acatlán de Juárez,JAL-ACATLÁN_DE_JUÁREZ,Resto del país,0,145780.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+476,2026-02-28,2026,2,Hidalgo,HGO,Tulancingo de Bravo,HGO-TULANCINGO_DE_BRAVO,Resto del país,0,144333.91,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+41,2026-02-28,2026,2,Tlaxcala,TLAX,Apizaco,TLAX-APIZACO,Resto del país,0,143975.49,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+569,2026-02-28,2026,2,Querétaro,QRO,El Marqués,QRO-EL_MARQUÉS,Resto del país,0,143237.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+735,2026-02-28,2026,2,Puebla,PUE,Coronango,PUE-CORONANGO,Resto del país,0,142978.74,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1023,2026-02-28,2026,2,México,MEX,Cuautitlán,MEX-CUAUTITLÁN,Resto del país,0,142343.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+641,2026-02-28,2026,2,Tlaxcala,TLAX,Zacatelco,TLAX-ZACATELCO,Resto del país,0,141661.24,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+692,2026-02-28,2026,2,Zacatecas,ZAC,Fresnillo,ZAC-FRESNILLO,Resto del país,0,141090.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+890,2026-02-28,2026,2,Yucatán,YUC,Valladolid,YUC-VALLADOLID,Resto del país,0,140525.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1091,2026-02-28,2026,2,Colima,COL,Colima,COL-COLIMA,Resto del país,0,138666.6,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+465,2026-02-28,2026,2,Ciudad de México,CDMX,Cuajimalpa de Morelos,CDMX-CUAJIMALPA_DE_MORELOS,Resto del país,0,137088.56,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+638,2026-02-28,2026,2,Sinaloa,SIN,Angostura,SIN-ANGOSTURA,Resto del país,0,135750.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1017,2026-02-28,2026,2,Michoacán,MICH,Maravatío,MICH-MARAVATÍO,Resto del país,0,135206.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+895,2026-02-28,2026,2,Baja California Sur,BCS,Mulegé,BCS-MULEGÉ,Resto del país,0,133200.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+516,2026-02-28,2026,2,Coahuila,COAH,San Juan de Sabinas,COAH-SAN_JUAN_DE_SABINAS,Resto del país,0,132160.68,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+565,2026-02-28,2026,2,Sinaloa,SIN,Choix,SIN-CHOIX,Resto del país,0,130980.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+296,2026-02-28,2026,2,Hidalgo,HGO,Atitalaquia,HGO-ATITALAQUIA,Resto del país,0,130627.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+785,2026-02-28,2026,2,Tlaxcala,TLAX,Tlaxcala,TLAX-TLAXCALA,Resto del país,0,129193.04,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+47,2026-02-28,2026,2,Veracruz,VER,Tlapacoyan,VER-TLAPACOYAN,Resto del país,0,129047.51,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+674,2026-02-28,2026,2,Chihuahua,CHIH,Hidalgo del Parral,CHIH-HIDALGO_DEL_PARRAL,Resto del país,0,128490.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+207,2026-02-28,2026,2,Jalisco,JAL,Arandas,JAL-ARANDAS,Resto del país,0,128371.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+333,2026-02-28,2026,2,Nayarit,NAY,Compostela,NAY-COMPOSTELA,Resto del país,0,128140.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+314,2026-02-28,2026,2,Chiapas,CHIS,Ocosingo,CHIS-OCOSINGO,Resto del país,0,127591.48,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+640,2026-02-28,2026,2,Colima,COL,Manzanillo,COL-MANZANILLO,Resto del país,0,127472.82,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+17,2026-02-28,2026,2,Guanajuato,GTO,Silao de la Victoria,GTO-SILAO_DE_LA_VICTORIA,Resto del país,0,126487.63,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+171,2026-02-28,2026,2,Guerrero,GRO,Iguala de la Independencia,GRO-IGUALA_DE_LA_INDEPENDENCIA,Resto del país,0,125152.03,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+493,2026-02-28,2026,2,Sinaloa,SIN,Elota,SIN-ELOTA,Resto del país,0,124830.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+863,2026-02-28,2026,2,Hidalgo,HGO,Actopan,HGO-ACTOPAN,Resto del país,0,124611.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+907,2026-02-28,2026,2,Sonora,SON,Guaymas,SON-GUAYMAS,Resto del país,0,123396.44,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+599,2026-02-28,2026,2,Sinaloa,SIN,Badiraguato,SIN-BADIRAGUATO,Resto del país,0,122268.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1050,2026-02-28,2026,2,Morelos,MOR,Tepoztlán,MOR-TEPOZTLÁN,Resto del país,0,119874.36,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+642,2026-02-28,2026,2,Jalisco,JAL,Guadalajara,JAL-GUADALAJARA,Resto del país,0,119715.34,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+223,2026-02-28,2026,2,Baja California Sur,BCS,Comondú,BCS-COMONDÚ,Resto del país,0,116730.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+637,2026-02-28,2026,2,Veracruz,VER,Perote,VER-PEROTE,Resto del país,0,116633.74,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+310,2026-02-28,2026,2,Sinaloa,SIN,Sinaloa,SIN-SINALOA,Resto del país,0,116610.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+612,2026-02-28,2026,2,Michoacán,MICH,Zitácuaro,MICH-ZITÁCUARO,Resto del país,0,114715.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+486,2026-02-28,2026,2,Michoacán,MICH,Erongarícuaro,MICH-ERONGARÍCUARO,Resto del país,0,114681.89,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+604,2026-02-28,2026,2,San Luis Potosí,SLP,Guadalcázar,SLP-GUADALCÁZAR,Resto del país,0,114437.73,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+334,2026-02-28,2026,2,Puebla,PUE,Cuautlancingo,PUE-CUAUTLANCINGO,Resto del país,0,113855.84,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+783,2026-02-28,2026,2,México,MEX,Amecameca,MEX-AMECAMECA,Resto del país,0,113607.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+226,2026-02-28,2026,2,Ciudad de México,CDMX,Iztacalco,CDMX-IZTACALCO,Resto del país,0,113572.57,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+622,2026-02-28,2026,2,Veracruz,VER,Coatzacoalcos,VER-COATZACOALCOS,Resto del país,0,112833.9,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+743,2026-02-28,2026,2,Puebla,PUE,Tlatlauquitepec,PUE-TLATLAUQUITEPEC,Resto del país,0,112200.6,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+261,2026-02-28,2026,2,Ciudad de México,CDMX,Venustiano Carranza,CDMX-VENUSTIANO_CARRANZA,Resto del país,0,111933.92,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+448,2026-02-28,2026,2,Veracruz,VER,Martínez de la Torre,VER-MARTÍNEZ_DE_LA_TORRE,Resto del país,0,111026.88,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+961,2026-02-28,2026,2,Chiapas,CHIS,Villaflores,CHIS-VILLAFLORES,Resto del país,0,110855.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1165,2026-02-28,2026,2,Veracruz,VER,Fortín,VER-FORTÍN,Resto del país,0,109868.88,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+924,2026-02-28,2026,2,México,MEX,Chalco,MEX-CHALCO,Resto del país,0,109769.87,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+212,2026-02-28,2026,2,Puebla,PUE,Cuetzalan del Progreso,PUE-CUETZALAN_DEL_PROGRESO,Resto del país,0,108474.6,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+478,2026-02-28,2026,2,Guerrero,GRO,Acapulco de Juárez,GRO-ACAPULCO_DE_JUÁREZ,Resto del país,0,108254.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+527,2026-02-28,2026,2,Coahuila,COAH,Acuña,COAH-ACUÑA,Resto del país,0,107196.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+999,2026-02-28,2026,2,México,MEX,San Felipe del Progreso,MEX-SAN_FELIPE_DEL_PROGRESO,Resto del país,0,106992.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+811,2026-02-28,2026,2,Michoacán,MICH,Zacapu,MICH-ZACAPU,Resto del país,0,106487.79,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1024,2026-02-28,2026,2,Guanajuato,GTO,San José Iturbide,GTO-SAN_JOSÉ_ITURBIDE,Resto del país,0,105973.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+440,2026-02-28,2026,2,Guanajuato,GTO,San Luis de la Paz,GTO-SAN_LUIS_DE_LA_PAZ,Resto del país,0,104414.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1083,2026-02-28,2026,2,Michoacán,MICH,Puruándiro,MICH-PURUÁNDIRO,Resto del país,0,104390.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+528,2026-02-28,2026,2,Morelos,MOR,Yecapixtla,MOR-YECAPIXTLA,Resto del país,0,103562.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+964,2026-02-28,2026,2,Oaxaca,OAX,Heroica Ciudad de Juchitán de Zaragoza,OAX-HEROICA_CIUDAD_DE_JUCHITÁN_DE_ZARAGOZA,Resto del país,0,103371.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+146,2026-02-28,2026,2,Zacatecas,ZAC,Zacatecas,ZAC-ZACATECAS,Resto del país,0,100901.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+767,2026-02-28,2026,2,Veracruz,VER,Jalacingo,VER-JALACINGO,Resto del país,0,100861.54,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1073,2026-02-28,2026,2,Ciudad de México,CDMX,Miguel Hidalgo,CDMX-MIGUEL_HIDALGO,Resto del país,0,100765.82,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+131,2026-02-28,2026,2,Yucatán,YUC,Motul,YUC-MOTUL,Resto del país,0,99746.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+990,2026-02-28,2026,2,Veracruz,VER,Poza Rica de Hidalgo,VER-POZA_RICA_DE_HIDALGO,Resto del país,0,99658.35,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+102,2026-02-28,2026,2,Veracruz,VER,Ixhuatlancillo,VER-IXHUATLANCILLO,Resto del país,0,99112.08,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+714,2026-02-28,2026,2,Quintana Roo,QROO,Cozumel,QROO-COZUMEL,Resto del país,0,97166.84,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+613,2026-02-28,2026,2,Sinaloa,SIN,El Fuerte,SIN-EL_FUERTE,Resto del país,0,96840.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+252,2026-02-28,2026,2,Sonora,SON,Navojoa,SON-NAVOJOA,Resto del país,0,96240.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+460,2026-02-28,2026,2,Nayarit,NAY,Santiago Ixcuintla,NAY-SANTIAGO_IXCUINTLA,Resto del país,0,95352.61,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+560,2026-02-28,2026,2,Chihuahua,CHIH,Delicias,CHIH-DELICIAS,Resto del país,0,94790.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+91,2026-02-28,2026,2,Morelos,MOR,Ayala,MOR-AYALA,Resto del país,0,93367.88,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+457,2026-02-28,2026,2,Guerrero,GRO,Tlapa de Comonfort,GRO-TLAPA_DE_COMONFORT,Resto del país,0,92320.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1172,2026-02-28,2026,2,Nayarit,NAY,Xalisco,NAY-XALISCO,Resto del país,0,91724.89,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+247,2026-02-28,2026,2,Zacatecas,ZAC,Río Grande,ZAC-RÍO_GRANDE,Resto del país,0,91711.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+479,2026-02-28,2026,2,Chiapas,CHIS,Motozintla,CHIS-MOTOZINTLA,Resto del país,0,91627.5,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+306,2026-02-28,2026,2,Guanajuato,GTO,Manuel Doblado,GTO-MANUEL_DOBLADO,Resto del país,0,91318.48,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+816,2026-02-28,2026,2,Puebla,PUE,Zacapoaxtla,PUE-ZACAPOAXTLA,Resto del país,0,90740.82,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+145,2026-02-28,2026,2,Colima,COL,Cuauhtémoc,COL-CUAUHTÉMOC,Resto del país,0,90165.5,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1048,2026-02-28,2026,2,Morelos,MOR,Emiliano Zapata,MOR-EMILIANO_ZAPATA,Resto del país,0,90103.26,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+43,2026-02-28,2026,2,Veracruz,VER,Río Blanco,VER-RÍO_BLANCO,Resto del país,0,90070.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+831,2026-02-28,2026,2,Morelos,MOR,Yautepec,MOR-YAUTEPEC,Resto del país,0,89912.44,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+951,2026-02-28,2026,2,Ciudad de México,CDMX,Azcapotzalco,CDMX-AZCAPOTZALCO,Resto del país,0,89673.71,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+782,2026-02-28,2026,2,Quintana Roo,QROO,Solidaridad,QROO-SOLIDARIDAD,Resto del país,0,89628.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+115,2026-02-28,2026,2,Sonora,SON,Huatabampo,SON-HUATABAMPO,Resto del país,0,89435.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+342,2026-02-28,2026,2,Veracruz,VER,Coscomatepec,VER-COSCOMATEPEC,Resto del país,0,89126.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+600,2026-02-28,2026,2,México,MEX,Chimalhuacán,MEX-CHIMALHUACÁN,Resto del país,0,88635.2,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+421,2026-02-28,2026,2,Veracruz,VER,San Andrés Tuxtla,VER-SAN_ANDRÉS_TUXTLA,Resto del país,0,88046.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+19,2026-02-28,2026,2,Veracruz,VER,Boca del Río,VER-BOCA_DEL_RÍO,Resto del país,0,87914.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+818,2026-02-28,2026,2,Puebla,PUE,Izúcar de Matamoros,PUE-IZÚCAR_DE_MATAMOROS,Resto del país,0,86124.42,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+290,2026-02-28,2026,2,Chiapas,CHIS,Chiapa de Corzo,CHIS-CHIAPA_DE_CORZO,Resto del país,0,85567.04,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+902,2026-02-28,2026,2,Puebla,PUE,Teteles de Avila Castillo,PUE-TETELES_DE_AVILA_CASTILLO,Resto del país,0,85450.08,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1004,2026-02-28,2026,2,Michoacán,MICH,Zamora,MICH-ZAMORA,Resto del país,0,83020.7,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1078,2026-02-28,2026,2,Puebla,PUE,Zacatlán,PUE-ZACATLÁN,Resto del país,0,81463.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+349,2026-02-28,2026,2,Sinaloa,SIN,Mocorito,SIN-MOCORITO,Resto del país,0,81450.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+729,2026-02-28,2026,2,Tamaulipas,TAMPS,Tampico,TAMPS-TAMPICO,Resto del país,0,80967.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1066,2026-02-28,2026,2,Morelos,MOR,Puente de Ixtla,MOR-PUENTE_DE_IXTLA,Resto del país,0,80901.62,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+958,2026-02-28,2026,2,Coahuila,COAH,Sabinas,COAH-SABINAS,Resto del país,0,80697.96,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+531,2026-02-28,2026,2,Puebla,PUE,Chignautla,PUE-CHIGNAUTLA,Resto del país,0,80257.34,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+32,2026-02-28,2026,2,Tlaxcala,TLAX,Chiautempan,TLAX-CHIAUTEMPAN,Resto del país,0,80154.19,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1167,2026-02-28,2026,2,Querétaro,QRO,Tequisquiapan,QRO-TEQUISQUIAPAN,Resto del país,0,79364.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+366,2026-02-28,2026,2,Colima,COL,Tecomán,COL-TECOMÁN,Resto del país,0,79022.45,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+481,2026-02-28,2026,2,México,MEX,Valle de Bravo,MEX-VALLE_DE_BRAVO,Resto del país,0,78955.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1071,2026-02-28,2026,2,Veracruz,VER,Mariano Escobedo,VER-MARIANO_ESCOBEDO,Resto del país,0,78099.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+992,2026-02-28,2026,2,Zacatecas,ZAC,Sombrerete,ZAC-SOMBRERETE,Resto del país,0,77550.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+504,2026-02-28,2026,2,Nayarit,NAY,Tuxpan,NAY-TUXPAN,Resto del país,0,77548.5,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+886,2026-02-28,2026,2,Nayarit,NAY,Ruíz,NAY-RUÍZ,Resto del país,0,77239.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+713,2026-02-28,2026,2,Tlaxcala,TLAX,San Pablo del Monte,TLAX-SAN_PABLO_DEL_MONTE,Resto del país,0,76956.4,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+455,2026-02-28,2026,2,México,MEX,Tejupilco,MEX-TEJUPILCO,Resto del país,0,75249.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+775,2026-02-28,2026,2,Chiapas,CHIS,Cintalapa,CHIS-CINTALAPA,Resto del país,0,74955.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1029,2026-02-28,2026,2,Veracruz,VER,Minatitlán,VER-MINATITLÁN,Resto del país,0,74835.6,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+443,2026-02-28,2026,2,Jalisco,JAL,Villa Hidalgo,JAL-VILLA_HIDALGO,Resto del país,0,74301.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+526,2026-02-28,2026,2,Hidalgo,HGO,Zacualtipán de Ángeles,HGO-ZACUALTIPÁN_DE_ÁNGELES,Resto del país,0,72031.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+347,2026-02-28,2026,2,Hidalgo,HGO,Tepeji del Río de Ocampo,HGO-TEPEJI_DEL_RÍO_DE_OCAMPO,Resto del país,0,70638.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+922,2026-02-28,2026,2,Veracruz,VER,Banderilla,VER-BANDERILLA,Resto del país,0,70598.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+758,2026-02-28,2026,2,Michoacán,MICH,Hidalgo,MICH-HIDALGO,Resto del país,0,70535.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+948,2026-02-28,2026,2,Puebla,PUE,Chiautla,PUE-CHIAUTLA,Resto del país,0,70481.72,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+228,2026-02-28,2026,2,Puebla,PUE,Atlixco,PUE-ATLIXCO,Resto del país,0,70407.8,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+701,2026-02-28,2026,2,Michoacán,MICH,Apatzingán,MICH-APATZINGÁN,Resto del país,0,69159.51,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+258,2026-02-28,2026,2,México,MEX,Jilotepec,MEX-JILOTEPEC,Resto del país,0,69037.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+883,2026-02-28,2026,2,Puebla,PUE,Xicotepec,PUE-XICOTEPEC,Resto del país,0,68724.41,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1095,2026-02-28,2026,2,Chiapas,CHIS,La Trinitaria,CHIS-LA_TRINITARIA,Resto del país,0,68453.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+926,2026-02-28,2026,2,Puebla,PUE,Atempan,PUE-ATEMPAN,Resto del país,0,68409.62,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+532,2026-02-28,2026,2,Sinaloa,SIN,Rosario,SIN-ROSARIO,Resto del país,0,68095.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+34,2026-02-28,2026,2,México,MEX,Tenango del Valle,MEX-TENANGO_DEL_VALLE,Resto del país,0,67925.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1045,2026-02-28,2026,2,Jalisco,JAL,Tlajomulco de Zúñiga,JAL-TLAJOMULCO_DE_ZÚÑIGA,Resto del país,0,67733.18,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+412,2026-02-28,2026,2,Chiapas,CHIS,Palenque,CHIS-PALENQUE,Resto del país,0,67285.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+278,2026-02-28,2026,2,Chiapas,CHIS,Escuintla,CHIS-ESCUINTLA,Resto del país,0,66456.6,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1112,2026-02-28,2026,2,Querétaro,QRO,Amealco de Bonfil,QRO-AMEALCO_DE_BONFIL,Resto del país,0,65978.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+562,2026-02-28,2026,2,Michoacán,MICH,Gabriel Zamora,MICH-GABRIEL_ZAMORA,Resto del país,0,65444.99,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+387,2026-02-28,2026,2,Jalisco,JAL,Cihuatlán,JAL-CIHUATLÁN,Resto del país,0,64939.5,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+643,2026-02-28,2026,2,Veracruz,VER,Nogales,VER-NOGALES,Resto del país,0,64750.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+980,2026-02-28,2026,2,Guanajuato,GTO,San Felipe,GTO-SAN_FELIPE,Resto del país,0,64381.31,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+190,2026-02-28,2026,2,México,MEX,Tenancingo,MEX-TENANCINGO,Resto del país,0,64034.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+299,2026-02-28,2026,2,Puebla,PUE,Xochiapulco,PUE-XOCHIAPULCO,Resto del país,0,62600.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+578,2026-02-28,2026,2,Oaxaca,OAX,Matías Romero Avendaño,OAX-MATÍAS_ROMERO_AVENDAÑO,Resto del país,0,61395.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+184,2026-02-28,2026,2,Veracruz,VER,Camerino Z. Mendoza,VER-CAMERINO_Z._MENDOZA,Resto del país,0,61350.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+483,2026-02-28,2026,2,Jalisco,JAL,Tomatlán,JAL-TOMATLÁN,Resto del país,0,61216.8,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+623,2026-02-28,2026,2,Chiapas,CHIS,Frontera Comalapa,CHIS-FRONTERA_COMALAPA,Resto del país,0,61128.06,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1093,2026-02-28,2026,2,Puebla,PUE,Ocoyucan,PUE-OCOYUCAN,Resto del país,0,61019.24,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+216,2026-02-28,2026,2,Nayarit,NAY,San Blas,NAY-SAN_BLAS,Resto del país,0,61018.05,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+208,2026-02-28,2026,2,Veracruz,VER,Atzalan,VER-ATZALAN,Resto del país,0,60868.42,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+761,2026-02-28,2026,2,México,MEX,Ixtapaluca,MEX-IXTAPALUCA,Resto del país,0,60593.3,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+906,2026-02-28,2026,2,Veracruz,VER,Ixhuatlán del Café,VER-IXHUATLÁN_DEL_CAFÉ,Resto del país,0,60063.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+970,2026-02-28,2026,2,Tabasco,TAB,Cárdenas,TAB-CÁRDENAS,Resto del país,0,59232.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1103,2026-02-28,2026,2,Michoacán,MICH,Zinapécuaro,MICH-ZINAPÉCUARO,Resto del país,0,58623.63,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+628,2026-02-28,2026,2,Tlaxcala,TLAX,Papalotla de Xicohténcatl,TLAX-PAPALOTLA_DE_XICOHTÉNCATL,Resto del país,0,57736.04,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+215,2026-02-28,2026,2,Puebla,PUE,Zaragoza,PUE-ZARAGOZA,Resto del país,0,57730.56,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+819,2026-02-28,2026,2,Puebla,PUE,Oriental,PUE-ORIENTAL,Resto del país,0,57153.92,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+688,2026-02-28,2026,2,Puebla,PUE,Yaonáhuac,PUE-YAONÁHUAC,Resto del país,0,56795.08,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+26,2026-02-28,2026,2,Nayarit,NAY,Ixtlán del Río,NAY-IXTLÁN_DEL_RÍO,Resto del país,0,56358.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+83,2026-02-28,2026,2,Chiapas,CHIS,Tonalá,CHIS-TONALÁ,Resto del país,0,56185.8,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+845,2026-02-28,2026,2,Puebla,PUE,Huehuetlán el Chico,PUE-HUEHUETLÁN_EL_CHICO,Resto del país,0,55094.7,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+288,2026-02-28,2026,2,Tlaxcala,TLAX,Contla de Juan Cuamatzi,TLAX-CONTLA_DE_JUAN_CUAMATZI,Resto del país,0,55000.04,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+180,2026-02-28,2026,2,México,MEX,Texcoco,MEX-TEXCOCO,Resto del país,0,54785.68,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1080,2026-02-28,2026,2,Sinaloa,SIN,Escuinapa,SIN-ESCUINAPA,Resto del país,0,54600.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1041,2026-02-28,2026,2,Michoacán,MICH,Tuzantla,MICH-TUZANTLA,Resto del país,0,54565.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+56,2026-02-28,2026,2,Sinaloa,SIN,Salvador Alvarado,SIN-SALVADOR_ALVARADO,Resto del país,0,54210.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+271,2026-02-28,2026,2,Guanajuato,GTO,Cortazar,GTO-CORTAZAR,Resto del país,0,54102.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1125,2026-02-28,2026,2,Yucatán,YUC,Progreso,YUC-PROGRESO,Resto del país,0,54089.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+656,2026-02-28,2026,2,Jalisco,JAL,Ameca,JAL-AMECA,Resto del país,0,53961.05,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+63,2026-02-28,2026,2,Veracruz,VER,Xico,VER-XICO,Resto del país,0,53480.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+432,2026-02-28,2026,2,Michoacán,MICH,La Huacana,MICH-LA_HUACANA,Resto del país,0,53406.62,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1179,2026-02-28,2026,2,Chiapas,CHIS,Pijijiapan,CHIS-PIJIJIAPAN,Resto del país,0,53298.1,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1056,2026-02-28,2026,2,Veracruz,VER,Altotonga,VER-ALTOTONGA,Resto del país,0,53238.42,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+797,2026-02-28,2026,2,Michoacán,MICH,Ario,MICH-ARIO,Resto del país,0,52438.81,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+454,2026-02-28,2026,2,Tlaxcala,TLAX,Apetatitlán de Antonio Carvajal,TLAX-APETATITLÁN_DE_ANTONIO_CARVAJAL,Resto del país,0,52346.78,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1094,2026-02-28,2026,2,Morelos,MOR,Zacatepec,MOR-ZACATEPEC,Resto del país,0,52186.08,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+174,2026-02-28,2026,2,Chiapas,CHIS,Suchiate,CHIS-SUCHIATE,Resto del país,0,52174.43,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1037,2026-02-28,2026,2,Coahuila,COAH,Parras,COAH-PARRAS,Resto del país,0,52114.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+241,2026-02-28,2026,2,México,MEX,La Paz,MEX-LA_PAZ,Resto del país,0,52050.05,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+272,2026-02-28,2026,2,Jalisco,JAL,Ocotlán,JAL-OCOTLÁN,Resto del país,0,51758.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+784,2026-02-28,2026,2,Chihuahua,CHIH,Jiménez,CHIH-JIMÉNEZ,Resto del país,0,50460.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+853,2026-02-28,2026,2,Puebla,PUE,Juan C. Bonilla,PUE-JUAN_C._BONILLA,Resto del país,0,50444.34,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1115,2026-02-28,2026,2,Morelos,MOR,Jojutla,MOR-JOJUTLA,Resto del país,0,50314.72,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+192,2026-02-28,2026,2,Morelos,MOR,Tlaquiltenango,MOR-TLAQUILTENANGO,Resto del país,0,50262.44,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+179,2026-02-28,2026,2,Tlaxcala,TLAX,Totolac,TLAX-TOTOLAC,Resto del país,0,49984.54,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+326,2026-02-28,2026,2,Puebla,PUE,Acajete,PUE-ACAJETE,Resto del país,0,49690.75,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+360,2026-02-28,2026,2,Sonora,SON,Etchojoa,SON-ETCHOJOA,Resto del país,0,49080.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+106,2026-02-28,2026,2,Zacatecas,ZAC,Loreto,ZAC-LORETO,Resto del país,0,48880.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+822,2026-02-28,2026,2,Michoacán,MICH,Huetamo,MICH-HUETAMO,Resto del país,0,48751.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+991,2026-02-28,2026,2,Puebla,PUE,Ayotoxco de Guerrero,PUE-AYOTOXCO_DE_GUERRERO,Resto del país,0,48351.54,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+515,2026-02-28,2026,2,Jalisco,JAL,Lagos de Moreno,JAL-LAGOS_DE_MORENO,Resto del país,0,47325.84,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+971,2026-02-28,2026,2,Chiapas,CHIS,Berriozábal,CHIS-BERRIOZÁBAL,Resto del país,0,46914.21,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+702,2026-02-28,2026,2,Michoacán,MICH,Quiroga,MICH-QUIROGA,Resto del país,0,46863.18,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1055,2026-02-28,2026,2,Guanajuato,GTO,Yuriria,GTO-YURIRIA,Resto del país,0,46831.45,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+941,2026-02-28,2026,2,México,MEX,Villa Guerrero,MEX-VILLA_GUERRERO,Resto del país,0,46353.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+468,2026-02-28,2026,2,Hidalgo,HGO,Huasca de Ocampo,HGO-HUASCA_DE_OCAMPO,Resto del país,0,46131.54,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1142,2026-02-28,2026,2,Guanajuato,GTO,Apaseo el Alto,GTO-APASEO_EL_ALTO,Resto del país,0,46120.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+592,2026-02-28,2026,2,México,MEX,Tepotzotlán,MEX-TEPOTZOTLÁN,Resto del país,0,45397.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+434,2026-02-28,2026,2,México,MEX,Tlalmanalco,MEX-TLALMANALCO,Resto del país,0,45308.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+655,2026-02-28,2026,2,Puebla,PUE,Hueyapan,PUE-HUEYAPAN,Resto del país,0,45156.04,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+151,2026-02-28,2026,2,Veracruz,VER,Paso de Ovejas,VER-PASO_DE_OVEJAS,Resto del país,0,44031.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+556,2026-02-28,2026,2,Puebla,PUE,Santa Isabel Cholula,PUE-SANTA_ISABEL_CHOLULA,Resto del país,0,43644.22,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+227,2026-02-28,2026,2,Hidalgo,HGO,Mineral de la Reforma,HGO-MINERAL_DE_LA_REFORMA,Resto del país,0,43147.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+411,2026-02-28,2026,2,Veracruz,VER,Chocamán,VER-CHOCAMÁN,Resto del país,0,43092.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+348,2026-02-28,2026,2,Durango,DGO,Guadalupe Victoria,DGO-GUADALUPE_VICTORIA,Resto del país,0,43068.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+59,2026-02-28,2026,2,Michoacán,MICH,Cherán,MICH-CHERÁN,Resto del país,0,43012.61,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+69,2026-02-28,2026,2,Puebla,PUE,San Jerónimo Tecuanipan,PUE-SAN_JERÓNIMO_TECUANIPAN,Resto del país,0,42987.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+608,2026-02-28,2026,2,Quintana Roo,QROO,Tulum,QROO-TULUM,Resto del país,0,42880.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+712,2026-02-28,2026,2,Quintana Roo,QROO,Isla Mujeres,QROO-ISLA_MUJERES,Resto del país,0,42718.97,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+835,2026-02-28,2026,2,Michoacán,MICH,Paracho,MICH-PARACHO,Resto del país,0,42706.48,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+362,2026-02-28,2026,2,México,MEX,Ixtlahuaca,MEX-IXTLAHUACA,Resto del país,0,42610.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+403,2026-02-28,2026,2,Puebla,PUE,Xiutetelco,PUE-XIUTETELCO,Resto del país,0,41954.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1062,2026-02-28,2026,2,Guanajuato,GTO,Moroleón,GTO-MOROLEÓN,Resto del país,0,41655.62,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+865,2026-02-28,2026,2,Jalisco,JAL,Sayula,JAL-SAYULA,Resto del país,0,41330.71,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+262,2026-02-28,2026,2,México,MEX,Juchitepec,MEX-JUCHITEPEC,Resto del país,0,41146.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+956,2026-02-28,2026,2,Hidalgo,HGO,Epazoyucan,HGO-EPAZOYUCAN,Resto del país,0,41125.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+696,2026-02-28,2026,2,México,MEX,Almoloya de Juárez,MEX-ALMOLOYA_DE_JUÁREZ,Resto del país,0,41045.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+8,2026-02-28,2026,2,Zacatecas,ZAC,Cañitas de Felipe Pescador,ZAC-CAÑITAS_DE_FELIPE_PESCADOR,Resto del país,0,40890.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+196,2026-02-28,2026,2,Tabasco,TAB,Macuspana,TAB-MACUSPANA,Resto del país,0,40632.8,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+879,2026-02-28,2026,2,Sonora,SON,Caborca,SON-CABORCA,Resto del país,0,40515.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+945,2026-02-28,2026,2,Morelos,MOR,Tepalcingo,MOR-TEPALCINGO,Resto del país,0,40485.78,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+989,2026-02-28,2026,2,Puebla,PUE,San Salvador el Seco,PUE-SAN_SALVADOR_EL_SECO,Resto del país,0,40439.53,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+911,2026-02-28,2026,2,Chiapas,CHIS,Las Margaritas,CHIS-LAS_MARGARITAS,Resto del país,0,40115.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+548,2026-02-28,2026,2,Zacatecas,ZAC,Tlaltenango de Sánchez Román,ZAC-TLALTENANGO_DE_SÁNCHEZ_ROMÁN,Resto del país,0,40063.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+937,2026-02-28,2026,2,Puebla,PUE,Tenampulco,PUE-TENAMPULCO,Resto del país,0,39992.04,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+921,2026-02-28,2026,2,México,MEX,Chapa de Mota,MEX-CHAPA_DE_MOTA,Resto del país,0,39561.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+475,2026-02-28,2026,2,Puebla,PUE,Ajalpan,PUE-AJALPAN,Resto del país,0,39524.26,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+855,2026-02-28,2026,2,Chihuahua,CHIH,Ojinaga,CHIH-OJINAGA,Resto del país,0,39365.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+404,2026-02-28,2026,2,Michoacán,MICH,Panindícuaro,MICH-PANINDÍCUARO,Resto del país,0,39350.7,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+301,2026-02-28,2026,2,Veracruz,VER,La Perla,VER-LA_PERLA,Resto del país,0,39188.8,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+871,2026-02-28,2026,2,Michoacán,MICH,Tangancícuaro,MICH-TANGANCÍCUARO,Resto del país,0,38614.1,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+485,2026-02-28,2026,2,Michoacán,MICH,Jacona,MICH-JACONA,Resto del país,0,38387.2,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+370,2026-02-28,2026,2,Michoacán,MICH,Los Reyes,MICH-LOS_REYES,Resto del país,0,38290.2,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+489,2026-02-28,2026,2,Quintana Roo,QROO,Othón P. Blanco,QROO-OTHÓN_P._BLANCO,Resto del país,0,38290.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+378,2026-02-28,2026,2,Veracruz,VER,Amatlán de los Reyes,VER-AMATLÁN_DE_LOS_REYES,Resto del país,0,38245.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+491,2026-02-28,2026,2,Nayarit,NAY,Acaponeta,NAY-ACAPONETA,Resto del país,0,38164.61,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+122,2026-02-28,2026,2,Puebla,PUE,Tepeyahualco,PUE-TEPEYAHUALCO,Resto del país,0,38069.48,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+607,2026-02-28,2026,2,Jalisco,JAL,Tuxpan,JAL-TUXPAN,Resto del país,0,38067.78,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1077,2026-02-28,2026,2,Jalisco,JAL,Tamazula de Gordiano,JAL-TAMAZULA_DE_GORDIANO,Resto del país,0,38045.7,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+777,2026-02-28,2026,2,Tlaxcala,TLAX,Teolocholco,TLAX-TEOLOCHOLCO,Resto del país,0,37888.04,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+361,2026-02-28,2026,2,México,MEX,Jocotitlán,MEX-JOCOTITLÁN,Resto del país,0,37772.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+10,2026-02-28,2026,2,Michoacán,MICH,Sahuayo,MICH-SAHUAYO,Resto del país,0,37712.57,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+40,2026-02-28,2026,2,Zacatecas,ZAC,Jalpa,ZAC-JALPA,Resto del país,0,37560.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+136,2026-02-28,2026,2,México,MEX,Cuautitlán Izcalli,MEX-CUAUTITLÁN_IZCALLI,Resto del país,0,37557.27,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+353,2026-02-28,2026,2,Veracruz,VER,Rafael Delgado,VER-RAFAEL_DELGADO,Resto del país,0,37230.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+652,2026-02-28,2026,2,Veracruz,VER,Catemaco,VER-CATEMACO,Resto del país,0,37011.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1086,2026-02-28,2026,2,Puebla,PUE,Chietla,PUE-CHIETLA,Resto del país,0,36906.87,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+832,2026-02-28,2026,2,Nayarit,NAY,Santa María del Oro,NAY-SANTA_MARÍA_DEL_ORO,Resto del país,0,36778.44,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+673,2026-02-28,2026,2,Guerrero,GRO,Eduardo Neri,GRO-EDUARDO_NERI,Resto del país,0,36738.59,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1108,2026-02-28,2026,2,México,MEX,Xalatlaco,MEX-XALATLACO,Resto del país,0,36147.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+719,2026-02-28,2026,2,Morelos,MOR,Tetela del Volcán,MOR-TETELA_DEL_VOLCÁN,Resto del país,0,36020.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+533,2026-02-28,2026,2,Morelos,MOR,Xochitepec,MOR-XOCHITEPEC,Resto del país,0,35784.9,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+101,2026-02-28,2026,2,Puebla,PUE,Tecamachalco,PUE-TECAMACHALCO,Resto del país,0,35487.7,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+975,2026-02-28,2026,2,Chiapas,CHIS,Mapastepec,CHIS-MAPASTEPEC,Resto del país,0,35411.6,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+374,2026-02-28,2026,2,Michoacán,MICH,Salvador Escalante,MICH-SALVADOR_ESCALANTE,Resto del país,0,35206.97,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+860,2026-02-28,2026,2,Tlaxcala,TLAX,La Magdalena Tlaltelulco,TLAX-LA_MAGDALENA_TLALTELULCO,Resto del país,0,34749.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1074,2026-02-28,2026,2,México,MEX,Tultitlán,MEX-TULTITLÁN,Resto del país,0,34674.59,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+718,2026-02-28,2026,2,Chiapas,CHIS,San Fernando,CHIS-SAN_FERNANDO,Resto del país,0,34477.47,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+52,2026-02-28,2026,2,Chiapas,CHIS,Pichucalco,CHIS-PICHUCALCO,Resto del país,0,34369.8,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+78,2026-02-28,2026,2,Tlaxcala,TLAX,Amaxac de Guerrero,TLAX-AMAXAC_DE_GUERRERO,Resto del país,0,34246.04,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+97,2026-02-28,2026,2,Guerrero,GRO,Chilapa de Álvarez,GRO-CHILAPA_DE_ÁLVAREZ,Resto del país,0,34192.82,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1152,2026-02-28,2026,2,Jalisco,JAL,San Pedro Tlaquepaque,JAL-SAN_PEDRO_TLAQUEPAQUE,Resto del país,0,34145.34,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+245,2026-02-28,2026,2,Chiapas,CHIS,Cacahoatán,CHIS-CACAHOATÁN,Resto del país,0,33989.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+13,2026-02-28,2026,2,Veracruz,VER,Las Choapas,VER-LAS_CHOAPAS,Resto del país,0,33949.3,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+459,2026-02-28,2026,2,Puebla,PUE,Chalchicomula de Sesma,PUE-CHALCHICOMULA_DE_SESMA,Resto del país,0,33918.68,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+576,2026-02-28,2026,2,Tabasco,TAB,Nacajuca,TAB-NACAJUCA,Resto del país,0,33853.33,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+356,2026-02-28,2026,2,Puebla,PUE,San Martín Texmelucan,PUE-SAN_MARTÍN_TEXMELUCAN,Resto del país,0,33798.16,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1126,2026-02-28,2026,2,Puebla,PUE,Libres,PUE-LIBRES,Resto del país,0,33629.66,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+519,2026-02-28,2026,2,Oaxaca,OAX,Santo Domingo Tehuantepec,OAX-SANTO_DOMINGO_TEHUANTEPEC,Resto del país,0,33545.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+263,2026-02-28,2026,2,Oaxaca,OAX,Ciudad Ixtepec,OAX-CIUDAD_IXTEPEC,Resto del país,0,33520.5,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+626,2026-02-28,2026,2,Veracruz,VER,Medellín de Bravo,VER-MEDELLÍN_DE_BRAVO,Resto del país,0,33455.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+725,2026-02-28,2026,2,Hidalgo,HGO,Tula de Allende,HGO-TULA_DE_ALLENDE,Resto del país,0,33167.67,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+609,2026-02-28,2026,2,México,MEX,Zinacantepec,MEX-ZINACANTEPEC,Resto del país,0,33074.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+976,2026-02-28,2026,2,Puebla,PUE,Acateno,PUE-ACATENO,Resto del país,0,32911.54,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+579,2026-02-28,2026,2,Puebla,PUE,Esperanza,PUE-ESPERANZA,Resto del país,0,32625.91,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+123,2026-02-28,2026,2,México,MEX,Temascaltepec,MEX-TEMASCALTEPEC,Resto del país,0,32582.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+659,2026-02-28,2026,2,Puebla,PUE,Zautla,PUE-ZAUTLA,Resto del país,0,32484.71,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+627,2026-02-28,2026,2,Puebla,PUE,Tehuitzingo,PUE-TEHUITZINGO,Resto del país,0,32275.43,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+426,2026-02-28,2026,2,Veracruz,VER,Misantla,VER-MISANTLA,Resto del país,0,32226.88,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+505,2026-02-28,2026,2,México,MEX,Donato Guerra,MEX-DONATO_GUERRA,Resto del país,0,32185.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+364,2026-02-28,2026,2,Veracruz,VER,Santiago Tuxtla,VER-SANTIAGO_TUXTLA,Resto del país,0,32151.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+876,2026-02-28,2026,2,Michoacán,MICH,Charo,MICH-CHARO,Resto del país,0,31935.99,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1081,2026-02-28,2026,2,Michoacán,MICH,Tuxpan,MICH-TUXPAN,Resto del país,0,31911.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+183,2026-02-28,2026,2,Guerrero,GRO,Huitzuco de los Figueroa,GRO-HUITZUCO_DE_LOS_FIGUEROA,Resto del país,0,31704.51,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1,2026-02-28,2026,2,Puebla,PUE,Venustiano Carranza,PUE-VENUSTIANO_CARRANZA,Resto del país,0,31594.12,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+966,2026-02-28,2026,2,Chihuahua,CHIH,Camargo,CHIH-CAMARGO,Resto del país,0,31485.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+968,2026-02-28,2026,2,Hidalgo,HGO,Cuautepec de Hinojosa,HGO-CUAUTEPEC_DE_HINOJOSA,Resto del país,0,31451.54,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+884,2026-02-28,2026,2,Jalisco,JAL,Huejúcar,JAL-HUEJÚCAR,Resto del país,0,31410.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+645,2026-02-28,2026,2,Chihuahua,CHIH,Ahumada,CHIH-AHUMADA,Resto del país,0,31309.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+309,2026-02-28,2026,2,Sonora,SON,Nacozari de García,SON-NACOZARI_DE_GARCÍA,Resto del país,0,31140.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+825,2026-02-28,2026,2,Hidalgo,HGO,Zempoala,HGO-ZEMPOALA,Resto del país,0,31094.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+949,2026-02-28,2026,2,Puebla,PUE,Tepeaca,PUE-TEPEACA,Resto del país,0,31067.28,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+675,2026-02-28,2026,2,Oaxaca,OAX,San Pedro Pochutla,OAX-SAN_PEDRO_POCHUTLA,Resto del país,0,31047.93,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+742,2026-02-28,2026,2,Veracruz,VER,Soledad de Doblado,VER-SOLEDAD_DE_DOBLADO,Resto del país,0,30714.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1116,2026-02-28,2026,2,Puebla,PUE,Tecali de Herrera,PUE-TECALI_DE_HERRERA,Resto del país,0,30649.52,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+119,2026-02-28,2026,2,Michoacán,MICH,Jiquilpan,MICH-JIQUILPAN,Resto del país,0,30599.91,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1120,2026-02-28,2026,2,Veracruz,VER,Cosamaloapan de Carpio,VER-COSAMALOAPAN_DE_CARPIO,Resto del país,0,30264.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+885,2026-02-28,2026,2,Veracruz,VER,Tlaltetela,VER-TLALTETELA,Resto del país,0,30244.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+520,2026-02-28,2026,2,Hidalgo,HGO,Acaxochitlán,HGO-ACAXOCHITLÁN,Resto del país,0,30021.54,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+446,2026-02-28,2026,2,Zacatecas,ZAC,Juan Aldama,ZAC-JUAN_ALDAMA,Resto del país,0,30000.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+896,2026-02-28,2026,2,Tlaxcala,TLAX,Natívitas,TLAX-NATÍVITAS,Resto del país,0,29915.07,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+27,2026-02-28,2026,2,Puebla,PUE,Hueytamalco,PUE-HUEYTAMALCO,Resto del país,0,29771.04,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+116,2026-02-28,2026,2,Puebla,PUE,San Miguel Xoxtla,PUE-SAN_MIGUEL_XOXTLA,Resto del país,0,29585.46,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+596,2026-02-28,2026,2,Jalisco,JAL,Yahualica de González Gallo,JAL-YAHUALICA_DE_GONZÁLEZ_GALLO,Resto del país,0,29285.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+929,2026-02-28,2026,2,México,MEX,Jaltenco,MEX-JALTENCO,Resto del país,0,29181.75,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+335,2026-02-28,2026,2,México,MEX,Capulhuac,MEX-CAPULHUAC,Resto del país,0,29119.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+522,2026-02-28,2026,2,Querétaro,QRO,Ezequiel Montes,QRO-EZEQUIEL_MONTES,Resto del país,0,28940.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+368,2026-02-28,2026,2,Tlaxcala,TLAX,Xaloztoc,TLAX-XALOZTOC,Resto del país,0,28490.64,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+308,2026-02-28,2026,2,Veracruz,VER,Uxpanapa,VER-UXPANAPA,Resto del país,0,28335.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+385,2026-02-28,2026,2,México,MEX,Acolman,MEX-ACOLMAN,Resto del país,0,28249.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1133,2026-02-28,2026,2,Tlaxcala,TLAX,Calpulalpan,TLAX-CALPULALPAN,Resto del país,0,28244.3,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+324,2026-02-28,2026,2,México,MEX,Ixtapan de la Sal,MEX-IXTAPAN_DE_LA_SAL,Resto del país,0,28234.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+124,2026-02-28,2026,2,Guerrero,GRO,Atenango del Río,GRO-ATENANGO_DEL_RÍO,Resto del país,0,28177.62,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+439,2026-02-28,2026,2,Tabasco,TAB,Tenosique,TAB-TENOSIQUE,Resto del país,0,28088.84,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+186,2026-02-28,2026,2,Hidalgo,HGO,Tepeapulco,HGO-TEPEAPULCO,Resto del país,0,28010.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+666,2026-02-28,2026,2,Veracruz,VER,La Antigua,VER-LA_ANTIGUA,Resto del país,0,27990.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1137,2026-02-28,2026,2,Colima,COL,Villa de Álvarez,COL-VILLA_DE_ÁLVAREZ,Resto del país,0,27957.9,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1005,2026-02-28,2026,2,Zacatecas,ZAC,Ojocaliente,ZAC-OJOCALIENTE,Resto del país,0,27840.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+846,2026-02-28,2026,2,Sonora,SON,Santa Ana,SON-SANTA_ANA,Resto del país,0,27600.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1168,2026-02-28,2026,2,Chiapas,CHIS,Acala,CHIS-ACALA,Resto del país,0,27599.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1053,2026-02-28,2026,2,Veracruz,VER,Atzacan,VER-ATZACAN,Resto del país,0,27540.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+977,2026-02-28,2026,2,Tlaxcala,TLAX,El Carmen Tequexquitla,TLAX-EL_CARMEN_TEQUEXQUITLA,Resto del país,0,27424.91,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+379,2026-02-28,2026,2,Michoacán,MICH,Tancítaro,MICH-TANCÍTARO,Resto del país,0,27299.85,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1039,2026-02-28,2026,2,Tlaxcala,TLAX,Xicohtzinco,TLAX-XICOHTZINCO,Resto del país,0,27272.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+521,2026-02-28,2026,2,Tlaxcala,TLAX,Tetlatlahuca,TLAX-TETLATLAHUCA,Resto del país,0,27225.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+292,2026-02-28,2026,2,Tlaxcala,TLAX,Santa Cruz Tlaxcala,TLAX-SANTA_CRUZ_TLAXCALA,Resto del país,0,27214.54,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+62,2026-02-28,2026,2,Veracruz,VER,Acultzingo,VER-ACULTZINGO,Resto del país,0,27210.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1070,2026-02-28,2026,2,Tlaxcala,TLAX,Tetla de la Solidaridad,TLAX-TETLA_DE_LA_SOLIDARIDAD,Resto del país,0,27170.04,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+444,2026-02-28,2026,2,Morelos,MOR,Huitzilac,MOR-HUITZILAC,Resto del país,0,26973.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1042,2026-02-28,2026,2,Puebla,PUE,Tlahuapan,PUE-TLAHUAPAN,Resto del país,0,26931.97,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+318,2026-02-28,2026,2,Veracruz,VER,Tierra Blanca,VER-TIERRA_BLANCA,Resto del país,0,26865.12,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+266,2026-02-28,2026,2,Veracruz,VER,Atoyac,VER-ATOYAC,Resto del país,0,26810.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+497,2026-02-28,2026,2,Campeche,CAMP,Hopelchén,CAMP-HOPELCHÉN,Resto del país,0,26730.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+249,2026-02-28,2026,2,México,MEX,Coatepec Harinas,MEX-COATEPEC_HARINAS,Resto del país,0,26619.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+798,2026-02-28,2026,2,Veracruz,VER,San Rafael,VER-SAN_RAFAEL,Resto del país,0,26556.44,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+33,2026-02-28,2026,2,Chiapas,CHIS,Arriaga,CHIS-ARRIAGA,Resto del país,0,26534.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+95,2026-02-28,2026,2,México,MEX,Acambay de Ruíz Castañeda,MEX-ACAMBAY_DE_RUÍZ_CASTAÑEDA,Resto del país,0,26491.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+908,2026-02-28,2026,2,Tlaxcala,TLAX,Tenancingo,TLAX-TENANCINGO,Resto del país,0,26359.18,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1033,2026-02-28,2026,2,Veracruz,VER,Alvarado,VER-ALVARADO,Resto del país,0,26334.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+848,2026-02-28,2026,2,Michoacán,MICH,Senguio,MICH-SENGUIO,Resto del país,0,26164.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+786,2026-02-28,2026,2,Veracruz,VER,Tlacotalpan,VER-TLACOTALPAN,Resto del país,0,26124.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+679,2026-02-28,2026,2,Puebla,PUE,Acatzingo,PUE-ACATZINGO,Resto del país,0,25818.05,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+12,2026-02-28,2026,2,Puebla,PUE,Atzitzintla,PUE-ATZITZINTLA,Resto del país,0,25540.68,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+414,2026-02-28,2026,2,Nayarit,NAY,Jala,NAY-JALA,Resto del país,0,25509.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+954,2026-02-28,2026,2,Tlaxcala,TLAX,Tlaxco,TLAX-TLAXCO,Resto del país,0,25390.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+691,2026-02-28,2026,2,Puebla,PUE,Palmar de Bravo,PUE-PALMAR_DE_BRAVO,Resto del país,0,25319.99,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+695,2026-02-28,2026,2,Durango,DGO,Poanas,DGO-POANAS,Resto del país,0,25185.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+265,2026-02-28,2026,2,Veracruz,VER,Tuxpan,VER-TUXPAN,Resto del país,0,25173.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+602,2026-02-28,2026,2,Hidalgo,HGO,Santiago Tulantepec de Lugo Guerrero,HGO-SANTIAGO_TULANTEPEC_DE_LUGO_GUERRERO,Resto del país,0,25011.04,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+678,2026-02-28,2026,2,Hidalgo,HGO,Metepec,HGO-METEPEC,Resto del país,0,25011.04,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+394,2026-02-28,2026,2,Chiapas,CHIS,Siltepec,CHIS-SILTEPEC,Resto del país,0,24908.5,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+365,2026-02-28,2026,2,Nayarit,NAY,Ahuacatlán,NAY-AHUACATLÁN,Resto del país,0,24824.1,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1043,2026-02-28,2026,2,Veracruz,VER,Comapa,VER-COMAPA,Resto del país,0,24741.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1059,2026-02-28,2026,2,Veracruz,VER,Tihuatlán,VER-TIHUATLÁN,Resto del país,0,24740.42,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1044,2026-02-28,2026,2,Puebla,PUE,Huejotzingo,PUE-HUEJOTZINGO,Resto del país,0,24716.66,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+117,2026-02-28,2026,2,Puebla,PUE,Cuyoaco,PUE-CUYOACO,Resto del país,0,24456.3,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+242,2026-02-28,2026,2,Jalisco,JAL,Mascota,JAL-MASCOTA,Resto del país,0,24440.03,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1063,2026-02-28,2026,2,Tlaxcala,TLAX,Panotla,TLAX-PANOTLA,Resto del país,0,24437.37,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+345,2026-02-28,2026,2,Veracruz,VER,Zentla,VER-ZENTLA,Resto del país,0,24300.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+665,2026-02-28,2026,2,Hidalgo,HGO,Metztitlán,HGO-METZTITLÁN,Resto del país,0,23988.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+51,2026-02-28,2026,2,Veracruz,VER,Cuitláhuac,VER-CUITLÁHUAC,Resto del país,0,23979.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1147,2026-02-28,2026,2,Veracruz,VER,Villa Aldama,VER-VILLA_ALDAMA,Resto del país,0,23922.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+653,2026-02-28,2026,2,Veracruz,VER,Cosautlán de Carvajal,VER-COSAUTLÁN_DE_CARVAJAL,Resto del país,0,23900.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+657,2026-02-28,2026,2,Jalisco,JAL,Tequila,JAL-TEQUILA,Resto del país,0,23699.05,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+898,2026-02-28,2026,2,Hidalgo,HGO,Acatlán,HGO-ACATLÁN,Resto del país,0,23626.28,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+54,2026-02-28,2026,2,Tlaxcala,TLAX,Tzompantepec,TLAX-TZOMPANTEPEC,Resto del país,0,23621.54,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1171,2026-02-28,2026,2,Tlaxcala,TLAX,Yauhquemehcan,TLAX-YAUHQUEMEHCAN,Resto del país,0,23621.54,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+11,2026-02-28,2026,2,Sonora,SON,Moctezuma,SON-MOCTEZUMA,Resto del país,0,23592.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+199,2026-02-28,2026,2,Veracruz,VER,Alto Lucero de Gutiérrez Barrios,VER-ALTO_LUCERO_DE_GUTIÉRREZ_BARRIOS,Resto del país,0,23470.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+220,2026-02-28,2026,2,Puebla,PUE,San Salvador Huixcolotla,PUE-SAN_SALVADOR_HUIXCOLOTLA,Resto del país,0,23392.28,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+182,2026-02-28,2026,2,Veracruz,VER,Totutla,VER-TOTUTLA,Resto del país,0,23343.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1027,2026-02-28,2026,2,Zacatecas,ZAC,Morelos,ZAC-MORELOS,Resto del país,0,23301.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+461,2026-02-28,2026,2,Puebla,PUE,Tepeojuma,PUE-TEPEOJUMA,Resto del país,0,23184.95,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+849,2026-02-28,2026,2,Puebla,PUE,Tepanco de López,PUE-TEPANCO_DE_LÓPEZ,Resto del país,0,23153.75,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+185,2026-02-28,2026,2,San Luis Potosí,SLP,Ebano,SLP-EBANO,Resto del país,0,23118.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+449,2026-02-28,2026,2,Veracruz,VER,Chalma,VER-CHALMA,Resto del país,0,22865.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+634,2026-02-28,2026,2,Puebla,PUE,Tepeyahualco de Cuauhtémoc,PUE-TEPEYAHUALCO_DE_CUAUHTÉMOC,Resto del país,0,22819.88,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+919,2026-02-28,2026,2,Veracruz,VER,Agua Dulce,VER-AGUA_DULCE,Resto del país,0,22816.6,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1088,2026-02-28,2026,2,Michoacán,MICH,Peribán,MICH-PERIBÁN,Resto del país,0,22581.4,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+947,2026-02-28,2026,2,México,MEX,Almoloya de Alquisiras,MEX-ALMOLOYA_DE_ALQUISIRAS,Resto del país,0,22530.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1132,2026-02-28,2026,2,Puebla,PUE,Tochimilco,PUE-TOCHIMILCO,Resto del país,0,22469.95,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+552,2026-02-28,2026,2,Morelos,MOR,Jonacatepec de Leandro Valle,MOR-JONACATEPEC_DE_LEANDRO_VALLE,Resto del país,0,22429.14,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+577,2026-02-28,2026,2,Oaxaca,OAX,San Pedro y San Pablo Ayutla,OAX-SAN_PEDRO_Y_SAN_PABLO_AYUTLA,Resto del país,0,22291.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+563,2026-02-28,2026,2,Veracruz,VER,Pánuco,VER-PÁNUCO,Resto del país,0,22250.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+369,2026-02-28,2026,2,Veracruz,VER,Acajete,VER-ACAJETE,Resto del país,0,22138.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+814,2026-02-28,2026,2,Nayarit,NAY,Amatlán de Cañas,NAY-AMATLÁN_DE_CAÑAS,Resto del país,0,22096.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+905,2026-02-28,2026,2,Tlaxcala,TLAX,Nanacamilpa de Mariano Arista,TLAX-NANACAMILPA_DE_MARIANO_ARISTA,Resto del país,0,22016.97,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1109,2026-02-28,2026,2,Guerrero,GRO,Atoyac de Álvarez,GRO-ATOYAC_DE_ÁLVAREZ,Resto del país,0,21994.16,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1007,2026-02-28,2026,2,Chiapas,CHIS,Benemérito de las Américas,CHIS-BENEMÉRITO_DE_LAS_AMÉRICAS,Resto del país,0,21833.13,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+630,2026-02-28,2026,2,Veracruz,VER,Angel R. Cabada,VER-ANGEL_R._CABADA,Resto del país,0,21809.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+513,2026-02-28,2026,2,Veracruz,VER,Carlos A. Carrillo,VER-CARLOS_A._CARRILLO,Resto del país,0,21778.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+38,2026-02-28,2026,2,Veracruz,VER,Tezonapa,VER-TEZONAPA,Resto del país,0,21500.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1122,2026-02-28,2026,2,Puebla,PUE,Tianguismanalco,PUE-TIANGUISMANALCO,Resto del país,0,21358.33,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+567,2026-02-28,2026,2,San Luis Potosí,SLP,Ciudad Valles,SLP-CIUDAD_VALLES,Resto del país,0,21237.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+393,2026-02-28,2026,2,Puebla,PUE,Santiago Miahuatlán,PUE-SANTIAGO_MIAHUATLÁN,Resto del país,0,21177.56,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+762,2026-02-28,2026,2,Tlaxcala,TLAX,Ziltlaltépec de Trinidad Sánchez Santos,TLAX-ZILTLALTÉPEC_DE_TRINIDAD_SÁNCHEZ_SANTOS,Resto del país,0,21099.65,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+720,2026-02-28,2026,2,Veracruz,VER,Teocelo,VER-TEOCELO,Resto del país,0,20900.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1160,2026-02-28,2026,2,Nayarit,NAY,Tecuala,NAY-TECUALA,Resto del país,0,20817.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1097,2026-02-28,2026,2,Veracruz,VER,Acayucan,VER-ACAYUCAN,Resto del país,0,20781.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+72,2026-02-28,2026,2,Sonora,SON,Empalme,SON-EMPALME,Resto del país,0,20418.56,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+422,2026-02-28,2026,2,Puebla,PUE,Zinacatepec,PUE-ZINACATEPEC,Resto del país,0,20387.04,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+950,2026-02-28,2026,2,Jalisco,JAL,Jalostotitlán,JAL-JALOSTOTITLÁN,Resto del país,0,20312.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+391,2026-02-28,2026,2,México,MEX,Temascalcingo,MEX-TEMASCALCINGO,Resto del país,0,20180.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+61,2026-02-28,2026,2,Jalisco,JAL,San Diego de Alejandría,JAL-SAN_DIEGO_DE_ALEJANDRÍA,Resto del país,0,20145.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+156,2026-02-28,2026,2,Veracruz,VER,Lerdo de Tejada,VER-LERDO_DE_TEJADA,Resto del país,0,20131.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+703,2026-02-28,2026,2,México,MEX,Tonatico,MEX-TONATICO,Resto del país,0,20094.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1018,2026-02-28,2026,2,San Luis Potosí,SLP,Salinas,SLP-SALINAS,Resto del país,0,20040.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+453,2026-02-28,2026,2,Zacatecas,ZAC,Tepechitlán,ZAC-TEPECHITLÁN,Resto del país,0,20029.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+998,2026-02-28,2026,2,Tabasco,TAB,Teapa,TAB-TEAPA,Resto del país,0,19839.6,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+287,2026-02-28,2026,2,México,MEX,Ixtapan del Oro,MEX-IXTAPAN_DEL_ORO,Resto del país,0,19810.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+909,2026-02-28,2026,2,Chiapas,CHIS,Jiquipilas,CHIS-JIQUIPILAS,Resto del país,0,19780.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+668,2026-02-28,2026,2,Jalisco,JAL,Tala,JAL-TALA,Resto del país,0,19694.55,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+974,2026-02-28,2026,2,México,MEX,Aculco,MEX-ACULCO,Resto del país,0,19500.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+843,2026-02-28,2026,2,Michoacán,MICH,Indaparapeo,MICH-INDAPARAPEO,Resto del país,0,19401.15,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+112,2026-02-28,2026,2,Michoacán,MICH,Venustiano Carranza,MICH-VENUSTIANO_CARRANZA,Resto del país,0,19305.48,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+399,2026-02-28,2026,2,Tabasco,TAB,Centla,TAB-CENTLA,Resto del país,0,19220.95,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+524,2026-02-28,2026,2,Puebla,PUE,Aljojuca,PUE-ALJOJUCA,Resto del país,0,19201.46,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+392,2026-02-28,2026,2,México,MEX,Tecámac,MEX-TECÁMAC,Resto del país,0,19197.75,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+187,2026-02-28,2026,2,Guanajuato,GTO,Jerécuaro,GTO-JERÉCUARO,Resto del país,0,19120.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+799,2026-02-28,2026,2,Michoacán,MICH,Coahuayana,MICH-COAHUAYANA,Resto del país,0,19039.75,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1181,2026-02-28,2026,2,Puebla,PUE,Epatlán,PUE-EPATLÁN,Resto del país,0,19031.92,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1154,2026-02-28,2026,2,Michoacán,MICH,Yurécuaro,MICH-YURÉCUARO,Resto del país,0,19010.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+222,2026-02-28,2026,2,Veracruz,VER,Puente Nacional,VER-PUENTE_NACIONAL,Resto del país,0,18964.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+917,2026-02-28,2026,2,Veracruz,VER,Naolinco,VER-NAOLINCO,Resto del país,0,18930.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+405,2026-02-28,2026,2,México,MEX,Tenango del Aire,MEX-TENANGO_DEL_AIRE,Resto del país,0,18904.48,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1101,2026-02-28,2026,2,Veracruz,VER,Ignacio de la Llave,VER-IGNACIO_DE_LA_LLAVE,Resto del país,0,18896.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+425,2026-02-28,2026,2,Morelos,MOR,Miacatlán,MOR-MIACATLÁN,Resto del país,0,18788.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+389,2026-02-28,2026,2,Tlaxcala,TLAX,Acuamanala de Miguel Hidalgo,TLAX-ACUAMANALA_DE_MIGUEL_HIDALGO,Resto del país,0,18750.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+854,2026-02-28,2026,2,Michoacán,MICH,Aquila,MICH-AQUILA,Resto del país,0,18743.72,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+193,2026-02-28,2026,2,Colima,COL,Armería,COL-ARMERÍA,Resto del país,0,18607.2,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+889,2026-02-28,2026,2,Hidalgo,HGO,Progreso de Obregón,HGO-PROGRESO_DE_OBREGÓN,Resto del país,0,18584.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+747,2026-02-28,2026,2,Puebla,PUE,Guadalupe Victoria,PUE-GUADALUPE_VICTORIA,Resto del país,0,18526.88,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+490,2026-02-28,2026,2,México,MEX,Luvianos,MEX-LUVIANOS,Resto del país,0,18466.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+256,2026-02-28,2026,2,San Luis Potosí,SLP,Villa de Reyes,SLP-VILLA_DE_REYES,Resto del país,0,18459.82,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+544,2026-02-28,2026,2,San Luis Potosí,SLP,Cárdenas,SLP-CÁRDENAS,Resto del país,0,18384.33,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+68,2026-02-28,2026,2,Veracruz,VER,Yanga,VER-YANGA,Resto del país,0,18355.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+774,2026-02-28,2026,2,México,MEX,Melchor Ocampo,MEX-MELCHOR_OCAMPO,Resto del país,0,18333.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+817,2026-02-28,2026,2,México,MEX,Villa del Carbón,MEX-VILLA_DEL_CARBÓN,Resto del país,0,18277.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+590,2026-02-28,2026,2,Veracruz,VER,Las Vigas de Ramírez,VER-LAS_VIGAS_DE_RAMÍREZ,Resto del país,0,18142.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+477,2026-02-28,2026,2,Zacatecas,ZAC,General Enrique Estrada,ZAC-GENERAL_ENRIQUE_ESTRADA,Resto del país,0,18120.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+502,2026-02-28,2026,2,Michoacán,MICH,Cojumatlán de Régules,MICH-COJUMATLÁN_DE_RÉGULES,Resto del país,0,18025.9,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+869,2026-02-28,2026,2,Puebla,PUE,San Gabriel Chilac,PUE-SAN_GABRIEL_CHILAC,Resto del país,0,18015.67,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+39,2026-02-28,2026,2,Puebla,PUE,Tilapa,PUE-TILAPA,Resto del país,0,17975.96,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+580,2026-02-28,2026,2,Tlaxcala,TLAX,Españita,TLAX-ESPAÑITA,Resto del país,0,17975.96,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1099,2026-02-28,2026,2,Puebla,PUE,San Salvador el Verde,PUE-SAN_SALVADOR_EL_VERDE,Resto del país,0,17975.96,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+436,2026-02-28,2026,2,Puebla,PUE,Domingo Arenas,PUE-DOMINGO_ARENAS,Resto del país,0,17975.96,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+15,2026-02-28,2026,2,Puebla,PUE,Tlapanalá,PUE-TLAPANALÁ,Resto del país,0,17975.96,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+996,2026-02-28,2026,2,Tlaxcala,TLAX,Cuapiaxtla,TLAX-CUAPIAXTLA,Resto del país,0,17853.55,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+77,2026-02-28,2026,2,Oaxaca,OAX,Ayotzintepec,OAX-AYOTZINTEPEC,Resto del país,0,17817.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1092,2026-02-28,2026,2,Puebla,PUE,San Nicolás Buenos Aires,PUE-SAN_NICOLÁS_BUENOS_AIRES,Resto del país,0,17789.08,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+900,2026-02-28,2026,2,Puebla,PUE,Cañada Morelos,PUE-CAÑADA_MORELOS,Resto del país,0,17769.17,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+686,2026-02-28,2026,2,San Luis Potosí,SLP,Cerro de San Pedro,SLP-CERRO_DE_SAN_PEDRO,Resto del país,0,17673.7,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+470,2026-02-28,2026,2,Morelos,MOR,Zacualpan de Amilpas,MOR-ZACUALPAN_DE_AMILPAS,Resto del país,0,17568.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+553,2026-02-28,2026,2,Jalisco,JAL,Colotlán,JAL-COLOTLÁN,Resto del país,0,17526.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+430,2026-02-28,2026,2,Veracruz,VER,Cuichapa,VER-CUICHAPA,Resto del país,0,17475.2,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+559,2026-02-28,2026,2,Veracruz,VER,Coatzintla,VER-COATZINTLA,Resto del país,0,17440.72,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+471,2026-02-28,2026,2,México,MEX,Ozumba,MEX-OZUMBA,Resto del país,0,17422.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+303,2026-02-28,2026,2,Puebla,PUE,Tlachichuca,PUE-TLACHICHUCA,Resto del país,0,17225.27,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+684,2026-02-28,2026,2,Veracruz,VER,Cotaxtla,VER-COTAXTLA,Resto del país,0,17106.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+571,2026-02-28,2026,2,Veracruz,VER,Cerro Azul,VER-CERRO_AZUL,Resto del país,0,17050.02,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+731,2026-02-28,2026,2,Baja California Sur,BCS,Loreto,BCS-LORETO,Resto del país,0,17010.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1150,2026-02-28,2026,2,Tabasco,TAB,Huimanguillo,TAB-HUIMANGUILLO,Resto del país,0,16999.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+866,2026-02-28,2026,2,Veracruz,VER,Juchique de Ferrer,VER-JUCHIQUE_DE_FERRER,Resto del país,0,16866.88,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+396,2026-02-28,2026,2,Veracruz,VER,Colipa,VER-COLIPA,Resto del país,0,16856.88,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+928,2026-02-28,2026,2,México,MEX,Polotitlán,MEX-POLOTITLÁN,Resto del país,0,16823.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+191,2026-02-28,2026,2,Chiapas,CHIS,Yajalón,CHIS-YAJALÓN,Resto del país,0,16770.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+611,2026-02-28,2026,2,Puebla,PUE,Nopalucan,PUE-NOPALUCAN,Resto del país,0,16728.07,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+625,2026-02-28,2026,2,Zacatecas,ZAC,Nochistlán de Mejía,ZAC-NOCHISTLÁN_DE_MEJÍA,Resto del país,0,16680.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1104,2026-02-28,2026,2,Guanajuato,GTO,Doctor Mora,GTO-DOCTOR_MORA,Resto del país,0,16540.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+778,2026-02-28,2026,2,Chiapas,CHIS,La Independencia,CHIS-LA_INDEPENDENCIA,Resto del país,0,16534.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1019,2026-02-28,2026,2,Oaxaca,OAX,Teotitlán del Valle,OAX-TEOTITLÁN_DEL_VALLE,Resto del país,0,16483.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1118,2026-02-28,2026,2,Chiapas,CHIS,Mazapa de Madero,CHIS-MAZAPA_DE_MADERO,Resto del país,0,16434.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+597,2026-02-28,2026,2,Oaxaca,OAX,Unión Hidalgo,OAX-UNIÓN_HIDALGO,Resto del país,0,16425.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+388,2026-02-28,2026,2,Puebla,PUE,Tulcingo,PUE-TULCINGO,Resto del país,0,16280.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+568,2026-02-28,2026,2,San Luis Potosí,SLP,Mexquitic de Carmona,SLP-MEXQUITIC_DE_CARMONA,Resto del país,0,16275.68,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+130,2026-02-28,2026,2,Sonora,SON,Carbó,SON-CARBÓ,Resto del país,0,16270.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+243,2026-02-28,2026,2,Veracruz,VER,Playa Vicente,VER-PLAYA_VICENTE,Resto del país,0,16244.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1038,2026-02-28,2026,2,Puebla,PUE,Atoyatempan,PUE-ATOYATEMPAN,Resto del país,0,16135.03,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+598,2026-02-28,2026,2,Puebla,PUE,Nicolás Bravo,PUE-NICOLÁS_BRAVO,Resto del país,0,16039.53,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+629,2026-02-28,2026,2,Veracruz,VER,Manlio Fabio Altamirano,VER-MANLIO_FABIO_ALTAMIRANO,Resto del país,0,16030.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+58,2026-02-28,2026,2,Veracruz,VER,Tlalixcoyan,VER-TLALIXCOYAN,Resto del país,0,15914.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1090,2026-02-28,2026,2,Guerrero,GRO,Atlixtac,GRO-ATLIXTAC,Resto del país,0,15840.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+189,2026-02-28,2026,2,Guerrero,GRO,Xochihuehuetlán,GRO-XOCHIHUEHUETLÁN,Resto del país,0,15800.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+525,2026-02-28,2026,2,Durango,DGO,Santiago Papasquiaro,DGO-SANTIAGO_PAPASQUIARO,Resto del país,0,15795.4,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+165,2026-02-28,2026,2,Veracruz,VER,Huayacocotla,VER-HUAYACOCOTLA,Resto del país,0,15778.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+452,2026-02-28,2026,2,México,MEX,Malinalco,MEX-MALINALCO,Resto del país,0,15739.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+205,2026-02-28,2026,2,Durango,DGO,Canatlán,DGO-CANATLÁN,Resto del país,0,15720.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+401,2026-02-28,2026,2,Oaxaca,OAX,San Juan Bautista Valle Nacional,OAX-SAN_JUAN_BAUTISTA_VALLE_NACIONAL,Resto del país,0,15681.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+21,2026-02-28,2026,2,Sonora,SON,Santa Cruz,SON-SANTA_CRUZ,Resto del país,0,15640.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+960,2026-02-28,2026,2,Tabasco,TAB,Emiliano Zapata,TAB-EMILIANO_ZAPATA,Resto del país,0,15570.4,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+282,2026-02-28,2026,2,México,MEX,Valle de Chalco Solidaridad,MEX-VALLE_DE_CHALCO_SOLIDARIDAD,Resto del país,0,15510.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+972,2026-02-28,2026,2,Michoacán,MICH,Ixtlán,MICH-IXTLÁN,Resto del país,0,15364.7,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+635,2026-02-28,2026,2,Jalisco,JAL,Cabo Corrientes,JAL-CABO_CORRIENTES,Resto del país,0,15304.2,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+726,2026-02-28,2026,2,Michoacán,MICH,Múgica,MICH-MÚGICA,Resto del país,0,15278.91,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+660,2026-02-28,2026,2,Chiapas,CHIS,Las Rosas,CHIS-LAS_ROSAS,Resto del país,0,15250.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+447,2026-02-28,2026,2,Puebla,PUE,Altepexi,PUE-ALTEPEXI,Resto del país,0,15249.17,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+134,2026-02-28,2026,2,Veracruz,VER,Carrillo Puerto,VER-CARRILLO_PUERTO,Resto del país,0,15050.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+255,2026-02-28,2026,2,Zacatecas,ZAC,Teúl de González Ortega,ZAC-TEÚL_DE_GONZÁLEZ_ORTEGA,Resto del país,0,15025.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+141,2026-02-28,2026,2,Chiapas,CHIS,Villa Corzo,CHIS-VILLA_CORZO,Resto del país,0,15020.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+164,2026-02-28,2026,2,Yucatán,YUC,Izamal,YUC-IZAMAL,Resto del país,0,15017.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+71,2026-02-28,2026,2,Oaxaca,OAX,Tlacolula de Matamoros,OAX-TLACOLULA_DE_MATAMOROS,Resto del país,0,14991.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+323,2026-02-28,2026,2,Guerrero,GRO,Quechultenango,GRO-QUECHULTENANGO,Resto del país,0,14855.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+796,2026-02-28,2026,2,Chiapas,CHIS,Amatenango de la Frontera,CHIS-AMATENANGO_DE_LA_FRONTERA,Resto del país,0,14820.06,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+748,2026-02-28,2026,2,Tlaxcala,TLAX,San Juan Huactzinco,TLAX-SAN_JUAN_HUACTZINCO,Resto del país,0,14731.97,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+218,2026-02-28,2026,2,Veracruz,VER,Maltrata,VER-MALTRATA,Resto del país,0,14650.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1158,2026-02-28,2026,2,Morelos,MOR,Amacuzac,MOR-AMACUZAC,Resto del país,0,14608.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+139,2026-02-28,2026,2,Hidalgo,HGO,San Agustín Metzquititlán,HGO-SAN_AGUSTÍN_METZQUITITLÁN,Resto del país,0,14576.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1131,2026-02-28,2026,2,Veracruz,VER,Omealca,VER-OMEALCA,Resto del país,0,14540.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+621,2026-02-28,2026,2,Ciudad de México,CDMX,Milpa Alta,CDMX-MILPA_ALTA,Resto del país,0,14490.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+943,2026-02-28,2026,2,Michoacán,MICH,Coalcomán de Vázquez Pallares,MICH-COALCOMÁN_DE_VÁZQUEZ_PALLARES,Resto del país,0,14436.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+892,2026-02-28,2026,2,México,MEX,Cocotitlán,MEX-COCOTITLÁN,Resto del país,0,14400.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1054,2026-02-28,2026,2,Aguascalientes,AGS,Pabellón de Arteaga,AGS-PABELLÓN_DE_ARTEAGA,Resto del país,0,14370.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+339,2026-02-28,2026,2,Colima,COL,Ixtlahuacán,COL-IXTLAHUACÁN,Resto del país,0,14359.41,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1016,2026-02-28,2026,2,Veracruz,VER,Yecuatla,VER-YECUATLA,Resto del país,0,14356.44,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+251,2026-02-28,2026,2,Oaxaca,OAX,Santo Domingo Tonalá,OAX-SANTO_DOMINGO_TONALÁ,Resto del país,0,14203.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+281,2026-02-28,2026,2,San Luis Potosí,SLP,Villa de Ramos,SLP-VILLA_DE_RAMOS,Resto del país,0,14160.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1096,2026-02-28,2026,2,Guerrero,GRO,Copanatoyac,GRO-COPANATOYAC,Resto del país,0,14130.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+46,2026-02-28,2026,2,Tlaxcala,TLAX,San Damián Texóloc,TLAX-SAN_DAMIÁN_TEXÓLOC,Resto del país,0,14103.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+893,2026-02-28,2026,2,Jalisco,JAL,San Martín Hidalgo,JAL-SAN_MARTÍN_HIDALGO,Resto del país,0,14054.55,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+456,2026-02-28,2026,2,Durango,DGO,Mapimí,DGO-MAPIMÍ,Resto del país,0,14004.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+680,2026-02-28,2026,2,Chiapas,CHIS,Huehuetán,CHIS-HUEHUETÁN,Resto del país,0,13924.23,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1140,2026-02-28,2026,2,Puebla,PUE,Zapotitlán,PUE-ZAPOTITLÁN,Resto del país,0,13832.97,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+390,2026-02-28,2026,2,Chihuahua,CHIH,Madera,CHIH-MADERA,Resto del país,0,13830.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+698,2026-02-28,2026,2,Nayarit,NAY,San Pedro Lagunillas,NAY-SAN_PEDRO_LAGUNILLAS,Resto del país,0,13810.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+507,2026-02-28,2026,2,Jalisco,JAL,Guachinango,JAL-GUACHINANGO,Resto del país,0,13770.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+442,2026-02-28,2026,2,México,MEX,Temamatla,MEX-TEMAMATLA,Resto del país,0,13740.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+126,2026-02-28,2026,2,Veracruz,VER,Zongolica,VER-ZONGOLICA,Resto del país,0,13670.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+915,2026-02-28,2026,2,Michoacán,MICH,Tangamandapio,MICH-TANGAMANDAPIO,Resto del país,0,13663.2,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+127,2026-02-28,2026,2,Veracruz,VER,Tepetlán,VER-TEPETLÁN,Resto del país,0,13590.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+809,2026-02-28,2026,2,Quintana Roo,QROO,Felipe Carrillo Puerto,QROO-FELIPE_CARRILLO_PUERTO,Resto del país,0,13538.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1089,2026-02-28,2026,2,Guanajuato,GTO,Pueblo Nuevo,GTO-PUEBLO_NUEVO,Resto del país,0,13490.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+114,2026-02-28,2026,2,Puebla,PUE,Atzala,PUE-ATZALA,Resto del país,0,13481.97,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+98,2026-02-28,2026,2,Puebla,PUE,Atzitzihuacán,PUE-ATZITZIHUACÁN,Resto del país,0,13481.97,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+100,2026-02-28,2026,2,Puebla,PUE,Calpan,PUE-CALPAN,Resto del país,0,13481.97,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+930,2026-02-28,2026,2,Puebla,PUE,San Matías Tlalancaleca,PUE-SAN_MATÍAS_TLALANCALECA,Resto del país,0,13481.97,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+842,2026-02-28,2026,2,Puebla,PUE,Huaquechula,PUE-HUAQUECHULA,Resto del país,0,13481.97,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+681,2026-02-28,2026,2,Tlaxcala,TLAX,Ixtacuixtla de Mariano Matamoros,TLAX-IXTACUIXTLA_DE_MARIANO_MATAMOROS,Resto del país,0,13481.97,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1180,2026-02-28,2026,2,Veracruz,VER,Papantla,VER-PAPANTLA,Resto del país,0,13418.06,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+75,2026-02-28,2026,2,Guanajuato,GTO,Coroneo,GTO-CORONEO,Resto del país,0,13400.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+744,2026-02-28,2026,2,Oaxaca,OAX,San Juan Guichicovi,OAX-SAN_JUAN_GUICHICOVI,Resto del país,0,13389.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+983,2026-02-28,2026,2,Puebla,PUE,Juan Galindo,PUE-JUAN_GALINDO,Resto del país,0,13380.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1144,2026-02-28,2026,2,Michoacán,MICH,Marcos Castellanos,MICH-MARCOS_CASTELLANOS,Resto del país,0,13324.45,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+194,2026-02-28,2026,2,Oaxaca,OAX,Santa Lucía del Camino,OAX-SANTA_LUCÍA_DEL_CAMINO,Resto del país,0,13309.5,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+722,2026-02-28,2026,2,Veracruz,VER,Jáltipan,VER-JÁLTIPAN,Resto del país,0,13259.8,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1049,2026-02-28,2026,2,Puebla,PUE,General Felipe Ángeles,PUE-GENERAL_FELIPE_ÁNGELES,Resto del país,0,13156.88,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+644,2026-02-28,2026,2,Chiapas,CHIS,Mazatán,CHIS-MAZATÁN,Resto del país,0,13037.45,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1170,2026-02-28,2026,2,Puebla,PUE,Santa Catarina Tlaltempan,PUE-SANTA_CATARINA_TLALTEMPAN,Resto del país,0,12979.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+161,2026-02-28,2026,2,Veracruz,VER,Tomatlán,VER-TOMATLÁN,Resto del país,0,12962.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+48,2026-02-28,2026,2,Puebla,PUE,Pahuatlán,PUE-PAHUATLÁN,Resto del país,0,12770.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+510,2026-02-28,2026,2,Morelos,MOR,Axochiapan,MOR-AXOCHIAPAN,Resto del país,0,12677.34,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+914,2026-02-28,2026,2,México,MEX,San Simón de Guerrero,MEX-SAN_SIMÓN_DE_GUERRERO,Resto del país,0,12677.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+751,2026-02-28,2026,2,Michoacán,MICH,Chinicuila,MICH-CHINICUILA,Resto del país,0,12674.5,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+332,2026-02-28,2026,2,Chiapas,CHIS,Salto de Agua,CHIS-SALTO_DE_AGUA,Resto del país,0,12640.2,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1031,2026-02-28,2026,2,Veracruz,VER,Jesús Carranza,VER-JESÚS_CARRANZA,Resto del país,0,12601.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+538,2026-02-28,2026,2,Morelos,MOR,Totolapan,MOR-TOTOLAPAN,Resto del país,0,12420.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+593,2026-02-28,2026,2,Jalisco,JAL,Encarnación de Díaz,JAL-ENCARNACIÓN_DE_DÍAZ,Resto del país,0,12380.15,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+994,2026-02-28,2026,2,Jalisco,JAL,La Barca,JAL-LA_BARCA,Resto del país,0,12336.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+721,2026-02-28,2026,2,San Luis Potosí,SLP,Santa María del Río,SLP-SANTA_MARÍA_DEL_RÍO,Resto del país,0,12309.89,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+435,2026-02-28,2026,2,Colima,COL,Minatitlán,COL-MINATITLÁN,Resto del país,0,12304.85,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+244,2026-02-28,2026,2,Morelos,MOR,Mazatepec,MOR-MAZATEPEC,Resto del país,0,12217.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+881,2026-02-28,2026,2,Querétaro,QRO,Jalpan de Serra,QRO-JALPAN_DE_SERRA,Resto del país,0,12130.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1000,2026-02-28,2026,2,Michoacán,MICH,Tocumbo,MICH-TOCUMBO,Resto del país,0,12103.6,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+834,2026-02-28,2026,2,Puebla,PUE,Tepexi de Rodríguez,PUE-TEPEXI_DE_RODRÍGUEZ,Resto del país,0,12095.4,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+588,2026-02-28,2026,2,Veracruz,VER,Tepatlaxco,VER-TEPATLAXCO,Resto del país,0,12070.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+550,2026-02-28,2026,2,México,MEX,Chicoloapan,MEX-CHICOLOAPAN,Resto del país,0,12066.33,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+661,2026-02-28,2026,2,Michoacán,MICH,Tepalcatepec,MICH-TEPALCATEPEC,Resto del país,0,12028.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+897,2026-02-28,2026,2,Michoacán,MICH,Pajacuarán,MICH-PAJACUARÁN,Resto del país,0,12017.38,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+363,2026-02-28,2026,2,Oaxaca,OAX,Asunción Ixtaltepec,OAX-ASUNCIÓN_IXTALTEPEC,Resto del país,0,11990.51,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1105,2026-02-28,2026,2,Oaxaca,OAX,El Barrio de la Soledad,OAX-EL_BARRIO_DE_LA_SOLEDAD,Resto del país,0,11900.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+952,2026-02-28,2026,2,Zacatecas,ZAC,General Francisco R. Murguía,ZAC-GENERAL_FRANCISCO_R._MURGUÍA,Resto del país,0,11865.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+781,2026-02-28,2026,2,Hidalgo,HGO,Atotonilco el Grande,HGO-ATOTONILCO_EL_GRANDE,Resto del país,0,11774.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+367,2026-02-28,2026,2,Guerrero,GRO,Pungarabato,GRO-PUNGARABATO,Resto del país,0,11550.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+601,2026-02-28,2026,2,Tlaxcala,TLAX,San Lorenzo Axocomanitla,TLAX-SAN_LORENZO_AXOCOMANITLA,Resto del país,0,11513.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1082,2026-02-28,2026,2,Oaxaca,OAX,Zimatlán de Álvarez,OAX-ZIMATLÁN_DE_ÁLVAREZ,Resto del país,0,11388.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+3,2026-02-28,2026,2,Tlaxcala,TLAX,Atltzayanca,TLAX-ATLTZAYANCA,Resto del país,0,11361.35,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+773,2026-02-28,2026,2,Hidalgo,HGO,Juárez Hidalgo,HGO-JUÁREZ_HIDALGO,Resto del país,0,11299.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+22,2026-02-28,2026,2,Puebla,PUE,Yehualtepec,PUE-YEHUALTEPEC,Resto del país,0,11296.88,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+940,2026-02-28,2026,2,Puebla,PUE,Chilchotla,PUE-CHILCHOTLA,Resto del país,0,11296.88,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+57,2026-02-28,2026,2,Puebla,PUE,Lafragua,PUE-LAFRAGUA,Resto del país,0,11296.88,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+812,2026-02-28,2026,2,Puebla,PUE,Xochitlán Todos Santos,PUE-XOCHITLÁN_TODOS_SANTOS,Resto del país,0,11296.88,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1051,2026-02-28,2026,2,Puebla,PUE,Quecholac,PUE-QUECHOLAC,Resto del país,0,11296.88,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+511,2026-02-28,2026,2,Puebla,PUE,Cuapiaxtla de Madero,PUE-CUAPIAXTLA_DE_MADERO,Resto del país,0,11296.88,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1021,2026-02-28,2026,2,Puebla,PUE,Mixtla,PUE-MIXTLA,Resto del país,0,11296.88,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1084,2026-02-28,2026,2,Puebla,PUE,Tochtepec,PUE-TOCHTEPEC,Resto del país,0,11296.88,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1061,2026-02-28,2026,2,Veracruz,VER,Nautla,VER-NAUTLA,Resto del país,0,11296.88,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+277,2026-02-28,2026,2,Puebla,PUE,Santo Tomás Hueyotlipan,PUE-SANTO_TOMÁS_HUEYOTLIPAN,Resto del país,0,11296.88,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+933,2026-02-28,2026,2,Puebla,PUE,Tlanepantla,PUE-TLANEPANTLA,Resto del país,0,11296.88,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+936,2026-02-28,2026,2,Puebla,PUE,Huitziltepec,PUE-HUITZILTEPEC,Resto del país,0,11296.88,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+932,2026-02-28,2026,2,Puebla,PUE,Cuautinchán,PUE-CUAUTINCHÁN,Resto del país,0,11296.88,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+24,2026-02-28,2026,2,Puebla,PUE,Los Reyes de Juárez,PUE-LOS_REYES_DE_JUÁREZ,Resto del país,0,11296.88,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+583,2026-02-28,2026,2,Puebla,PUE,Molcaxac,PUE-MOLCAXAC,Resto del país,0,11296.88,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+44,2026-02-28,2026,2,Michoacán,MICH,Villamar,MICH-VILLAMAR,Resto del país,0,11294.4,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+986,2026-02-28,2026,2,Guerrero,GRO,Mochitlán,GRO-MOCHITLÁN,Resto del país,0,11270.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+574,2026-02-28,2026,2,Veracruz,VER,Tres Valles,VER-TRES_VALLES,Resto del país,0,11266.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+501,2026-02-28,2026,2,Chihuahua,CHIH,Riva Palacio,CHIH-RIVA_PALACIO,Resto del país,0,11265.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+810,2026-02-28,2026,2,Michoacán,MICH,Arteaga,MICH-ARTEAGA,Resto del país,0,11030.89,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+235,2026-02-28,2026,2,Zacatecas,ZAC,Villa de Cos,ZAC-VILLA_DE_COS,Resto del país,0,10966.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+484,2026-02-28,2026,2,Veracruz,VER,Castillo de Teayo,VER-CASTILLO_DE_TEAYO,Resto del país,0,10960.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+663,2026-02-28,2026,2,Chiapas,CHIS,Ostuacán,CHIS-OSTUACÁN,Resto del país,0,10942.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+724,2026-02-28,2026,2,Veracruz,VER,Jamapa,VER-JAMAPA,Resto del país,0,10925.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+872,2026-02-28,2026,2,Guerrero,GRO,Buenavista de Cuéllar,GRO-BUENAVISTA_DE_CUÉLLAR,Resto del país,0,10864.25,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1065,2026-02-28,2026,2,Veracruz,VER,Tlalnelhuayocan,VER-TLALNELHUAYOCAN,Resto del país,0,10860.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+120,2026-02-28,2026,2,Guerrero,GRO,Tixtla de Guerrero,GRO-TIXTLA_DE_GUERRERO,Resto del país,0,10849.66,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+441,2026-02-28,2026,2,Michoacán,MICH,Buenavista,MICH-BUENAVISTA,Resto del país,0,10829.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+352,2026-02-28,2026,2,Veracruz,VER,Tehuipango,VER-TEHUIPANGO,Resto del país,0,10806.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+298,2026-02-28,2026,2,Oaxaca,OAX,Acatlán de Pérez Figueroa,OAX-ACATLÁN_DE_PÉREZ_FIGUEROA,Resto del país,0,10780.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1134,2026-02-28,2026,2,Michoacán,MICH,Jungapeo,MICH-JUNGAPEO,Resto del país,0,10710.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+536,2026-02-28,2026,2,Tlaxcala,TLAX,San Francisco Tetlanohcan,TLAX-SAN_FRANCISCO_TETLANOHCAN,Resto del país,0,10680.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+554,2026-02-28,2026,2,Veracruz,VER,Acula,VER-ACULA,Resto del país,0,10629.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+202,2026-02-28,2026,2,Nayarit,NAY,Rosamorada,NAY-ROSAMORADA,Resto del país,0,10594.89,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+716,2026-02-28,2026,2,Morelos,MOR,Tlayacapan,MOR-TLAYACAPAN,Resto del país,0,10590.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+371,2026-02-28,2026,2,Puebla,PUE,Tecomatlán,PUE-TECOMATLÁN,Resto del país,0,10560.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+37,2026-02-28,2026,2,Morelos,MOR,Tlaltizapán de Zapata,MOR-TLALTIZAPÁN_DE_ZAPATA,Resto del país,0,10539.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+549,2026-02-28,2026,2,Guerrero,GRO,Cocula,GRO-COCULA,Resto del país,0,10534.68,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+103,2026-02-28,2026,2,Nayarit,NAY,Huajicori,NAY-HUAJICORI,Resto del país,0,10408.39,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+875,2026-02-28,2026,2,Tabasco,TAB,Paraíso,TAB-PARAÍSO,Resto del país,0,10383.6,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+757,2026-02-28,2026,2,Chiapas,CHIS,Teopisca,CHIS-TEOPISCA,Resto del país,0,10350.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+90,2026-02-28,2026,2,Veracruz,VER,Jilotepec,VER-JILOTEPEC,Resto del país,0,10310.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+45,2026-02-28,2026,2,Michoacán,MICH,Charapan,MICH-CHARAPAN,Resto del país,0,10232.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1129,2026-02-28,2026,2,Jalisco,JAL,Quitupan,JAL-QUITUPAN,Resto del país,0,10165.13,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+16,2026-02-28,2026,2,Veracruz,VER,Ixhuatlán del Sureste,VER-IXHUATLÁN_DEL_SURESTE,Resto del país,0,10110.33,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+213,2026-02-28,2026,2,Guerrero,GRO,Huamuxtitlán,GRO-HUAMUXTITLÁN,Resto del país,0,10080.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+104,2026-02-28,2026,2,Veracruz,VER,Gutiérrez Zamora,VER-GUTIÉRREZ_ZAMORA,Resto del país,0,10031.7,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+350,2026-02-28,2026,2,Zacatecas,ZAC,Momax,ZAC-MOMAX,Resto del país,0,10018.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+794,2026-02-28,2026,2,México,MEX,Tepetlixpa,MEX-TEPETLIXPA,Resto del país,0,9973.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+733,2026-02-28,2026,2,Chiapas,CHIS,Bochil,CHIS-BOCHIL,Resto del país,0,9950.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+573,2026-02-28,2026,2,Michoacán,MICH,Taretan,MICH-TARETAN,Resto del país,0,9910.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+259,2026-02-28,2026,2,Michoacán,MICH,Chavinda,MICH-CHAVINDA,Resto del país,0,9867.25,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+343,2026-02-28,2026,2,Oaxaca,OAX,Santo Domingo Ingenio,OAX-SANTO_DOMINGO_INGENIO,Resto del país,0,9864.64,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+858,2026-02-28,2026,2,Michoacán,MICH,Tanhuato,MICH-TANHUATO,Resto del país,0,9861.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+280,2026-02-28,2026,2,Guerrero,GRO,La Unión de Isidoro Montes de Oca,GRO-LA_UNIÓN_DE_ISIDORO_MONTES_DE_OCA,Resto del país,0,9847.79,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+351,2026-02-28,2026,2,Guerrero,GRO,Petatlán,GRO-PETATLÁN,Resto del país,0,9822.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1100,2026-02-28,2026,2,Guerrero,GRO,Florencio Villarreal,GRO-FLORENCIO_VILLARREAL,Resto del país,0,9735.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+534,2026-02-28,2026,2,Veracruz,VER,Chumatlán,VER-CHUMATLÁN,Resto del país,0,9700.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+728,2026-02-28,2026,2,Veracruz,VER,Coxquihui,VER-COXQUIHUI,Resto del país,0,9700.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+358,2026-02-28,2026,2,Veracruz,VER,Zozocolco de Hidalgo,VER-ZOZOCOLCO_DE_HIDALGO,Resto del país,0,9700.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+291,2026-02-28,2026,2,Michoacán,MICH,Aguililla,MICH-AGUILILLA,Resto del país,0,9624.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+662,2026-02-28,2026,2,México,MEX,Huehuetoca,MEX-HUEHUETOCA,Resto del país,0,9460.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+687,2026-02-28,2026,2,Guerrero,GRO,Juan R. Escudero,GRO-JUAN_R._ESCUDERO,Resto del país,0,9380.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+957,2026-02-28,2026,2,Guerrero,GRO,Copalillo,GRO-COPALILLO,Resto del país,0,9350.8,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+315,2026-02-28,2026,2,México,MEX,Santo Tomás,MEX-SANTO_TOMÁS,Resto del país,0,9332.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+736,2026-02-28,2026,2,Hidalgo,HGO,Molango de Escamilla,HGO-MOLANGO_DE_ESCAMILLA,Resto del país,0,9324.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1087,2026-02-28,2026,2,Guerrero,GRO,Xalpatláhuac,GRO-XALPATLÁHUAC,Resto del país,0,9270.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1124,2026-02-28,2026,2,Michoacán,MICH,Carácuaro,MICH-CARÁCUARO,Resto del país,0,9191.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1174,2026-02-28,2026,2,Veracruz,VER,Coacoatzintla,VER-COACOATZINTLA,Resto del país,0,9190.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1169,2026-02-28,2026,2,Puebla,PUE,Coatzingo,PUE-COATZINGO,Resto del país,0,9182.45,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+802,2026-02-28,2026,2,Puebla,PUE,Jolalpan,PUE-JOLALPAN,Resto del país,0,9182.45,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1085,2026-02-28,2026,2,Michoacán,MICH,Cotija,MICH-COTIJA,Resto del país,0,9158.2,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+80,2026-02-28,2026,2,Veracruz,VER,Ayahualulco,VER-AYAHUALULCO,Resto del país,0,9130.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+753,2026-02-28,2026,2,Puebla,PUE,Zongozotla,PUE-ZONGOZOTLA,Resto del país,0,9100.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+395,2026-02-28,2026,2,Puebla,PUE,Zoquiapan,PUE-ZOQUIAPAN,Resto del país,0,9100.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+128,2026-02-28,2026,2,México,MEX,Hueypoxtla,MEX-HUEYPOXTLA,Resto del país,0,9083.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1040,2026-02-28,2026,2,San Luis Potosí,SLP,Matehuala,SLP-MATEHUALA,Resto del país,0,9075.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1036,2026-02-28,2026,2,Veracruz,VER,Otatitlán,VER-OTATITLÁN,Resto del país,0,9061.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+529,2026-02-28,2026,2,Tabasco,TAB,Jalapa,TAB-JALAPA,Resto del país,0,9059.8,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+619,2026-02-28,2026,2,Tabasco,TAB,Tacotalpa,TAB-TACOTALPA,Resto del país,0,9059.8,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+862,2026-02-28,2026,2,Yucatán,YUC,Dzidzantún,YUC-DZIDZANTÚN,Resto del país,0,9016.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+973,2026-02-28,2026,2,Puebla,PUE,Xochitlán de Vicente Suárez,PUE-XOCHITLÁN_DE_VICENTE_SUÁREZ,Resto del país,0,9000.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1047,2026-02-28,2026,2,Puebla,PUE,Zapotitlán de Méndez,PUE-ZAPOTITLÁN_DE_MÉNDEZ,Resto del país,0,9000.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+988,2026-02-28,2026,2,Puebla,PUE,San Felipe Teotlalcingo,PUE-SAN_FELIPE_TEOTLALCINGO,Resto del país,0,8987.98,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+771,2026-02-28,2026,2,Oaxaca,OAX,Santo Domingo Petapa,OAX-SANTO_DOMINGO_PETAPA,Resto del país,0,8907.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+850,2026-02-28,2026,2,Michoacán,MICH,Susupuato,MICH-SUSUPUATO,Resto del país,0,8900.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+87,2026-02-28,2026,2,Jalisco,JAL,Mazamitla,JAL-MAZAMITLA,Resto del país,0,8889.94,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+585,2026-02-28,2026,2,Veracruz,VER,Vega de Alatorre,VER-VEGA_DE_ALATORRE,Resto del país,0,8786.44,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+341,2026-02-28,2026,2,Veracruz,VER,Tecolutla,VER-TECOLUTLA,Resto del país,0,8786.44,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+927,2026-02-28,2026,2,Zacatecas,ZAC,Villa González Ortega,ZAC-VILLA_GONZÁLEZ_ORTEGA,Resto del país,0,8763.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+60,2026-02-28,2026,2,Veracruz,VER,Jalcomulco,VER-JALCOMULCO,Resto del país,0,8740.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+770,2026-02-28,2026,2,Veracruz,VER,Huiloapan de Cuauhtémoc,VER-HUILOAPAN_DE_CUAUHTÉMOC,Resto del país,0,8730.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+677,2026-02-28,2026,2,Tamaulipas,TAMPS,El Mante,TAMPS-EL_MANTE,Resto del país,0,8678.11,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+372,2026-02-28,2026,2,Puebla,PUE,Soltepec,PUE-SOLTEPEC,Resto del país,0,8668.79,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1068,2026-02-28,2026,2,Chihuahua,CHIH,Namiquipa,CHIH-NAMIQUIPA,Resto del país,0,8625.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+294,2026-02-28,2026,2,Puebla,PUE,Tepango de Rodríguez,PUE-TEPANGO_DE_RODRÍGUEZ,Resto del país,0,8600.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+327,2026-02-28,2026,2,Puebla,PUE,Tepetzintla,PUE-TEPETZINTLA,Resto del país,0,8600.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+564,2026-02-28,2026,2,Michoacán,MICH,Angangueo,MICH-ANGANGUEO,Resto del país,0,8595.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+138,2026-02-28,2026,2,Veracruz,VER,Saltabarranca,VER-SALTABARRANCA,Resto del país,0,8590.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+236,2026-02-28,2026,2,Michoacán,MICH,Briseñas,MICH-BRISEÑAS,Resto del país,0,8566.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1010,2026-02-28,2026,2,Puebla,PUE,Olintla,PUE-OLINTLA,Resto del país,0,8550.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+275,2026-02-28,2026,2,Puebla,PUE,Nauzontla,PUE-NAUZONTLA,Resto del país,0,8550.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+420,2026-02-28,2026,2,Oaxaca,OAX,El Espinal,OAX-EL_ESPINAL,Resto del país,0,8544.5,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+851,2026-02-28,2026,2,Chiapas,CHIS,Oxchuc,CHIS-OXCHUC,Resto del país,0,8520.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+313,2026-02-28,2026,2,Chiapas,CHIS,Sitalá,CHIS-SITALÁ,Resto del país,0,8520.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+547,2026-02-28,2026,2,Chiapas,CHIS,Chilón,CHIS-CHILÓN,Resto del país,0,8520.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+829,2026-02-28,2026,2,Chiapas,CHIS,Sabanilla,CHIS-SABANILLA,Resto del país,0,8510.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+498,2026-02-28,2026,2,Michoacán,MICH,Turicato,MICH-TURICATO,Resto del país,0,8492.35,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1184,2026-02-28,2026,2,Chiapas,CHIS,Altamirano,CHIS-ALTAMIRANO,Resto del país,0,8470.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+373,2026-02-28,2026,2,Puebla,PUE,Ixtepec,PUE-IXTEPEC,Resto del país,0,8450.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+285,2026-02-28,2026,2,Durango,DGO,San Juan del Río,DGO-SAN_JUAN_DEL_RÍO,Resto del país,0,8315.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1098,2026-02-28,2026,2,Guerrero,GRO,Arcelia,GRO-ARCELIA,Resto del país,0,8305.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1130,2026-02-28,2026,2,Oaxaca,OAX,San Pedro Huilotepec,OAX-SAN_PEDRO_HUILOTEPEC,Resto del país,0,8290.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+766,2026-02-28,2026,2,Oaxaca,OAX,San Mateo del Mar,OAX-SAN_MATEO_DEL_MAR,Resto del país,0,8290.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+894,2026-02-28,2026,2,Oaxaca,OAX,Santiago Juxtlahuaca,OAX-SANTIAGO_JUXTLAHUACA,Resto del país,0,8280.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1182,2026-02-28,2026,2,Veracruz,VER,Ixhuacán de los Reyes,VER-IXHUACÁN_DE_LOS_REYES,Resto del país,0,8240.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+406,2026-02-28,2026,2,Puebla,PUE,Atlequizayan,PUE-ATLEQUIZAYAN,Resto del país,0,8150.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1123,2026-02-28,2026,2,Puebla,PUE,Huitzilan de Serdán,PUE-HUITZILAN_DE_SERDÁN,Resto del país,0,8150.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+793,2026-02-28,2026,2,Michoacán,MICH,Acuitzio,MICH-ACUITZIO,Resto del país,0,8129.14,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+254,2026-02-28,2026,2,Veracruz,VER,Alpatláhuac,VER-ALPATLÁHUAC,Resto del país,0,8060.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+67,2026-02-28,2026,2,Veracruz,VER,Calcahualco,VER-CALCAHUALCO,Resto del país,0,8050.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+953,2026-02-28,2026,2,Puebla,PUE,Hueytlalpan,PUE-HUEYTLALPAN,Resto del país,0,8050.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+923,2026-02-28,2026,2,Puebla,PUE,Amixtlán,PUE-AMIXTLÁN,Resto del país,0,8030.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+297,2026-02-28,2026,2,Michoacán,MICH,Contepec,MICH-CONTEPEC,Resto del país,0,8030.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+437,2026-02-28,2026,2,Yucatán,YUC,Hunucmá,YUC-HUNUCMÁ,Resto del país,0,7975.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+664,2026-02-28,2026,2,Puebla,PUE,Huehuetla,PUE-HUEHUETLA,Resto del país,0,7950.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+545,2026-02-28,2026,2,México,MEX,Coacalco de Berriozábal,MEX-COACALCO_DE_BERRIOZÁBAL,Resto del país,0,7930.01,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+355,2026-02-28,2026,2,Sonora,SON,Magdalena,SON-MAGDALENA,Resto del país,0,7830.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1159,2026-02-28,2026,2,Chiapas,CHIS,Chamula,CHIS-CHAMULA,Resto del país,0,7820.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+111,2026-02-28,2026,2,Tabasco,TAB,Jonuta,TAB-JONUTA,Resto del país,0,7805.8,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+791,2026-02-28,2026,2,Puebla,PUE,Ahuacatlán,PUE-AHUACATLÁN,Resto del país,0,7800.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+765,2026-02-28,2026,2,Puebla,PUE,Coatepec,PUE-COATEPEC,Resto del país,0,7800.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+428,2026-02-28,2026,2,Puebla,PUE,Caxhuacan,PUE-CAXHUACAN,Resto del país,0,7800.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+5,2026-02-28,2026,2,Puebla,PUE,Cuautempan,PUE-CUAUTEMPAN,Resto del país,0,7800.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+508,2026-02-28,2026,2,Puebla,PUE,Camocuautla,PUE-CAMOCUAUTLA,Resto del país,0,7800.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+877,2026-02-28,2026,2,Puebla,PUE,Hermenegildo Galeana,PUE-HERMENEGILDO_GALEANA,Resto del país,0,7800.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+234,2026-02-28,2026,2,Zacatecas,ZAC,Miguel Auza,ZAC-MIGUEL_AUZA,Resto del país,0,7770.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+225,2026-02-28,2026,2,Michoacán,MICH,Nuevo Parangaricutiro,MICH-NUEVO_PARANGARICUTIRO,Resto del país,0,7724.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+891,2026-02-28,2026,2,Veracruz,VER,Apazapan,VER-APAZAPAN,Resto del país,0,7710.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+503,2026-02-28,2026,2,Puebla,PUE,Ocotepec,PUE-OCOTEPEC,Resto del país,0,7635.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+506,2026-02-28,2026,2,Chiapas,CHIS,Acapetahua,CHIS-ACAPETAHUA,Resto del país,0,7630.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+328,2026-02-28,2026,2,Chiapas,CHIS,Angel Albino Corzo,CHIS-ANGEL_ALBINO_CORZO,Resto del país,0,7610.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+274,2026-02-28,2026,2,Chiapas,CHIS,La Concordia,CHIS-LA_CONCORDIA,Resto del país,0,7610.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+880,2026-02-28,2026,2,Michoacán,MICH,Coeneo,MICH-COENEO,Resto del país,0,7609.74,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1149,2026-02-28,2026,2,San Luis Potosí,SLP,Tamazunchale,SLP-TAMAZUNCHALE,Resto del país,0,7601.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+874,2026-02-28,2026,2,Jalisco,JAL,Bolaños,JAL-BOLAÑOS,Resto del país,0,7512.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+418,2026-02-28,2026,2,Querétaro,QRO,Pinal de Amoles,QRO-PINAL_DE_AMOLES,Resto del país,0,7500.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+267,2026-02-28,2026,2,Jalisco,JAL,Etzatlán,JAL-ETZATLÁN,Resto del país,0,7498.09,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+354,2026-02-28,2026,2,Jalisco,JAL,Zacoalco de Torres,JAL-ZACOALCO_DE_TORRES,Resto del país,0,7498.03,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+283,2026-02-28,2026,2,Chiapas,CHIS,Venustiano Carranza,CHIS-VENUSTIANO_CARRANZA,Resto del país,0,7490.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+723,2026-02-28,2026,2,Guerrero,GRO,San Marcos,GRO-SAN_MARCOS,Resto del país,0,7485.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+86,2026-02-28,2026,2,Michoacán,MICH,Chilchota,MICH-CHILCHOTA,Resto del país,0,7438.8,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+154,2026-02-28,2026,2,Oaxaca,OAX,San Juan Cotzocón,OAX-SAN_JUAN_COTZOCÓN,Resto del país,0,7425.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1175,2026-02-28,2026,2,Oaxaca,OAX,San Pedro Tapanatepec,OAX-SAN_PEDRO_TAPANATEPEC,Resto del país,0,7406.6,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+300,2026-02-28,2026,2,Hidalgo,HGO,Tlahuelilpan,HGO-TLAHUELILPAN,Resto del país,0,7350.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+780,2026-02-28,2026,2,Jalisco,JAL,San Juan de los Lagos,JAL-SAN_JUAN_DE_LOS_LAGOS,Resto del país,0,7212.4,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+985,2026-02-28,2026,2,México,MEX,Zumpango,MEX-ZUMPANGO,Resto del país,0,7199.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+9,2026-02-28,2026,2,Zacatecas,ZAC,Chalchihuites,ZAC-CHALCHIHUITES,Resto del país,0,7185.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+646,2026-02-28,2026,2,Oaxaca,OAX,Santiago Chazumba,OAX-SANTIAGO_CHAZUMBA,Resto del país,0,7114.03,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+181,2026-02-28,2026,2,Veracruz,VER,Ixhuatlán de Madero,VER-IXHUATLÁN_DE_MADERO,Resto del país,0,7000.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+142,2026-02-28,2026,2,Michoacán,MICH,Queréndaro,MICH-QUERÉNDARO,Resto del país,0,6905.38,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+99,2026-02-28,2026,2,Guanajuato,GTO,Santa Cruz de Juventino Rosas,GTO-SANTA_CRUZ_DE_JUVENTINO_ROSAS,Resto del país,0,6889.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1002,2026-02-28,2026,2,Hidalgo,HGO,Tlaxcoapan,HGO-TLAXCOAPAN,Resto del país,0,6870.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+768,2026-02-28,2026,2,Veracruz,VER,Camarón de Tejeda,VER-CAMARÓN_DE_TEJEDA,Resto del país,0,6820.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+803,2026-02-28,2026,2,Chiapas,CHIS,Tuzantán,CHIS-TUZANTÁN,Resto del país,0,6715.5,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+575,2026-02-28,2026,2,Tabasco,TAB,Cunduacán,TAB-CUNDUACÁN,Resto del país,0,6689.8,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1185,2026-02-28,2026,2,Veracruz,VER,Tlacotepec de Mejía,VER-TLACOTEPEC_DE_MEJÍA,Resto del país,0,6570.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+904,2026-02-28,2026,2,Yucatán,YUC,Hoctún,YUC-HOCTÚN,Resto del país,0,6510.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+649,2026-02-28,2026,2,Puebla,PUE,Rafael Lara Grajales,PUE-RAFAEL_LARA_GRAJALES,Resto del país,0,6492.2,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+433,2026-02-28,2026,2,Chiapas,CHIS,Acacoyagua,CHIS-ACACOYAGUA,Resto del país,0,6489.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1015,2026-02-28,2026,2,Chiapas,CHIS,Tzimol,CHIS-TZIMOL,Resto del país,0,6350.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+543,2026-02-28,2026,2,Puebla,PUE,Coxcatlán,PUE-COXCATLÁN,Resto del país,0,6323.57,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+700,2026-02-28,2026,2,Tlaxcala,TLAX,Ixtenco,TLAX-IXTENCO,Resto del país,0,6260.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+55,2026-02-28,2026,2,Jalisco,JAL,Totatiche,JAL-TOTATICHE,Resto del país,0,6259.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+7,2026-02-28,2026,2,Puebla,PUE,Tepatlaxco de Hidalgo,PUE-TEPATLAXCO_DE_HIDALGO,Resto del país,0,6240.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+514,2026-02-28,2026,2,Aguascalientes,AGS,Calvillo,AGS-CALVILLO,Resto del país,0,6240.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+759,2026-02-28,2026,2,Durango,DGO,Tepehuanes,DGO-TEPEHUANES,Resto del país,0,6195.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1057,2026-02-28,2026,2,Guerrero,GRO,Alcozauca de Guerrero,GRO-ALCOZAUCA_DE_GUERRERO,Resto del país,0,6180.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+913,2026-02-28,2026,2,Guerrero,GRO,Olinalá,GRO-OLINALÁ,Resto del país,0,6180.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+572,2026-02-28,2026,2,Hidalgo,HGO,Tetepango,HGO-TETEPANGO,Resto del país,0,6160.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+631,2026-02-28,2026,2,Jalisco,JAL,Chapala,JAL-CHAPALA,Resto del país,0,6104.55,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1145,2026-02-28,2026,2,Guerrero,GRO,Acatepec,GRO-ACATEPEC,Resto del país,0,6060.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+962,2026-02-28,2026,2,Tabasco,TAB,Jalpa de Méndez,TAB-JALPA_DE_MÉNDEZ,Resto del país,0,6046.8,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+709,2026-02-28,2026,2,Durango,DGO,Cuencamé,DGO-CUENCAMÉ,Resto del país,0,6040.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+293,2026-02-28,2026,2,Michoacán,MICH,Parácuaro,MICH-PARÁCUARO,Resto del país,0,6017.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+135,2026-02-28,2026,2,México,MEX,Temascalapa,MEX-TEMASCALAPA,Resto del país,0,5978.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+828,2026-02-28,2026,2,Oaxaca,OAX,Chahuites,OAX-CHAHUITES,Resto del país,0,5936.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1046,2026-02-28,2026,2,Michoacán,MICH,Tingüindín,MICH-TINGÜINDÍN,Resto del país,0,5890.8,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+431,2026-02-28,2026,2,Guerrero,GRO,Coyuca de Benítez,GRO-COYUCA_DE_BENÍTEZ,Resto del país,0,5883.48,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+997,2026-02-28,2026,2,Michoacán,MICH,Ecuandureo,MICH-ECUANDUREO,Resto del país,0,5792.1,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+224,2026-02-28,2026,2,Oaxaca,OAX,San Pedro Comitancillo,OAX-SAN_PEDRO_COMITANCILLO,Resto del país,0,5791.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+979,2026-02-28,2026,2,Guerrero,GRO,Alpoyeca,GRO-ALPOYECA,Resto del país,0,5730.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1064,2026-02-28,2026,2,Campeche,CAMP,Candelaria,CAMP-CANDELARIA,Resto del país,0,5680.03,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+982,2026-02-28,2026,2,México,MEX,Zacazonapan,MEX-ZACAZONAPAN,Resto del país,0,5680.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+113,2026-02-28,2026,2,México,MEX,Otzoloapan,MEX-OTZOLOAPAN,Resto del país,0,5660.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+594,2026-02-28,2026,2,Veracruz,VER,Ursulo Galván,VER-URSULO_GALVÁN,Resto del país,0,5530.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+764,2026-02-28,2026,2,Guerrero,GRO,Coahuayutla de José María Izazaga,GRO-COAHUAYUTLA_DE_JOSÉ_MARÍA_IZAZAGA,Resto del país,0,5404.8,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+711,2026-02-28,2026,2,Michoacán,MICH,Madero,MICH-MADERO,Resto del país,0,5401.09,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+707,2026-02-28,2026,2,Michoacán,MICH,Copándaro,MICH-COPÁNDARO,Resto del país,0,5399.29,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+320,2026-02-28,2026,2,Jalisco,JAL,El Salto,JAL-EL_SALTO,Resto del país,0,5384.55,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+752,2026-02-28,2026,2,Puebla,PUE,Tetela de Ocampo,PUE-TETELA_DE_OCAMPO,Resto del país,0,5350.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1166,2026-02-28,2026,2,Veracruz,VER,Miahuatlán,VER-MIAHUATLÁN,Resto del país,0,5310.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+286,2026-02-28,2026,2,Zacatecas,ZAC,Calera,ZAC-CALERA,Resto del país,0,5280.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+129,2026-02-28,2026,2,Veracruz,VER,Chiconquiaco,VER-CHICONQUIACO,Resto del país,0,5270.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+615,2026-02-28,2026,2,Chiapas,CHIS,Tumbalá,CHIS-TUMBALÁ,Resto del país,0,5190.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+125,2026-02-28,2026,2,Hidalgo,HGO,Apan,HGO-APAN,Resto del país,0,5172.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+279,2026-02-28,2026,2,Michoacán,MICH,Purépero,MICH-PURÉPERO,Resto del país,0,5164.09,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+89,2026-02-28,2026,2,Puebla,PUE,Chapulco,PUE-CHAPULCO,Resto del país,0,5137.87,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+110,2026-02-28,2026,2,Hidalgo,HGO,Tepetitlán,HGO-TEPETITLÁN,Resto del país,0,5100.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+219,2026-02-28,2026,2,Hidalgo,HGO,Mixquiahuala de Juárez,HGO-MIXQUIAHUALA_DE_JUÁREZ,Resto del país,0,5090.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+682,2026-02-28,2026,2,Tlaxcala,TLAX,Santa Cruz Quilehtla,TLAX-SANTA_CRUZ_QUILEHTLA,Resto del país,0,5065.2,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+582,2026-02-28,2026,2,Chiapas,CHIS,Suchiapa,CHIS-SUCHIAPA,Resto del país,0,5000.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+49,2026-02-28,2026,2,México,MEX,Soyaniquilpan de Juárez,MEX-SOYANIQUILPAN_DE_JUÁREZ,Resto del país,0,4990.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+694,2026-02-28,2026,2,Guerrero,GRO,Metlatónoc,GRO-METLATÓNOC,Resto del país,0,4980.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+74,2026-02-28,2026,2,Coahuila,COAH,Arteaga,COAH-ARTEAGA,Resto del país,0,4934.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+25,2026-02-28,2026,2,Chiapas,CHIS,Catazajá,CHIS-CATAZAJÁ,Resto del país,0,4930.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+304,2026-02-28,2026,2,Michoacán,MICH,Tlalpujahua,MICH-TLALPUJAHUA,Resto del país,0,4820.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1012,2026-02-28,2026,2,Oaxaca,OAX,Santa María Xadani,OAX-SANTA_MARÍA_XADANI,Resto del país,0,4803.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+847,2026-02-28,2026,2,Durango,DGO,Pueblo Nuevo,DGO-PUEBLO_NUEVO,Resto del país,0,4800.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+620,2026-02-28,2026,2,San Luis Potosí,SLP,Rioverde,SLP-RIOVERDE,Resto del país,0,4778.69,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+480,2026-02-28,2026,2,México,MEX,Metepec,MEX-METEPEC,Resto del país,0,4770.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+591,2026-02-28,2026,2,Puebla,PUE,Tlacotepec de Benito Juárez,PUE-TLACOTEPEC_DE_BENITO_JUÁREZ,Resto del país,0,4742.65,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+53,2026-02-28,2026,2,Chiapas,CHIS,La Libertad,CHIS-LA_LIBERTAD,Resto del país,0,4740.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1003,2026-02-28,2026,2,Quintana Roo,QROO,Bacalar,QROO-BACALAR,Resto del país,0,4705.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+206,2026-02-28,2026,2,Jalisco,JAL,Teuchitlán,JAL-TEUCHITLÁN,Resto del país,0,4686.3,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+158,2026-02-28,2026,2,Michoacán,MICH,Nahuatzen,MICH-NAHUATZEN,Resto del país,0,4625.41,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+264,2026-02-28,2026,2,Michoacán,MICH,Vista Hermosa,MICH-VISTA_HERMOSA,Resto del país,0,4620.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+176,2026-02-28,2026,2,Veracruz,VER,Magdalena,VER-MAGDALENA,Resto del país,0,4580.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+143,2026-02-28,2026,2,Oaxaca,OAX,San Blas Atempa,OAX-SAN_BLAS_ATEMPA,Resto del país,0,4579.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+66,2026-02-28,2026,2,México,MEX,Timilpan,MEX-TIMILPAN,Resto del país,0,4550.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+173,2026-02-28,2026,2,Yucatán,YUC,Oxkutzcab,YUC-OXKUTZCAB,Resto del país,0,4480.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+586,2026-02-28,2026,2,Campeche,CAMP,Escárcega,CAMP-ESCÁRCEGA,Resto del país,0,4447.8,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1110,2026-02-28,2026,2,Oaxaca,OAX,Santo Domingo Zanatepec,OAX-SANTO_DOMINGO_ZANATEPEC,Resto del país,0,4446.04,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+210,2026-02-28,2026,2,Oaxaca,OAX,Santa María Petapa,OAX-SANTA_MARÍA_PETAPA,Resto del país,0,4438.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+269,2026-02-28,2026,2,Guerrero,GRO,Atlamajalcingo del Monte,GRO-ATLAMAJALCINGO_DEL_MONTE,Resto del país,0,4380.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+289,2026-02-28,2026,2,Jalisco,JAL,Tonila,JAL-TONILA,Resto del país,0,4350.44,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+610,2026-02-28,2026,2,Yucatán,YUC,Chemax,YUC-CHEMAX,Resto del país,0,4320.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+276,2026-02-28,2026,2,Durango,DGO,El Oro,DGO-EL_ORO,Resto del país,0,4255.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+204,2026-02-28,2026,2,Guanajuato,GTO,Tarandacuao,GTO-TARANDACUAO,Resto del país,0,4190.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+769,2026-02-28,2026,2,Jalisco,JAL,Valle de Guadalupe,JAL-VALLE_DE_GUADALUPE,Resto del país,0,4180.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+746,2026-02-28,2026,2,Michoacán,MICH,Chucándiro,MICH-CHUCÁNDIRO,Resto del país,0,4054.57,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+969,2026-02-28,2026,2,Oaxaca,OAX,San Felipe Usila,OAX-SAN_FELIPE_USILA,Resto del país,0,4030.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1177,2026-02-28,2026,2,Veracruz,VER,Santiago Sochiapan,VER-SANTIAGO_SOCHIAPAN,Resto del país,0,4030.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+284,2026-02-28,2026,2,Oaxaca,OAX,San Juan Bautista Tlacoatzintepec,OAX-SAN_JUAN_BAUTISTA_TLACOATZINTEPEC,Resto del país,0,4020.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1113,2026-02-28,2026,2,Oaxaca,OAX,San Andrés Teotilálpam,OAX-SAN_ANDRÉS_TEOTILÁLPAM,Resto del país,0,4020.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+329,2026-02-28,2026,2,Hidalgo,HGO,Ixmiquilpan,HGO-IXMIQUILPAN,Resto del país,0,4010.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+6,2026-02-28,2026,2,Jalisco,JAL,Tizapán el Alto,JAL-TIZAPÁN_EL_ALTO,Resto del país,0,4005.69,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+760,2026-02-28,2026,2,Yucatán,YUC,Tixkokob,YUC-TIXKOKOB,Resto del país,0,3970.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+910,2026-02-28,2026,2,Oaxaca,OAX,Loma Bonita,OAX-LOMA_BONITA,Resto del país,0,3960.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+955,2026-02-28,2026,2,Michoacán,MICH,Huaniqueo,MICH-HUANIQUEO,Resto del país,0,3935.06,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+732,2026-02-28,2026,2,Guerrero,GRO,San Luis Acatlán,GRO-SAN_LUIS_ACATLÁN,Resto del país,0,3870.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1164,2026-02-28,2026,2,Guanajuato,GTO,Comonfort,GTO-COMONFORT,Resto del país,0,3853.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1163,2026-02-28,2026,2,Chiapas,CHIS,Pueblo Nuevo Solistahuacán,CHIS-PUEBLO_NUEVO_SOLISTAHUACÁN,Resto del país,0,3850.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+29,2026-02-28,2026,2,Puebla,PUE,Petlalcingo,PUE-PETLALCINGO,Resto del país,0,3820.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+474,2026-02-28,2026,2,Jalisco,JAL,Amatitán,JAL-AMATITÁN,Resto del país,0,3749.05,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+669,2026-02-28,2026,2,Jalisco,JAL,Villa Corona,JAL-VILLA_CORONA,Resto del país,0,3748.99,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+464,2026-02-28,2026,2,Jalisco,JAL,Tuxcueca,JAL-TUXCUECA,Resto del país,0,3739.57,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+938,2026-02-28,2026,2,Guerrero,GRO,Cutzamala de Pinzón,GRO-CUTZAMALA_DE_PINZÓN,Resto del país,0,3710.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+121,2026-02-28,2026,2,Guerrero,GRO,Benito Juárez,GRO-BENITO_JUÁREZ,Resto del país,0,3677.24,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+424,2026-02-28,2026,2,Guerrero,GRO,Técpan de Galeana,GRO-TÉCPAN_DE_GALEANA,Resto del país,0,3677.15,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+993,2026-02-28,2026,2,Puebla,PUE,Piaxtla,PUE-PIAXTLA,Resto del país,0,3640.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+492,2026-02-28,2026,2,Michoacán,MICH,Álvaro Obregón,MICH-ÁLVARO_OBREGÓN,Resto del país,0,3630.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+160,2026-02-28,2026,2,Chiapas,CHIS,Tila,CHIS-TILA,Resto del país,0,3600.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+239,2026-02-28,2026,2,México,MEX,Lerma,MEX-LERMA,Resto del país,0,3577.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+632,2026-02-28,2026,2,Jalisco,JAL,Valle de Juárez,JAL-VALLE_DE_JUÁREZ,Resto del país,0,3568.54,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+152,2026-02-28,2026,2,Oaxaca,OAX,Villa de Tamazulápam del Progreso,OAX-VILLA_DE_TAMAZULÁPAM_DEL_PROGRESO,Resto del país,0,3560.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1153,2026-02-28,2026,2,Jalisco,JAL,Atotonilco el Alto,JAL-ATOTONILCO_EL_ALTO,Resto del país,0,3550.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+792,2026-02-28,2026,2,Guanajuato,GTO,San Francisco del Rincón,GTO-SAN_FRANCISCO_DEL_RINCÓN,Resto del país,0,3550.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+934,2026-02-28,2026,2,Sonora,SON,Benito Juárez,SON-BENITO_JUÁREZ,Resto del país,0,3500.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+654,2026-02-28,2026,2,México,MEX,Amatepec,MEX-AMATEPEC,Resto del país,0,3500.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+978,2026-02-28,2026,2,Chiapas,CHIS,Chicomuselo,CHIS-CHICOMUSELO,Resto del país,0,3450.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+867,2026-02-28,2026,2,Jalisco,JAL,La Huerta,JAL-LA_HUERTA,Resto del país,0,3430.5,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1161,2026-02-28,2026,2,Chiapas,CHIS,Tapilula,CHIS-TAPILULA,Resto del país,0,3410.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+467,2026-02-28,2026,2,Oaxaca,OAX,Santa María Colotepec,OAX-SANTA_MARÍA_COLOTEPEC,Resto del país,0,3325.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1106,2026-02-28,2026,2,Quintana Roo,QROO,Puerto Morelos,QROO-PUERTO_MORELOS,Resto del país,0,3294.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1008,2026-02-28,2026,2,Veracruz,VER,Moloacán,VER-MOLOACÁN,Resto del país,0,3292.8,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+413,2026-02-28,2026,2,Chiapas,CHIS,Socoltenango,CHIS-SOCOLTENANGO,Resto del país,0,3270.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+250,2026-02-28,2026,2,Chiapas,CHIS,Maravilla Tenejapa,CHIS-MARAVILLA_TENEJAPA,Resto del país,0,3250.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+614,2026-02-28,2026,2,Tlaxcala,TLAX,Lázaro Cárdenas,TLAX-LÁZARO_CÁRDENAS,Resto del país,0,3247.01,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+787,2026-02-28,2026,2,Tlaxcala,TLAX,Atlangatepec,TLAX-ATLANGATEPEC,Resto del país,0,3246.1,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+815,2026-02-28,2026,2,Tlaxcala,TLAX,Emiliano Zapata,TLAX-EMILIANO_ZAPATA,Resto del país,0,3246.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1138,2026-02-28,2026,2,Guerrero,GRO,Pilcaya,GRO-PILCAYA,Resto del país,0,3210.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+450,2026-02-28,2026,2,Puebla,PUE,Xochiltepec,PUE-XOCHILTEPEC,Resto del país,0,3200.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+170,2026-02-28,2026,2,México,MEX,Amanalco,MEX-AMANALCO,Resto del país,0,3180.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+200,2026-02-28,2026,2,Oaxaca,OAX,Ocotlán de Morelos,OAX-OCOTLÁN_DE_MORELOS,Resto del país,0,3179.4,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+233,2026-02-28,2026,2,México,MEX,Zumpahuacán,MEX-ZUMPAHUACÁN,Resto del país,0,3160.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+939,2026-02-28,2026,2,Oaxaca,OAX,Santiago Niltepec,OAX-SANTIAGO_NILTEPEC,Resto del país,0,3116.63,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+198,2026-02-28,2026,2,Oaxaca,OAX,Santiago Laollaga,OAX-SANTIAGO_LAOLLAGA,Resto del país,0,3110.55,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+295,2026-02-28,2026,2,México,MEX,Tlatlaya,MEX-TLATLAYA,Resto del país,0,3048.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+925,2026-02-28,2026,2,Oaxaca,OAX,Silacayoápam,OAX-SILACAYOÁPAM,Resto del país,0,3040.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+238,2026-02-28,2026,2,Oaxaca,OAX,San Juan Mazatlán,OAX-SAN_JUAN_MAZATLÁN,Resto del país,0,2963.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+705,2026-02-28,2026,2,México,MEX,Zacualpan,MEX-ZACUALPAN,Resto del país,0,2950.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+380,2026-02-28,2026,2,Puebla,PUE,Chinantla,PUE-CHINANTLA,Resto del país,0,2940.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1121,2026-02-28,2026,2,Veracruz,VER,Tlacojalpan,VER-TLACOJALPAN,Resto del país,0,2921.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+175,2026-02-28,2026,2,Michoacán,MICH,Penjamillo,MICH-PENJAMILLO,Resto del país,0,2890.18,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+836,2026-02-28,2026,2,Michoacán,MICH,Santa Ana Maya,MICH-SANTA_ANA_MAYA,Resto del país,0,2870.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+670,2026-02-28,2026,2,Jalisco,JAL,El Arenal,JAL-EL_ARENAL,Resto del país,0,2811.79,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+35,2026-02-28,2026,2,Jalisco,JAL,Ahualulco de Mercado,JAL-AHUALULCO_DE_MERCADO,Resto del país,0,2811.79,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1136,2026-02-28,2026,2,Guerrero,GRO,Cualác,GRO-CUALÁC,Resto del país,0,2760.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+963,2026-02-28,2026,2,Oaxaca,OAX,San Jacinto Amilpas,OAX-SAN_JACINTO_AMILPAS,Resto del país,0,2760.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+805,2026-02-28,2026,2,Oaxaca,OAX,San Francisco Ixhuatán,OAX-SAN_FRANCISCO_IXHUATÁN,Resto del país,0,2725.63,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+699,2026-02-28,2026,2,Oaxaca,OAX,Santa Gertrudis,OAX-SANTA_GERTRUDIS,Resto del país,0,2725.2,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+377,2026-02-28,2026,2,Chiapas,CHIS,Nicolás Ruíz,CHIS-NICOLÁS_RUÍZ,Resto del país,0,2690.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+270,2026-02-28,2026,2,Veracruz,VER,José Azueta,VER-JOSÉ_AZUETA,Resto del país,0,2680.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+566,2026-02-28,2026,2,Yucatán,YUC,Peto,YUC-PETO,Resto del país,0,2650.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+253,2026-02-28,2026,2,México,MEX,Villa de Allende,MEX-VILLA_DE_ALLENDE,Resto del país,0,2650.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+800,2026-02-28,2026,2,México,MEX,Sultepec,MEX-SULTEPEC,Resto del país,0,2640.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+140,2026-02-28,2026,2,Chiapas,CHIS,Huixtán,CHIS-HUIXTÁN,Resto del país,0,2630.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1013,2026-02-28,2026,2,Chiapas,CHIS,Chalchihuitán,CHIS-CHALCHIHUITÁN,Resto del país,0,2630.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+595,2026-02-28,2026,2,Chiapas,CHIS,San Juan Cancuc,CHIS-SAN_JUAN_CANCUC,Resto del país,0,2630.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+188,2026-02-28,2026,2,Chiapas,CHIS,Chenalhó,CHIS-CHENALHÓ,Resto del país,0,2630.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+260,2026-02-28,2026,2,Chiapas,CHIS,Mitontic,CHIS-MITONTIC,Resto del país,0,2630.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+148,2026-02-28,2026,2,Chiapas,CHIS,Larráinzar,CHIS-LARRÁINZAR,Resto del país,0,2630.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+94,2026-02-28,2026,2,Chiapas,CHIS,Amatenango del Valle,CHIS-AMATENANGO_DEL_VALLE,Resto del país,0,2630.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+31,2026-02-28,2026,2,Chiapas,CHIS,Ixtapa,CHIS-IXTAPA,Resto del país,0,2620.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+92,2026-02-28,2026,2,Yucatán,YUC,Chichimilá,YUC-CHICHIMILÁ,Resto del país,0,2610.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+710,2026-02-28,2026,2,Oaxaca,OAX,San Francisco del Mar,OAX-SAN_FRANCISCO_DEL_MAR,Resto del país,0,2600.63,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1076,2026-02-28,2026,2,Chiapas,CHIS,Metapa,CHIS-METAPA,Resto del país,0,2590.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+488,2026-02-28,2026,2,Oaxaca,OAX,San Felipe Jalapa de Díaz,OAX-SAN_FELIPE_JALAPA_DE_DÍAZ,Resto del país,0,2580.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+840,2026-02-28,2026,2,Oaxaca,OAX,Santo Domingo Chihuitán,OAX-SANTO_DOMINGO_CHIHUITÁN,Resto del país,0,2560.84,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1052,2026-02-28,2026,2,Oaxaca,OAX,San Miguel Soyaltepec,OAX-SAN_MIGUEL_SOYALTEPEC,Resto del país,0,2550.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1022,2026-02-28,2026,2,Chiapas,CHIS,Tenejapa,CHIS-TENEJAPA,Resto del país,0,2530.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+888,2026-02-28,2026,2,Guerrero,GRO,Tlacoapa,GRO-TLACOAPA,Resto del país,0,2520.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+375,2026-02-28,2026,2,Chiapas,CHIS,Zinacantán,CHIS-ZINACANTÁN,Resto del país,0,2460.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+671,2026-02-28,2026,2,Yucatán,YUC,Tekax,YUC-TEKAX,Resto del país,0,2450.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1157,2026-02-28,2026,2,Yucatán,YUC,Huhí,YUC-HUHÍ,Resto del país,0,2440.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1069,2026-02-28,2026,2,Jalisco,JAL,Jilotlán de los Dolores,JAL-JILOTLÁN_DE_LOS_DOLORES,Resto del país,0,2405.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+624,2026-02-28,2026,2,Guerrero,GRO,Zapotitlán Tablas,GRO-ZAPOTITLÁN_TABLAS,Resto del país,0,2340.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+827,2026-02-28,2026,2,Guerrero,GRO,Iliatenco,GRO-ILIATENCO,Resto del país,0,2310.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+473,2026-02-28,2026,2,Guerrero,GRO,Tlalixtaquilla de Maldonado,GRO-TLALIXTAQUILLA_DE_MALDONADO,Resto del país,0,2280.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+217,2026-02-28,2026,2,Oaxaca,OAX,Ciénega de Zimatlán,OAX-CIÉNEGA_DE_ZIMATLÁN,Resto del país,0,2271.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+451,2026-02-28,2026,2,Yucatán,YUC,Tizimín,YUC-TIZIMÍN,Resto del país,0,2270.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+984,2026-02-28,2026,2,Oaxaca,OAX,Santiago Lachiguiri,OAX-SANTIAGO_LACHIGUIRI,Resto del país,0,2266.04,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+852,2026-02-28,2026,2,Oaxaca,OAX,Santa María Mixtequilla,OAX-SANTA_MARÍA_MIXTEQUILLA,Resto del país,0,2266.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+789,2026-02-28,2026,2,Oaxaca,OAX,Santiago Llano Grande,OAX-SANTIAGO_LLANO_GRANDE,Resto del país,0,2266.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+864,2026-02-28,2026,2,Oaxaca,OAX,Santa María Totolapilla,OAX-SANTA_MARÍA_TOTOLAPILLA,Resto del país,0,2266.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1127,2026-02-28,2026,2,Chihuahua,CHIH,Guadalupe,CHIH-GUADALUPE,Resto del país,0,2260.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+211,2026-02-28,2026,2,Puebla,PUE,San Juan Atenco,PUE-SAN_JUAN_ATENCO,Resto del país,0,2220.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+415,2026-02-28,2026,2,Jalisco,JAL,Mixtlán,JAL-MIXTLÁN,Resto del país,0,2175.13,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1034,2026-02-28,2026,2,Guerrero,GRO,Cochoapa el Grande,GRO-COCHOAPA_EL_GRANDE,Resto del país,0,2160.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+795,2026-02-28,2026,2,Oaxaca,OAX,Santa María Atzompa,OAX-SANTA_MARÍA_ATZOMPA,Resto del país,0,2136.5,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+859,2026-02-28,2026,2,Oaxaca,OAX,San Pedro Ixtlahuaca,OAX-SAN_PEDRO_IXTLAHUACA,Resto del país,0,2136.5,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+824,2026-02-28,2026,2,Sonora,SON,Trincheras,SON-TRINCHERAS,Resto del país,0,2095.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+967,2026-02-28,2026,2,Michoacán,MICH,Numarán,MICH-NUMARÁN,Resto del país,0,2058.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+458,2026-02-28,2026,2,Oaxaca,OAX,Zapotitlán Lagunas,OAX-ZAPOTITLÁN_LAGUNAS,Resto del país,0,2020.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+496,2026-02-28,2026,2,Puebla,PUE,Cuayuca de Andrade,PUE-CUAYUCA_DE_ANDRADE,Resto del país,0,2020.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+384,2026-02-28,2026,2,Oaxaca,OAX,Trinidad Zaachila,OAX-TRINIDAD_ZAACHILA,Resto del país,0,1968.2,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+537,2026-02-28,2026,2,Sonora,SON,Alamos,SON-ALAMOS,Resto del país,0,1950.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+715,2026-02-28,2026,2,Guanajuato,GTO,Tarimoro,GTO-TARIMORO,Resto del país,0,1910.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+683,2026-02-28,2026,2,México,MEX,San Martín de las Pirámides,MEX-SAN_MARTÍN_DE_LAS_PIRÁMIDES,Resto del país,0,1891.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+416,2026-02-28,2026,2,Yucatán,YUC,Tinum,YUC-TINUM,Resto del país,0,1880.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+837,2026-02-28,2026,2,Jalisco,JAL,Jocotepec,JAL-JOCOTEPEC,Resto del país,0,1877.2,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+918,2026-02-28,2026,2,Jalisco,JAL,Magdalena,JAL-MAGDALENA,Resto del país,0,1874.55,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+772,2026-02-28,2026,2,Jalisco,JAL,Poncitlán,JAL-PONCITLÁN,Resto del país,0,1874.55,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+535,2026-02-28,2026,2,Jalisco,JAL,San Juanito de Escobedo,JAL-SAN_JUANITO_DE_ESCOBEDO,Resto del país,0,1874.55,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+466,2026-02-28,2026,2,Hidalgo,HGO,Tezontepec de Aldama,HGO-TEZONTEPEC_DE_ALDAMA,Resto del país,0,1820.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+808,2026-02-28,2026,2,Oaxaca,OAX,San Antonino Castillo Velasco,OAX-SAN_ANTONINO_CASTILLO_VELASCO,Resto del país,0,1816.8,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+419,2026-02-28,2026,2,Oaxaca,OAX,Villa Sola de Vega,OAX-VILLA_SOLA_DE_VEGA,Resto del país,0,1801.25,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+381,2026-02-28,2026,2,Jalisco,JAL,Jamay,JAL-JAMAY,Resto del país,0,1793.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+555,2026-02-28,2026,2,Michoacán,MICH,Tzintzuntzan,MICH-TZINTZUNTZAN,Resto del país,0,1768.12,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+839,2026-02-28,2026,2,Michoacán,MICH,Lagunillas,MICH-LAGUNILLAS,Resto del país,0,1767.83,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+737,2026-02-28,2026,2,Yucatán,YUC,Muna,YUC-MUNA,Resto del país,0,1680.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+807,2026-02-28,2026,2,Jalisco,JAL,Ayotlán,JAL-AYOTLÁN,Resto del país,0,1677.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+229,2026-02-28,2026,2,Chiapas,CHIS,Reforma,CHIS-REFORMA,Resto del país,0,1674.92,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+899,2026-02-28,2026,2,Oaxaca,OAX,Santa María Tonameca,OAX-SANTA_MARÍA_TONAMECA,Resto del país,0,1662.5,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+499,2026-02-28,2026,2,Puebla,PUE,Chila,PUE-CHILA,Resto del país,0,1640.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1020,2026-02-28,2026,2,Hidalgo,HGO,Chilcuautla,HGO-CHILCUAUTLA,Resto del país,0,1638.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+618,2026-02-28,2026,2,Oaxaca,OAX,San Miguel Chimalapa,OAX-SAN_MIGUEL_CHIMALAPA,Resto del país,0,1615.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1060,2026-02-28,2026,2,Jalisco,JAL,Juanacatlán,JAL-JUANACATLÁN,Resto del país,0,1594.61,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+316,2026-02-28,2026,2,Yucatán,YUC,Buctzotz,YUC-BUCTZOTZ,Resto del país,0,1590.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+157,2026-02-28,2026,2,Chiapas,CHIS,Tuxtla Chico,CHIS-TUXTLA_CHICO,Resto del país,0,1587.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+88,2026-02-28,2026,2,San Luis Potosí,SLP,Ahualulco,SLP-AHUALULCO,Resto del país,0,1575.17,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1176,2026-02-28,2026,2,Chiapas,CHIS,Totolapa,CHIS-TOTOLAPA,Resto del país,0,1550.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+542,2026-02-28,2026,2,Oaxaca,OAX,Santa María Chimalapa,OAX-SANTA_MARÍA_CHIMALAPA,Resto del país,0,1510.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+903,2026-02-28,2026,2,Chiapas,CHIS,Jitotol,CHIS-JITOTOL,Resto del país,0,1510.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+617,2026-02-28,2026,2,Yucatán,YUC,Halachó,YUC-HALACHÓ,Resto del país,0,1500.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+706,2026-02-28,2026,2,Chiapas,CHIS,San Lucas,CHIS-SAN_LUCAS,Resto del país,0,1500.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+861,2026-02-28,2026,2,Chiapas,CHIS,Chiapilla,CHIS-CHIAPILLA,Resto del país,0,1500.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1156,2026-02-28,2026,2,México,MEX,Nextlalpan,MEX-NEXTLALPAN,Resto del país,0,1485.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+85,2026-02-28,2026,2,Michoacán,MICH,Huiramba,MICH-HUIRAMBA,Resto del país,0,1473.35,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1028,2026-02-28,2026,2,Chiapas,CHIS,Soyaló,CHIS-SOYALÓ,Resto del país,0,1460.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1162,2026-02-28,2026,2,Veracruz,VER,Sayula de Alemán,VER-SAYULA_DE_ALEMÁN,Resto del país,0,1455.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+105,2026-02-28,2026,2,Oaxaca,OAX,Santa Cruz Amilpas,OAX-SANTA_CRUZ_AMILPAS,Resto del país,0,1454.7,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+500,2026-02-28,2026,2,Oaxaca,OAX,Magdalena Tlacotepec,OAX-MAGDALENA_TLACOTEPEC,Resto del país,0,1447.55,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+749,2026-02-28,2026,2,Oaxaca,OAX,San Miguel Panixtlahuaca,OAX-SAN_MIGUEL_PANIXTLAHUACA,Resto del país,0,1441.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1079,2026-02-28,2026,2,Yucatán,YUC,Kaua,YUC-KAUA,Resto del país,0,1400.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+168,2026-02-28,2026,2,Yucatán,YUC,Cansahcab,YUC-CANSAHCAB,Resto del país,0,1390.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+763,2026-02-28,2026,2,Oaxaca,OAX,Santa Ana del Valle,OAX-SANTA_ANA_DEL_VALLE,Resto del país,0,1362.6,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+321,2026-02-28,2026,2,Oaxaca,OAX,San Sebastián Tutla,OAX-SAN_SEBASTIÁN_TUTLA,Resto del país,0,1342.8,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+398,2026-02-28,2026,2,Chihuahua,CHIH,Aldama,CHIH-ALDAMA,Resto del país,0,1335.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+730,2026-02-28,2026,2,Chiapas,CHIS,Ocozocoautla de Espinosa,CHIS-OCOZOCOAUTLA_DE_ESPINOSA,Resto del país,0,1320.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+647,2026-02-28,2026,2,Michoacán,MICH,Jiménez,MICH-JIMÉNEZ,Resto del país,0,1311.7,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+167,2026-02-28,2026,2,Michoacán,MICH,Angamacutiro,MICH-ANGAMACUTIRO,Resto del país,0,1311.69,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+70,2026-02-28,2026,2,Oaxaca,OAX,Reforma de Pineda,OAX-REFORMA_DE_PINEDA,Resto del país,0,1295.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1128,2026-02-28,2026,2,Hidalgo,HGO,Calnali,HGO-CALNALI,Resto del país,0,1286.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+1006,2026-02-28,2026,2,Aguascalientes,AGS,Rincón de Romos,AGS-RINCÓN_DE_ROMOS,Resto del país,0,1275.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+340,2026-02-28,2026,2,Puebla,PUE,Francisco Z. Mena,PUE-FRANCISCO_Z._MENA,Resto del país,0,1120.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+959,2026-02-28,2026,2,Chiapas,CHIS,Juárez,CHIS-JUÁREZ,Resto del país,0,1090.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+42,2026-02-28,2026,2,Chiapas,CHIS,Solosuchiapa,CHIS-SOLOSUCHIAPA,Resto del país,0,1090.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+109,2026-02-28,2026,2,Chiapas,CHIS,Ixhuatán,CHIS-IXHUATÁN,Resto del país,0,1090.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+801,2026-02-28,2026,2,Chiapas,CHIS,Ixtacomitán,CHIS-IXTACOMITÁN,Resto del país,0,1090.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+790,2026-02-28,2026,2,Oaxaca,OAX,Santa Catarina Juquila,OAX-SANTA_CATARINA_JUQUILA,Resto del país,0,1080.75,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+172,2026-02-28,2026,2,Guanajuato,GTO,Apaseo el Grande,GTO-APASEO_EL_GRANDE,Resto del país,0,1080.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+302,2026-02-28,2026,2,Guerrero,GRO,Ahuacuotzingo,GRO-AHUACUOTZINGO,Resto del país,0,1080.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+557,2026-02-28,2026,2,Oaxaca,OAX,Guevea de Humboldt,OAX-GUEVEA_DE_HUMBOLDT,Resto del país,0,1070.8,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+331,2026-02-28,2026,2,Michoacán,MICH,Tingambato,MICH-TINGAMBATO,Resto del país,0,1051.29,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+4,2026-02-28,2026,2,San Luis Potosí,SLP,Charcas,SLP-CHARCAS,Resto del país,0,1050.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1001,2026-02-28,2026,2,Yucatán,YUC,Temax,YUC-TEMAX,Resto del país,0,1020.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+887,2026-02-28,2026,2,Michoacán,MICH,Zináparo,MICH-ZINÁPARO,Resto del país,0,995.2,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+987,2026-02-28,2026,2,Michoacán,MICH,Tlazazalca,MICH-TLAZAZALCA,Resto del país,0,988.24,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+697,2026-02-28,2026,2,Oaxaca,OAX,San Raymundo Jalpan,OAX-SAN_RAYMUNDO_JALPAN,Resto del país,0,908.4,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+240,2026-02-28,2026,2,Oaxaca,OAX,San Miguel Peras,OAX-SAN_MIGUEL_PERAS,Resto del país,0,908.4,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1143,2026-02-28,2026,2,Guerrero,GRO,Malinaltepec,GRO-MALINALTEPEC,Resto del país,0,870.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+946,2026-02-28,2026,2,Chiapas,CHIS,Pantepec,CHIS-PANTEPEC,Resto del país,0,850.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+18,2026-02-28,2026,2,Chiapas,CHIS,Rayón,CHIS-RAYÓN,Resto del país,0,850.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+856,2026-02-28,2026,2,Chiapas,CHIS,Chapultenango,CHIS-CHAPULTENANGO,Resto del país,0,850.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+322,2026-02-28,2026,2,Chiapas,CHIS,Ixtapangajoya,CHIS-IXTAPANGAJOYA,Resto del país,0,850.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+912,2026-02-28,2026,2,Chiapas,CHIS,Tapalapa,CHIS-TAPALAPA,Resto del país,0,850.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+402,2026-02-28,2026,2,Sonora,SON,San Ignacio Río Muerto,SON-SAN_IGNACIO_RÍO_MUERTO,Resto del país,0,805.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+878,2026-02-28,2026,2,Oaxaca,OAX,San Dionisio del Mar,OAX-SAN_DIONISIO_DEL_MAR,Resto del país,0,805.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+445,2026-02-28,2026,2,Veracruz,VER,Álamo Temapache,VER-ÁLAMO_TEMAPACHE,Resto del país,0,770.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+494,2026-02-28,2026,2,Veracruz,VER,Naranjal,VER-NARANJAL,Resto del país,0,770.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+472,2026-02-28,2026,2,Jalisco,JAL,Talpa de Allende,JAL-TALPA_DE_ALLENDE,Resto del país,0,720.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+438,2026-02-28,2026,2,Yucatán,YUC,Panabá,YUC-PANABÁ,Resto del país,0,700.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+639,2026-02-28,2026,2,Chiapas,CHIS,Frontera Hidalgo,CHIS-FRONTERA_HIDALGO,Resto del país,0,660.2,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+823,2026-02-28,2026,2,Oaxaca,OAX,Guadalupe Etla,OAX-GUADALUPE_ETLA,Resto del país,0,622.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1072,2026-02-28,2026,2,Yucatán,YUC,Maxcanú,YUC-MAXCANÚ,Resto del país,0,620.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+79,2026-02-28,2026,2,Yucatán,YUC,Tecoh,YUC-TECOH,Resto del país,0,590.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+337,2026-02-28,2026,2,Yucatán,YUC,Sinanché,YUC-SINANCHÉ,Resto del país,0,580.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1146,2026-02-28,2026,2,Tlaxcala,TLAX,San José Teacalco,TLAX-SAN_JOSÉ_TEACALCO,Resto del país,0,567.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+756,2026-02-28,2026,2,Oaxaca,OAX,San Andrés Huayápam,OAX-SAN_ANDRÉS_HUAYÁPAM,Resto del país,0,559.5,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+417,2026-02-28,2026,2,Michoacán,MICH,Churintzio,MICH-CHURINTZIO,Resto del país,0,494.1,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+427,2026-02-28,2026,2,Chiapas,CHIS,Unión Juárez,CHIS-UNIÓN_JUÁREZ,Resto del país,0,460.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+838,2026-02-28,2026,2,Oaxaca,OAX,San Antonio de la Cal,OAX-SAN_ANTONIO_DE_LA_CAL,Resto del país,0,423.6,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+177,2026-02-28,2026,2,Oaxaca,OAX,San Bartolo Coyotepec,OAX-SAN_BARTOLO_COYOTEPEC,Resto del país,0,423.6,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+708,2026-02-28,2026,2,Oaxaca,OAX,San Agustín de las Juntas,OAX-SAN_AGUSTÍN_DE_LAS_JUNTAS,Resto del país,0,423.6,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1173,2026-02-28,2026,2,Oaxaca,OAX,Ánimas Trujano,OAX-ÁNIMAS_TRUJANO,Resto del país,0,423.6,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1011,2026-02-28,2026,2,Guanajuato,GTO,Santiago Maravatío,GTO-SANTIAGO_MARAVATÍO,Resto del país,0,325.32,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+882,2026-02-28,2026,2,Tlaxcala,TLAX,Sanctórum de Lázaro Cárdenas,TLAX-SANCTÓRUM_DE_LÁZARO_CÁRDENAS,Resto del país,0,290.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+166,2026-02-28,2026,2,Quintana Roo,QROO,Lázaro Cárdenas,QROO-LÁZARO_CÁRDENAS,Resto del país,0,250.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1026,2026-02-28,2026,2,Yucatán,YUC,Tixpéhual,YUC-TIXPÉHUAL,Resto del país,0,250.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+581,2026-02-28,2026,2,Zacatecas,ZAC,Pinos,ZAC-PINOS,Resto del país,0,240.3,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+1139,2026-02-28,2026,2,San Luis Potosí,SLP,Zaragoza,SLP-ZARAGOZA,Resto del país,0,200.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+383,2026-02-28,2026,2,Yucatán,YUC,Telchac Pueblo,YUC-TELCHAC_PUEBLO,Resto del país,0,160.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+162,2026-02-28,2026,2,Chiapas,CHIS,Chicoasén,CHIS-CHICOASÉN,Resto del país,0,150.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+738,2026-02-28,2026,2,Chiapas,CHIS,Osumacinta,CHIS-OSUMACINTA,Resto del país,0,100.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+28,2026-02-28,2026,2,Oaxaca,OAX,Magdalena Tequisistlán,OAX-MAGDALENA_TEQUISISTLÁN,Resto del país,0,34.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+209,2026-02-28,2026,2,Guerrero,GRO,Tlacoachistlahuaca,GRO-TLACOACHISTLAHUACA,Resto del país,0,23.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1102,2026-02-28,2026,2,Guerrero,GRO,General Heliodoro Castillo,GRO-GENERAL_HELIODORO_CASTILLO,Resto del país,0,23.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),
+605,2026-02-28,2026,2,Jalisco,JAL,Jesús María,JAL-JESÚS_MARÍA,Resto del país,0,22.0,0,0,CNE - datos abiertos (lp_dis_vol_cil),sin reporte
+73,2026-02-28,2026,2,Tamaulipas,TAMPS,Ciudad Madero,TAMPS-CIUDAD_MADERO,Resto del país,0,0.0,0,1,CNE - datos abiertos (lp_dis_vol_cil),reportado
+1148,2026-02-28,2026,2,Tamaulipas,TAMPS,Altamira,TAMPS-ALTAMIRA,Resto del país,0,0.0,0,1,CNE - datos abiertos (lp_dis_vol_cil),sin reporte

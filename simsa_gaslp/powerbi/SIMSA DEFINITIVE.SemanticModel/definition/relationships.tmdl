@@ -1,0 +1,48 @@
+relationship ded1efcb-aa72-4ecf-a998-0f1f0ffbaa48
+	joinOnDateBehavior: datePartOnly
+	fromColumn: dim_tiempo.fecha
+	toColumn: LocalDateTable_719e2e51-b162-45a3-8af6-4504ee50fe7a.Date
+
+relationship a34ec6a7-3eb3-4a57-a337-af1a2bc4ffd6
+	joinOnDateBehavior: datePartOnly
+	fromColumn: fact_permisos_vigentes.fecha_otorga
+	toColumn: LocalDateTable_0dc0852f-4bcb-4999-b477-302dd3158f03.Date
+
+relationship 39b50ebd-542a-411a-9fcb-560bd77eb842
+	joinOnDateBehavior: datePartOnly
+	fromColumn: fact_permisos_vigentes.fecha_inicio
+	toColumn: LocalDateTable_9e24f990-3f1f-44ec-9991-02ddb0fa03ec.Date
+
+relationship ddd98e35-4d24-4e92-9527-c626fe25bb06
+	joinOnDateBehavior: datePartOnly
+	fromColumn: fact_permisos_vigentes.fecha_venc
+	toColumn: LocalDateTable_39736105-54c5-4ea7-b34e-1d562f7becf8.Date
+
+relationship AutoDetected_54be887f-f2ce-4b27-8c90-7f8c6ff62533
+	fromColumn: fact_tarifas.numero_permiso
+	toColumn: fact_permisos_vigentes.numero_permiso
+
+relationship 5f92e0ce-616d-45db-b456-10f0039c60f1
+	joinOnDateBehavior: datePartOnly
+	fromColumn: fact_tramites.fecha_admon_tramite
+	toColumn: LocalDateTable_e04db3e5-e9ae-4a6b-973f-d3b2ad02d3c3.Date
+
+relationship AutoDetected_16ae2b13-74ef-4f44-9e31-3bfe404192ab
+	fromColumn: fact_tramites.numero_permiso
+	toColumn: fact_permisos_vigentes.numero_permiso
+
+relationship 99afca89-a102-4062-9bc9-5400df2d622f
+	joinOnDateBehavior: datePartOnly
+	fromColumn: fact_ventas.fecha_captura
+	toColumn: LocalDateTable_7ea6208b-fa8d-4507-86a5-3a29a932398c.Date
+
+relationship AutoDetected_8890d0d3-3030-40f6-b8a3-9e864447698f
+	fromColumn: fact_ventas.anio
+	toColumn: dim_tiempo.anio
+
+relationship AutoDetected_716befeb-b86d-46a7-930d-81d88a3457eb
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: fact_ventas.llave_municipio
+	toColumn: dim_municipio.llave_municipio
+

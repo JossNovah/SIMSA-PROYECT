@@ -1,0 +1,33 @@
+model Model
+	culture: es-ES
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: es-MX
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["dim_permiso","dim_tiempo","dim_municipio","dim_tipo_permiso","fact_permisos_vigentes","fact_tarifas","fact_tramites","fact_ventas"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table dim_permiso
+ref table dim_tiempo
+ref table DateTableTemplate_cd77b703-0657-4d90-baa4-f740c6aba18e
+ref table LocalDateTable_719e2e51-b162-45a3-8af6-4504ee50fe7a
+ref table dim_municipio
+ref table dim_tipo_permiso
+ref table fact_permisos_vigentes
+ref table LocalDateTable_0dc0852f-4bcb-4999-b477-302dd3158f03
+ref table LocalDateTable_9e24f990-3f1f-44ec-9991-02ddb0fa03ec
+ref table LocalDateTable_39736105-54c5-4ea7-b34e-1d562f7becf8
+ref table fact_tarifas
+ref table fact_tramites
+ref table LocalDateTable_e04db3e5-e9ae-4a6b-973f-d3b2ad02d3c3
+ref table fact_ventas
+ref table LocalDateTable_7ea6208b-fa8d-4507-86a5-3a29a932398c
+ref table 'Rangos volumen'
+
+ref cultureInfo es-ES
+

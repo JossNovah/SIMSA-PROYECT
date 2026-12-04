@@ -1,0 +1,11 @@
+2026-11-24 09:43:32,802 | INFO | Carga: 1185 filas, 9 columnas
+2026-11-24 09:43:32,812 | INFO | Texto normalizado y alias geográficos resueltos
+2026-11-24 09:43:32,813 | INFO | Nulos tras conversión numérica: 19
+2026-11-24 09:43:32,815 | INFO | Duplicados eliminados: 12
+2026-11-24 09:43:32,817 | INFO | fecha_captura unificada. Inválidas: 0
+2026-11-24 09:43:32,817 | INFO | Columna fuente homologada a valor único
+2026-11-24 09:43:32,821 | INFO | Banderas de comarca, región y llave compuesta creadas
+2026-11-24 09:43:32,821 | INFO | Registros con reporte en cero: 2
+2026-11-24 09:43:32,822 | WARNING | Imputados 19 registros con mediana de la Comarca (361488.5)
+2026-11-24 09:43:32,822 | WARNING | Lerdo, Matamoros, Nazas, Monterrey y Guadalupe no existen en la fuente
+2026-11-24 09:43:32,831 | INFO | Dataset limpio guardado: 1173 filas -> /home/claude/simsa_gaslp/datos/limpios/dataset_limpio_gaslp.csv

@@ -1,0 +1,141 @@
+﻿id_tarifa,numero_permiso,tipo_cargo,tarifa,unidad,unidad_base,periodicidad,tarifa_equiv_pesos_litro
+1,G/004/LPA/2010,Cargo único,87.0,pesos/m3,Metro cúbico,Por servicio,0.087
+2,G/004/LPA/2010,Cargo único,0.087,pesos/litro,Litro,Por servicio,0.087
+3,G/007/LPA/2010,Cargo único,35.0,pesos/m3,Metro cúbico,Por servicio,0.035
+4,G/007/LPA/2010,Cargo único,0.035,pesos/litro,Litro,Por servicio,0.035
+5,G/018/LPA/2010,Cargo por capacidad,5.52,pesos/barril/día,Barril,Diaria,0.03472
+6,G/018/LPA/2010,Cargo por capacidad,0.0347,pesos/litro/día,Litro,Diaria,0.0347
+7,G/018/LPA/2010,Cargo por capacidad,0.0675,pesos/kilogramo/día,Kilogramo,Diaria,
+8,G/018/LPA/2010,Cargo por capacidad,67.5478,pesos/tonelada/día,Tonelada,Diaria,
+9,G/018/LPA/2010,Cargo por uso,12.1318,pesos/barril,Barril,Por servicio,0.076307
+10,G/018/LPA/2010,Cargo por uso,0.0763,pesos/litro,Litro,Por servicio,0.0763
+11,G/018/LPA/2010,Cargo por uso,0.1485,pesos/kilogramo,Kilogramo,Por servicio,
+12,G/018/LPA/2010,Cargo por uso,148.4563,pesos/tonelada,Tonelada,Por servicio,
+13,G/018/LPA/2010,Cargo por uso común,28.5533,pesos/barril,Barril,Por servicio,0.179595
+14,G/018/LPA/2010,Cargo por uso común,0.1796,pesos/litro,Litro,Por servicio,0.1796
+15,G/018/LPA/2010,Cargo por uso común,0.3494,pesos/kilogramo,Kilogramo,Por servicio,
+16,G/018/LPA/2010,Cargo por uso común,349.4042,pesos/tonelada,Tonelada,Por servicio,
+17,G/021/LPA/2010,Servicio de recepción,138.5138,pesos/m3,Metro cúbico,Por servicio,0.138514
+18,G/021/LPA/2010,Servicio de almacenamiento,35.2767,pesos/m3/día,Metro cúbico,Diaria,0.035277
+19,G/021/LPA/2010,Servicio de entrega en llenadoras,33.8296,pesos/m3,Metro cúbico,Por servicio,0.03383
+20,G/021/LPA/2010,Servicio de entrega en ducto,24.6087,pesos/m3,Metro cúbico,Por servicio,0.024609
+21,G/022/LPA/2010,Cargo por capacidad,1.0426,pesos/barril/día,Barril,Diaria,0.006558
+22,G/022/LPA/2010,Cargo por capacidad,0.0066,pesos/litro/día,Litro,Diaria,0.0066
+23,G/022/LPA/2010,Cargo por capacidad,0.0128,pesos/kilogramo/día,Kilogramo,Diaria,
+24,G/022/LPA/2010,Cargo por capacidad,12.7579,pesos/tonelada/día,Tonelada,Diaria,
+25,G/022/LPA/2010,Cargo por uso,9.4461,pesos/barril,Barril,Por servicio,0.059414
+26,G/022/LPA/2010,Cargo por uso,0.0594,pesos/litro,Litro,Por servicio,0.0594
+27,G/022/LPA/2010,Cargo por uso,0.1156,pesos/kilogramo,Kilogramo,Por servicio,
+28,G/022/LPA/2010,Cargo por uso,115.5915,pesos/tonelada,Tonelada,Por servicio,
+29,G/022/LPA/2010,Cargo por uso común,20.5939,pesos/barril,Barril,Por servicio,0.129532
+30,G/022/LPA/2010,Cargo por uso común,0.1295,pesos/litro,Litro,Por servicio,0.1295
+31,G/022/LPA/2010,Cargo por uso común,0.252,pesos/kilogramo,Kilogramo,Por servicio,
+32,G/022/LPA/2010,Cargo por uso común,252.0057,pesos/tonelada,Tonelada,Por servicio,
+33,G/027/LPA/2010,Cargo único,35.0,pesos/m3,Metro cúbico,Por servicio,0.035
+34,G/027/LPA/2010,Cargo único,0.035,pesos/litro,Litro,Por servicio,0.035
+35,G/029/LPA/2010,Cargo por capacidad,0.011,pesos/litro/día,Litro,Diaria,0.011
+36,G/029/LPA/2010,Cargo por uso,0.0795,pesos/litro,Litro,Por servicio,0.0795
+37,G/029/LPA/2010,Cargo por uso común,0.2115,pesos/litro,Litro,Por servicio,0.2115
+38,G/253/LPA/2011,Cargo por capacidad,0.0417,pesos/litro/día,Litro,Diaria,0.0417
+39,G/253/LPA/2011,Cargo por uso,0.0315,pesos/litro,Litro,Por servicio,0.0315
+40,G/253/LPA/2011,Cargo por uso común,0.1152,pesos/litro,Litro,Por servicio,0.1152
+41,G/254/LPA/2011,Cargo único,0.087,pesos/litro,Litro,Por servicio,0.087
+42,G/255/LPA/2011,Cargo único,0.087,pesos/litro,Litro,Por servicio,0.087
+43,G/256/LPA/2011,Cargo único,0.087,pesos/litro,Litro,Por servicio,0.087
+44,G/257/LPA/2011,Cargo único,0.087,pesos/litro,Litro,Por servicio,0.087
+45,G/258/LPA/2011,Cargo único,0.087,pesos/litro,Litro,Por servicio,0.087
+46,G/259/LPA/2011,Cargo único,87.0,pesos/m3,Metro cúbico,Por servicio,0.087
+47,G/259/LPA/2011,Cargo único,0.087,pesos/litro,Litro,Por servicio,0.087
+48,G/276/LPA/2012,Cargo por incorporación de diferencia de ingresos,25.0657,pesos/m3/día,Metro cúbico,Diaria,0.025066
+49,G/276/LPA/2012,Cargo Total por Capacidad Aprobado,306.1385,pesos/m3/día,Metro cúbico,Diaria,0.306139
+50,G/276/LPA/2012,Cargo por capacidad,281.0728,pesos/m3/día,Metro cúbico,Diaria,0.281073
+51,G/276/LPA/2012,Cargo por uso,0.7832,pesos/m3,Metro cúbico,Por servicio,0.000783
+52,G/354/LPA/2015,Cargo por capacidad,0.107,pesos/litro/día,Litro,Diaria,0.107
+53,G/354/LPA/2015,Cargo por uso,0.0109,pesos/litro,Litro,Por servicio,0.0109
+54,G/354/LPA/2015,Cargo por uso común,0.2279,pesos/litro,Litro,Por servicio,0.2279
+55,G/355/LPA/2015,Cargo por capacidad,47.5282,pesos/barril/mes,Barril,Mensual,0.298943
+56,G/355/LPA/2015,Cargo por uso,1.3238,pesos/barril,Barril,Por servicio,0.008326
+57,LP/12159/ALM/2015,Cargo por capacidad,0.4866,pesos/barril/día,Barril,Diaria,0.003061
+58,LP/12159/ALM/2015,Cargo por capacidad,0.003,pesos/litro/día,Litro,Diaria,0.003
+59,LP/12159/ALM/2015,Cargo por capacidad,0.0057,pesos/kilogramo/día,Kilogramo,Diaria,
+60,LP/12159/ALM/2015,Cargo por uso,0.5839,pesos/barril,Barril,Por servicio,0.003673
+61,LP/12159/ALM/2015,Cargo por uso,0.0037,pesos/litro,Litro,Por servicio,0.0037
+62,LP/12159/ALM/2015,Cargo por uso,0.0068,pesos/kilogramo,Kilogramo,Por servicio,
+63,LP/12159/ALM/2015,Cargo por uso común,22.4182,pesos/barril,Barril,Por servicio,0.141006
+64,LP/12159/ALM/2015,Cargo por uso común,0.141,pesos/litro,Litro,Por servicio,0.141
+65,LP/12159/ALM/2015,Cargo por uso común,0.2611,pesos/kilogramo,Kilogramo,Por servicio,
+66,LP/19357/ALM/2016,Cargo por capacidad,23.4893,pesos/barril/día,Barril,Diaria,0.147743
+67,LP/19357/ALM/2016,Cargo por capacidad,0.1477,pesos/litro/día,Litro,Diaria,0.1477
+68,LP/19357/ALM/2016,Cargo por capacidad,0.2736,pesos/kilogramo/día,Kilogramo,Diaria,
+69,LP/19357/ALM/2016,Cargo por capacidad,273.5965,pesos/tonelada/día,Tonelada,Diaria,
+70,LP/19357/ALM/2016,Cargo por uso,12.1585,pesos/barril,Barril,Por servicio,0.076475
+71,LP/19357/ALM/2016,Cargo por uso,0.0765,pesos/litro,Litro,Por servicio,0.0765
+72,LP/19357/ALM/2016,Cargo por uso,0.1416,pesos/kilogramo,Kilogramo,Por servicio,
+73,LP/19357/ALM/2016,Cargo por uso,141.6192,pesos/tonelada,Tonelada,Por servicio,
+74,LP/19357/ALM/2016,Cargo por uso común,15.7255,pesos/barril,Barril,Por servicio,0.09891
+75,LP/19357/ALM/2016,Cargo por uso común,0.0989,pesos/litro,Litro,Por servicio,0.0989
+76,LP/19357/ALM/2016,Cargo por uso común,0.1832,pesos/kilogramo,Kilogramo,Por servicio,
+77,LP/19357/ALM/2016,Cargo por uso común,183.1667,pesos/tonelada,Tonelada,Por servicio,
+78,LP/19380/ALM/2016,Cargo por capacidad,13.6102,pesos/barril/día,Barril,Diaria,0.085606
+79,LP/19380/ALM/2016,Cargo por capacidad,0.0856,pesos/litro/día,Litro,Diaria,0.0856
+80,LP/19380/ALM/2016,Cargo por capacidad,0.1585,pesos/kilogramo/día,Kilogramo,Diaria,
+81,LP/19380/ALM/2016,Cargo por capacidad,158.5276,pesos/tonelada/día,Tonelada,Diaria,
+82,LP/19380/ALM/2016,Cargo por uso,10.2297,pesos/barril,Barril,Por servicio,0.064343
+83,LP/19380/ALM/2016,Cargo por uso,0.0643,pesos/litro,Litro,Por servicio,0.0643
+84,LP/19380/ALM/2016,Cargo por uso,0.1192,pesos/kilogramo,Kilogramo,Por servicio,
+85,LP/19380/ALM/2016,Cargo por uso,119.1524,pesos/tonelada,Tonelada,Por servicio,
+86,LP/19380/ALM/2016,Cargo por uso común,31.0442,pesos/barril,Barril,Por servicio,0.195262
+87,LP/19380/ALM/2016,Cargo por uso común,0.1953,pesos/litro,Litro,Por servicio,0.1953
+88,LP/19380/ALM/2016,Cargo por uso común,0.3616,pesos/kilogramo,Kilogramo,Por servicio,
+89,LP/19380/ALM/2016,Cargo por uso común,361.5942,pesos/tonelada,Tonelada,Por servicio,
+90,LP/19381/ALM/2016,Cargo por capacidad,3.2617,pesos/barril/día,Barril,Diaria,0.020515
+91,LP/19381/ALM/2016,Cargo por capacidad,0.0205,pesos/litro/día,Litro,Diaria,0.0205
+92,LP/19381/ALM/2016,Cargo por capacidad,0.038,pesos/kilogramo/día,Kilogramo,Diaria,
+93,LP/19381/ALM/2016,Cargo por capacidad,37.9911,pesos/tonelada/día,Tonelada,Diaria,
+94,LP/19381/ALM/2016,Cargo por uso,3.7457,pesos/barril,Barril,Por servicio,0.02356
+95,LP/19381/ALM/2016,Cargo por uso,0.0236,pesos/litro,Litro,Por servicio,0.0236
+96,LP/19381/ALM/2016,Cargo por uso,0.0436,pesos/kilogramo,Kilogramo,Por servicio,
+97,LP/19381/ALM/2016,Cargo por uso,43.6292,pesos/tonelada,Tonelada,Por servicio,
+98,LP/19381/ALM/2016,Cargo por uso común,9.0488,pesos/barril,Barril,Por servicio,0.056915
+99,LP/19381/ALM/2016,Cargo por uso común,0.0569,pesos/litro,Litro,Por servicio,0.0569
+100,LP/19381/ALM/2016,Cargo por uso común,0.1054,pesos/kilogramo,Kilogramo,Por servicio,
+101,LP/19381/ALM/2016,Cargo por uso común,105.3976,pesos/tonelada,Tonelada,Por servicio,
+102,LP/19797/ALM/2016,Cargo por capacidad,9.8484,pesos/barril/día,Barril,Diaria,0.061945
+103,LP/19797/ALM/2016,Cargo por capacidad,114.7276,pesos/tonelada/día,Tonelada,Diaria,
+104,LP/19797/ALM/2016,Cargo por capacidad,0.062,pesos/litro/día,Litro,Diaria,0.062
+105,LP/19797/ALM/2016,Cargo por uso,12.8018,pesos/barril,Barril,Por servicio,0.080521
+106,LP/19797/ALM/2016,Cargo por uso,149.1396,pesos/tonelada,Tonelada,Por servicio,
+107,LP/19797/ALM/2016,Cargo por uso,0.0805,pesos/litro,Litro,Por servicio,0.0805
+108,LP/19797/ALM/2016,Cargo por uso común,45.3835,pesos/barril,Barril,Por servicio,0.285454
+109,LP/19797/ALM/2016,Cargo por uso común,528.6705,pesos/tonelada,Tonelada,Por servicio,
+110,LP/19797/ALM/2016,Cargo por uso común,0.2855,pesos/litro,Litro,Por servicio,0.2855
+111,LP/19798/ALM/2016,Cargo por capacidad,10.2523,pesos/barril/día,Barril,Diaria,0.064485
+112,LP/19798/ALM/2016,Cargo por capacidad,119.4167,pesos/tonelada/día,Tonelada,Diaria,
+113,LP/19798/ALM/2016,Cargo por capacidad,0.0645,pesos/litro/día,Litro,Diaria,0.0645
+114,LP/19798/ALM/2016,Cargo por uso,2.3379,pesos/barril,Barril,Por servicio,0.014705
+115,LP/19798/ALM/2016,Cargo por uso,27.2324,pesos/tonelada,Tonelada,Por servicio,
+116,LP/19798/ALM/2016,Cargo por uso,0.0147,pesos/litro,Litro,Por servicio,0.0147
+117,LP/19798/ALM/2016,Cargo por uso común,17.8421,pesos/barril,Barril,Por servicio,0.112223
+118,LP/19798/ALM/2016,Cargo por uso común,207.8206,pesos/tonelada,Tonelada,Por servicio,
+119,LP/19798/ALM/2016,Cargo por uso común,0.1123,pesos/litro,Litro,Por servicio,0.1123
+120,LP/19799/ALM/2016,Cargo por capacidad,14.5766,pesos/barril/día,Barril,Diaria,0.091684
+121,LP/19799/ALM/2016,Cargo por capacidad,169.7858,pesos/tonelada/día,Tonelada,Diaria,
+122,LP/19799/ALM/2016,Cargo por capacidad,0.0917,pesos/litro/día,Litro,Diaria,0.0917
+123,LP/19799/ALM/2016,Cargo por uso,3.3759,pesos/barril,Barril,Por servicio,0.021234
+124,LP/19799/ALM/2016,Cargo por uso,39.3218,pesos/tonelada,Tonelada,Por servicio,
+125,LP/19799/ALM/2016,Cargo por uso,0.0212,pesos/litro,Litro,Por servicio,0.0212
+126,LP/19799/ALM/2016,Cargo por uso común,22.1859,pesos/barril,Barril,Por servicio,0.139545
+127,LP/19799/ALM/2016,Cargo por uso común,258.4177,pesos/tonelada,Tonelada,Por servicio,
+128,LP/19799/ALM/2016,Cargo por uso común,0.1395,pesos/litro,Litro,Por servicio,0.1395
+129,LP/19800/ALM/2016,Cargo por capacidad,11.5321,pesos/barril/día,Barril,Diaria,0.072535
+130,LP/19800/ALM/2016,Cargo por capacidad,134.3234,pesos/tonelada/día,Tonelada,Diaria,
+131,LP/19800/ALM/2016,Cargo por capacidad,0.0726,pesos/litro/día,Litro,Diaria,0.0726
+132,LP/19800/ALM/2016,Cargo por uso,3.7987,pesos/barril,Barril,Por servicio,0.023893
+133,LP/19800/ALM/2016,Cargo por uso,44.2472,pesos/tonelada,Tonelada,Por servicio,
+134,LP/19800/ALM/2016,Cargo por uso,0.0239,pesos/litro,Litro,Por servicio,0.0239
+135,LP/19800/ALM/2016,Cargo por uso común,46.4555,pesos/barril,Barril,Por servicio,0.292196
+136,LP/19800/ALM/2016,Cargo por uso común,541.1047,pesos/tonelada,Tonelada,Por servicio,
+137,LP/19800/ALM/2016,Cargo por uso común,0.2922,pesos/litro,Litro,Por servicio,0.2922
+138,LP/23717/ALM/2021,Cargo por capacidad,0.111,pesos/litro/día,Litro,Diaria,0.111
+139,LP/23717/ALM/2021,Cargo por uso,0.0194,pesos/litro,Litro,Por servicio,0.0194
+140,LP/23717/ALM/2021,Cargo por uso común,0.4528,pesos/litro,Litro,Por servicio,0.4528

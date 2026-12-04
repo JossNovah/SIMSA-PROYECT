@@ -1,0 +1,28 @@
+Filas totales: 1185
+Columnas: ['id_reporte', 'fecha_captura', 'anio', 'mes', 'estado', 'municipio', 'volumen_vendido_kg', 'fuente', 'observaciones']
+
+--- Nulos y centinelas por columna ---
+id_reporte: vacios=0  centinelas=0
+fecha_captura: vacios=0  centinelas=0
+anio: vacios=0  centinelas=0
+mes: vacios=0  centinelas=0
+estado: vacios=0  centinelas=0
+municipio: vacios=0  centinelas=0
+volumen_vendido_kg: vacios=2  centinelas=17
+fuente: vacios=0  centinelas=0
+observaciones: vacios=389  centinelas=0
+
+--- Integridad de llave ---
+Duplicados por llave (anio, mes, estado, municipio): 12
+
+--- Formatos de fecha ---
+fecha_captura
+aaaa-mm-dd    594
+dd/mm/aaaa    591
+
+--- Espacios sobrantes ---
+Municipios con espacio al borde: 7
+Estados con espacio al borde: 53
+
+--- Categórica fuente ---
+Valores distintos: ['CNE', 'CNE ', 'CNE - datos abiertos', 'Cne', 'cne']

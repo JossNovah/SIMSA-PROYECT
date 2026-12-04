@@ -1,0 +1,57 @@
+table dim_tiempo
+	lineageTag: fca999d1-bec0-4879-9f30-8b26fdb14fc8
+
+	column fecha
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: a7594b3a-40ad-4c4c-a140-835795ee85ec
+		summarizeBy: none
+		sourceColumn: fecha
+
+		variation Variación
+			isDefault
+			relationship: ded1efcb-aa72-4ecf-a998-0f1f0ffbaa48
+			defaultHierarchy: LocalDateTable_719e2e51-b162-45a3-8af6-4504ee50fe7a.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column anio
+		dataType: int64
+		formatString: 0
+		lineageTag: de11ba71-392e-4ae5-b4bb-ccc1d665e7a4
+		summarizeBy: none
+		sourceColumn: anio
+
+		annotation SummarizationSetBy = Automatic
+
+	column mes
+		dataType: int64
+		formatString: 0
+		lineageTag: c6e7dd2f-4a54-4b95-8641-888fb73dc80d
+		summarizeBy: sum
+		sourceColumn: mes
+
+		annotation SummarizationSetBy = Automatic
+
+	column nombre_mes
+		dataType: string
+		lineageTag: 24aeeeb5-07da-49de-9241-b1375ff609dd
+		summarizeBy: none
+		sourceColumn: nombre_mes
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_tiempo = m
+		mode: import
+		source =
+				let
+				  Origen = Csv.Document(File.Contents("C:\Users\Hp\Downloads\_IDIA_simsa_gaslp\simsa_gaslp\listos_para_powerbi\dim_tiempo.csv"), [Delimiter = ",", Columns = 4, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+				  #"Encabezados promovidos" = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				  #"Tipo de columna cambiado" = Table.TransformColumnTypes(#"Encabezados promovidos", {{"fecha", type date}, {"anio", Int64.Type}, {"mes", Int64.Type}, {"nombre_mes", type text}}, "es")
+				in
+				  #"Tipo de columna cambiado"
+
+	annotation PBI_ResultType = Table
+

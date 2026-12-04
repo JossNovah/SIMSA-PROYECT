@@ -1,0 +1,94 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.3.0/schema.json",
+  "themeCollection": {
+    "baseTheme": {
+      "name": "CY26SU05",
+      "reportVersionAtImport": {
+        "visual": "2.9.0",
+        "report": "3.3.0",
+        "page": "2.3.1"
+      },
+      "type": "SharedResources"
+    }
+  },
+  "objects": {
+    "section": [
+      {
+        "properties": {
+          "verticalAlignment": {
+            "expr": {
+              "Literal": {
+                "Value": "'Top'"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "publicCustomVisuals": [
+    "deneb7E15AEF80B9E4D4F8E12924291ECE89A"
+  ],
+  "resourcePackages": [
+    {
+      "name": "SharedResources",
+      "type": "SharedResources",
+      "items": [
+        {
+          "name": "CY26SU05",
+          "path": "BaseThemes/CY26SU05.json",
+          "type": "BaseTheme"
+        }
+      ]
+    },
+    {
+      "name": "RegisteredResources",
+      "type": "RegisteredResources",
+      "items": [
+        {
+          "name": "WhatsApp_Image_2026-12-04_at_42127484067400136.jpeg",
+          "path": "WhatsApp_Image_2026-12-04_at_42127484067400136.jpeg",
+          "type": "Image"
+        },
+        {
+          "name": "WhatsApp_Image_2026-12-04_at_4631565837325675.jpeg",
+          "path": "WhatsApp_Image_2026-12-04_at_4631565837325675.jpeg",
+          "type": "Image"
+        },
+        {
+          "name": "WhatsApp_Image_2026-12-04_at_46354109250597959.jpeg",
+          "path": "WhatsApp_Image_2026-12-04_at_46354109250597959.jpeg",
+          "type": "Image"
+        },
+        {
+          "name": "WhatsApp_Image_2026-12-04_at_48640497421819574.jpeg",
+          "path": "WhatsApp_Image_2026-12-04_at_48640497421819574.jpeg",
+          "type": "Image"
+        },
+        {
+          "name": "WhatsApp_Image_2026-12-04_at_48876446767495877.jpeg",
+          "path": "WhatsApp_Image_2026-12-04_at_48876446767495877.jpeg",
+          "type": "Image"
+        },
+        {
+          "name": "WhatsApp_Image_2026-12-04_at_49015487389806159.jpeg",
+          "path": "WhatsApp_Image_2026-12-04_at_49015487389806159.jpeg",
+          "type": "Image"
+        },
+        {
+          "name": "WhatsApp_Image_2026-12-04_at_49638785791130764.jpeg",
+          "path": "WhatsApp_Image_2026-12-04_at_49638785791130764.jpeg",
+          "type": "Image"
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "useStylableVisualContainerHeader": true,
+    "exportDataMode": "AllowSummarized",
+    "defaultDrillFilterOtherVisuals": true,
+    "allowChangeFilterTypes": true,
+    "useEnhancedTooltips": true,
+    "useDefaultAggregateDisplayName": true
+  }
+}

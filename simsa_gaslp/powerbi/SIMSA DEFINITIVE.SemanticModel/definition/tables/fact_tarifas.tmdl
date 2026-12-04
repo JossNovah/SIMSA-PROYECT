@@ -1,0 +1,82 @@
+table fact_tarifas
+	lineageTag: 672610bb-f25d-4445-a103-28d0ef0a6880
+
+	column id_tarifa
+		dataType: int64
+		formatString: 0
+		lineageTag: 3d43cfdf-7f9c-4c4e-b5b0-f52e2d803961
+		summarizeBy: sum
+		sourceColumn: id_tarifa
+
+		annotation SummarizationSetBy = Automatic
+
+	column numero_permiso
+		dataType: string
+		lineageTag: fb2bda9c-2e36-4f1e-8a85-972113714855
+		summarizeBy: none
+		sourceColumn: numero_permiso
+
+		annotation SummarizationSetBy = Automatic
+
+	column tipo_cargo
+		dataType: string
+		lineageTag: 3aa33e59-2f65-42c7-8eff-5002309b9034
+		summarizeBy: none
+		sourceColumn: tipo_cargo
+
+		annotation SummarizationSetBy = Automatic
+
+	column tarifa
+		dataType: int64
+		formatString: 0
+		lineageTag: faacd4e7-2a08-4577-b4b2-8d4df3c711bb
+		summarizeBy: sum
+		sourceColumn: tarifa
+
+		annotation SummarizationSetBy = Automatic
+
+	column unidad
+		dataType: string
+		lineageTag: 74723858-5a79-4893-80c3-f0390df48d65
+		summarizeBy: none
+		sourceColumn: unidad
+
+		annotation SummarizationSetBy = Automatic
+
+	column unidad_base
+		dataType: string
+		lineageTag: 9a9a7585-b9a3-4e69-8aaa-117b8db4f281
+		summarizeBy: none
+		sourceColumn: unidad_base
+
+		annotation SummarizationSetBy = Automatic
+
+	column periodicidad
+		dataType: string
+		lineageTag: 08721e78-8e78-48ef-b0c6-6277a0f7c9e0
+		summarizeBy: none
+		sourceColumn: periodicidad
+
+		annotation SummarizationSetBy = Automatic
+
+	column tarifa_equiv_pesos_litro
+		dataType: int64
+		formatString: 0
+		lineageTag: d4207d4c-fdd4-4703-bac3-644d23357964
+		summarizeBy: sum
+		sourceColumn: tarifa_equiv_pesos_litro
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_tarifas = m
+		mode: import
+		source =
+				let
+				  Origen = Csv.Document(File.Contents("C:\Users\Hp\Downloads\_IDIA_simsa_gaslp\simsa_gaslp\listos_para_powerbi\fact_tarifas.csv"), [Delimiter = ",", Columns = 8, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+				  #"Encabezados promovidos" = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				  #"Tipo de columna cambiado" = Table.TransformColumnTypes(#"Encabezados promovidos", {{"id_tarifa", Int64.Type}, {"numero_permiso", type text}, {"tipo_cargo", type text}, {"tarifa", Int64.Type}, {"unidad", type text}, {"unidad_base", type text}, {"periodicidad", type text}, {"tarifa_equiv_pesos_litro", Int64.Type}}, "es")
+				in
+				  #"Tipo de columna cambiado"
+
+	annotation PBI_ResultType = Table
+

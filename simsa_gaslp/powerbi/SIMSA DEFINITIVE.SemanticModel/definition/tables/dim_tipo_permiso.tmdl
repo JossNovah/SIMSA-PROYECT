@@ -1,0 +1,22 @@
+table dim_tipo_permiso
+	lineageTag: d6c6385a-f235-419e-a47d-998e3a59f643
+
+	column TIPOS
+		dataType: string
+		lineageTag: da103812-4bc6-437a-b7af-1d83bea83b3b
+		summarizeBy: none
+		sourceColumn: TIPOS
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_tipo_permiso = m
+		mode: import
+		source =
+				let
+				  Origen = Csv.Document(File.Contents("C:\Users\Hp\Downloads\_IDIA_simsa_gaslp\simsa_gaslp\listos_para_powerbi\dim_tipo_permiso.csv"), [Delimiter = ",", Columns = 1, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+				    #"Columnas con nombre cambiado" = Table.RenameColumns(Origen,{{"Column1", "TIPOS"}})
+				in
+				  #"Columnas con nombre cambiado"
+
+	annotation PBI_ResultType = Table
+

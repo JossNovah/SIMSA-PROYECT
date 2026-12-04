@@ -1,0 +1,124 @@
+table fact_permisos_vigentes
+	lineageTag: c61b3c4e-738a-473a-928f-6a31b54bbe0a
+
+	column numero_permiso
+		dataType: string
+		lineageTag: b8aa4e43-4dd5-4a8d-9490-a3c23c87ee53
+		summarizeBy: none
+		sourceColumn: numero_permiso
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_otorga
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 276199a3-b300-44be-a9e3-650fe1c62c9a
+		summarizeBy: none
+		sourceColumn: fecha_otorga
+
+		variation Variación
+			isDefault
+			relationship: a34ec6a7-3eb3-4a57-a337-af1a2bc4ffd6
+			defaultHierarchy: LocalDateTable_0dc0852f-4bcb-4999-b477-302dd3158f03.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column fecha_inicio
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: faa2a588-a533-4b75-b0c6-7a93dccb2756
+		summarizeBy: none
+		sourceColumn: fecha_inicio
+
+		variation Variación
+			isDefault
+			relationship: 39b50ebd-542a-411a-9fcb-560bd77eb842
+			defaultHierarchy: LocalDateTable_9e24f990-3f1f-44ec-9991-02ddb0fa03ec.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column fecha_venc
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 28c123bd-5173-429b-8fe7-5b03be52fbc2
+		summarizeBy: none
+		sourceColumn: fecha_venc
+
+		variation Variación
+			isDefault
+			relationship: ddd98e35-4d24-4e92-9527-c626fe25bb06
+			defaultHierarchy: LocalDateTable_39736105-54c5-4ea7-b34e-1d562f7becf8.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column inversion
+		dataType: int64
+		formatString: 0
+		lineageTag: 695ba39f-c3c0-48f7-9c7c-d49bb8f2cd8b
+		summarizeBy: sum
+		sourceColumn: inversion
+
+		annotation SummarizationSetBy = Automatic
+
+	column capacidad
+		dataType: int64
+		formatString: 0
+		lineageTag: 2b838737-9c5d-41b3-b724-f4a5fe2f7360
+		summarizeBy: sum
+		sourceColumn: capacidad
+
+		annotation SummarizationSetBy = Automatic
+
+	column unidad
+		dataType: string
+		lineageTag: 8ed87f43-0b38-460a-a6c3-291565dd7802
+		summarizeBy: none
+		sourceColumn: unidad
+
+		annotation SummarizationSetBy = Automatic
+
+	column sin_inversion
+		dataType: int64
+		formatString: 0
+		lineageTag: 428a593a-1b5a-46b8-9a9e-9e431b8f8c5a
+		summarizeBy: sum
+		sourceColumn: sin_inversion
+
+		annotation SummarizationSetBy = Automatic
+
+	column sin_capacidad
+		dataType: int64
+		formatString: 0
+		lineageTag: 5096ae73-78b0-4821-83e9-7b8fe0c925a7
+		summarizeBy: sum
+		sourceColumn: sin_capacidad
+
+		annotation SummarizationSetBy = Automatic
+
+	column vencido_al_corte
+		dataType: int64
+		formatString: 0
+		lineageTag: 417a13ca-fbd5-43f2-b3c2-2be8cc2553b1
+		summarizeBy: sum
+		sourceColumn: vencido_al_corte
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_permisos_vigentes = m
+		mode: import
+		source =
+				let
+				  Origen = Csv.Document(File.Contents("C:\Users\Hp\Downloads\_IDIA_simsa_gaslp\simsa_gaslp\listos_para_powerbi\fact_permisos_vigentes.csv"), [Delimiter = ",", Columns = 10, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+				  #"Encabezados promovidos" = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				  #"Tipo de columna cambiado" = Table.TransformColumnTypes(#"Encabezados promovidos", {{"numero_permiso", type text}, {"fecha_otorga", type date}, {"fecha_inicio", type date}, {"fecha_venc", type date}, {"inversion", Int64.Type}, {"capacidad", Int64.Type}, {"unidad", type text}, {"sin_inversion", Int64.Type}, {"sin_capacidad", Int64.Type}, {"vencido_al_corte", Int64.Type}}, "es")
+				in
+				  #"Tipo de columna cambiado"
+
+	annotation PBI_ResultType = Table
+

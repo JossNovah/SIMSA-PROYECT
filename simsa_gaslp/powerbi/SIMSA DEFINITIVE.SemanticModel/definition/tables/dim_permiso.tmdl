@@ -1,0 +1,46 @@
+table dim_permiso
+	lineageTag: 41ed6514-333c-4b36-b814-87d701daba4d
+
+	column numero_permiso
+		dataType: string
+		lineageTag: 377a3d67-2ede-4c92-98bd-53eca24e2f60
+		summarizeBy: none
+		sourceColumn: numero_permiso
+
+		annotation SummarizationSetBy = Automatic
+
+	column permisionario
+		dataType: string
+		lineageTag: f53ef63d-6e76-4c22-9561-3b7aebc8f488
+		summarizeBy: none
+		sourceColumn: permisionario
+
+		annotation SummarizationSetBy = Automatic
+
+	column categoria_permiso
+		dataType: string
+		lineageTag: 03cb5b47-f662-449e-bf6d-67a94a50fdc8
+		summarizeBy: none
+		sourceColumn: categoria_permiso
+
+		annotation SummarizationSetBy = Automatic
+
+	column descripcion_permiso
+		dataType: string
+		lineageTag: 867e65e0-b4f0-48e6-9c09-a62b9d227a8a
+		summarizeBy: none
+		sourceColumn: descripcion_permiso
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_permiso = m
+		mode: import
+		source =
+				let
+				  Origen = Csv.Document(File.Contents("C:\Users\Hp\Downloads\_IDIA_simsa_gaslp\simsa_gaslp\listos_para_powerbi\dim_permiso.csv"), [Delimiter = ",", Columns = 4, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+				    #"Columnas con nombre cambiado" = Table.RenameColumns(Origen,{{"Column1", "numero_permiso"}, {"Column2", "permisionario"}, {"Column3", "categoria_permiso"}, {"Column4", "descripcion_permiso"}})
+				in
+				  #"Columnas con nombre cambiado"
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,241 @@
+table dim_municipio
+	lineageTag: d46aa5df-bdd9-485c-9400-c86f73ef064d
+
+	measure 'Volumen total (kg)' = SUM ( fact_ventas[volumen_vendido_kg] )
+		formatString: 0
+		lineageTag: 34a07eca-da05-4cf9-bd71-8a0f71142225
+
+	measure 'Volumen total (ton)' = DIVIDE ( [Volumen total (kg)], 1000 )
+		lineageTag: ce435960-1ee7-4a4b-bf69-0fddebfd5591
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Promedio por municipio (kg)' = AVERAGE ( fact_ventas[volumen_vendido_kg] )
+		lineageTag: 81eef304-47ce-4299-bce5-d336ef845fbb
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Mediana por municipio (kg)' = MEDIAN ( fact_ventas[volumen_vendido_kg] )
+		lineageTag: e6a2de10-07e0-440c-a5bf-285ecb7a82b2
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Moda por municipio (kg)' =
+			
+			VAR Frecuencias =
+			    ADDCOLUMNS (
+			        VALUES ( fact_ventas[volumen_vendido_kg] ),
+			        "@conteo", CALCULATE ( COUNTROWS ( fact_ventas ) )
+			    )
+			VAR Maxima = MAXX ( Frecuencias, [@conteo] )
+			RETURN
+			    MAXX (
+			        FILTER ( Frecuencias, [@conteo] = Maxima ),
+			        fact_ventas[volumen_vendido_kg]
+			    )
+		formatString: 0
+		lineageTag: ec420017-f93b-4d4a-ae80-5518329a34a9
+
+	measure 'Desviación estándar (kg)' = STDEV.P ( fact_ventas[volumen_vendido_kg] )
+		lineageTag: e5a8d1d9-98bb-416c-a3cd-5835d605484d
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Coeficiente de variación' =
+			
+			DIVIDE ( [Desviación estándar (kg)], [Promedio por municipio (kg)] )
+		lineageTag: 1d14e830-d2a2-4e98-97a2-cbe1aadb96fa
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Volumen mínimo (kg)' = MIN ( fact_ventas[volumen_vendido_kg] )
+		formatString: 0
+		lineageTag: b29710af-a0ec-4e98-8ec7-8b0a0f783b96
+
+	measure 'Volumen máximo (kg)' = MAX ( fact_ventas[volumen_vendido_kg] )
+		formatString: 0
+		lineageTag: eae02fb6-85ee-49a7-8bb6-105504f6d1af
+
+	measure 'Rango (kg)' = [Volumen máximo (kg)] - [Volumen mínimo (kg)]
+		formatString: 0
+		lineageTag: d5a66860-6705-4586-8658-d45f8a4d8e82
+
+	measure 'Municipios con reporte' = ```
+			
+			COUNTROWS ( VALUES ( fact_ventas[llave_municipio] ) )
+			
+			```
+		formatString: 0
+		lineageTag: de95170e-8138-4708-9f0b-f91687561f64
+
+	measure 'Participación del municipio' =
+			
+			DIVIDE (
+			    [Volumen total (kg)],
+			    CALCULATE (
+			        [Volumen total (kg)],
+			        REMOVEFILTERS ( dim_municipio[municipio] )
+			    )
+			)
+		lineageTag: b317c60b-3304-4cf1-aa34-35b444309e58
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Participación Comarca' =
+			
+			VAR TotalGeneral =
+			    CALCULATE ( [Volumen total (kg)], REMOVEFILTERS () )
+			VAR TotalComarca =
+			    CALCULATE ( [Volumen total (kg)], dim_municipio[es_comarca] = 1 )
+			RETURN
+			    DIVIDE ( TotalComarca, TotalGeneral )
+		lineageTag: e3566d33-9968-4760-b4da-1a776a00b605
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'HHI Comarca' =
+			
+			VAR TotalComarca =
+			    CALCULATE ( [Volumen total (kg)], dim_municipio[es_comarca] = 1 )
+			VAR MunicipiosComarca =
+			    CALCULATETABLE (
+			        VALUES ( dim_municipio[llave_municipio] ),
+			        dim_municipio[es_comarca] = 1
+			    )
+			VAR PorMunicipio =
+			    ADDCOLUMNS (
+			        MunicipiosComarca,
+			        "@v", [Volumen total (kg)]
+			    )
+			RETURN
+			    IF (
+			        ISBLANK ( TotalComarca ) || TotalComarca = 0,
+			        BLANK (),
+			        SUMX ( PorMunicipio, DIVIDE ( [@v], TotalComarca ) ^ 2 ) * 10000
+			    )
+		lineageTag: 6f31c96a-d7ea-4688-9264-7e62a0fd6bf4
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Ranking municipio' =
+			
+			RANKX (
+			    ALL ( dim_municipio[municipio] ),
+			    [Volumen total (kg)],
+			    ,
+			    DESC,
+			    DENSE
+			)
+		formatString: 0
+		lineageTag: b8e74318-26a8-4403-a007-08b490a3460f
+
+	measure 'Registros imputados' = SUM ( fact_ventas[volumen_imputado] )
+		formatString: 0
+		lineageTag: b366dedf-a1a1-4e5b-8244-6692b831ee80
+
+	measure 'Registros en cero' = SUM ( fact_ventas[reporte_cero] )
+		formatString: 0
+		lineageTag: 9e2dfe84-80bd-4d55-8548-74df68339906
+
+	measure 'Permisos vigentes' = COUNTROWS ( fact_permisos_vigentes )
+		formatString: 0
+		lineageTag: 47d3815c-aa45-48c7-8dd6-5d27b6782876
+
+	measure 'Inversión total' = SUM ( fact_permisos_vigentes[inversion] )
+		formatString: 0
+		lineageTag: 7aa8e70e-fa92-4c05-82b6-bac5a91e9fd6
+
+	measure 'Capacidad total (litros)' = SUM ( fact_permisos_vigentes[capacidad] )
+		formatString: 0
+		lineageTag: 8d5ece8f-4b0e-4971-9da0-5a7fae498d65
+
+	measure 'Permisos sin inversión' = SUM ( fact_permisos_vigentes[sin_inversion] )
+		formatString: 0
+		lineageTag: a89498a3-f694-4b4a-b365-69d29e408e84
+
+	measure 'Permisos vencidos al corte' = SUM ( fact_permisos_vigentes[vencido_al_corte] )
+		formatString: 0
+		lineageTag: 932b2faa-f040-477e-8000-8941e54a21ab
+
+	measure 'Trámites en curso' = SUM ( fact_tramites[solicitudes_identicas] )
+		formatString: 0
+		lineageTag: fa11501c-96d7-4de0-8a5f-cd5df4c098f4
+
+	measure 'Tarifa promedio (pesos/litro)' = AVERAGE ( fact_tarifas[tarifa_equiv_pesos_litro] )
+		lineageTag: 80fcf0f8-e352-4fd5-bc96-52fe01a98aad
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column llave_municipio
+		dataType: string
+		lineageTag: 34ae099b-38e3-4a90-b4fa-c46c79974f5b
+		summarizeBy: none
+		sourceColumn: llave_municipio
+
+		annotation SummarizationSetBy = Automatic
+
+	column municipio
+		dataType: string
+		lineageTag: 8f5a8100-538a-4f1e-8b78-c1ace61a283e
+		summarizeBy: none
+		sourceColumn: municipio
+
+		annotation SummarizationSetBy = Automatic
+
+	column estado
+		dataType: string
+		lineageTag: bfc43f0a-1085-4d0b-bb69-700ebaf6c6a3
+		summarizeBy: none
+		sourceColumn: estado
+
+		annotation SummarizationSetBy = Automatic
+
+	column estado_clave
+		dataType: string
+		lineageTag: 3d364a02-88ae-4d92-ba4b-d1ca6414ae9b
+		summarizeBy: none
+		sourceColumn: estado_clave
+
+		annotation SummarizationSetBy = Automatic
+
+	column region
+		dataType: string
+		lineageTag: f8a14e77-5576-44de-a2f5-06410499a3d6
+		summarizeBy: none
+		sourceColumn: region
+
+		annotation SummarizationSetBy = Automatic
+
+	column es_comarca
+		dataType: int64
+		formatString: 0
+		lineageTag: d44e11d3-8980-4e1d-bb6b-a82683f84432
+		summarizeBy: sum
+		sourceColumn: es_comarca
+
+		annotation SummarizationSetBy = Automatic
+
+	column Municipio_Estado = dim_municipio[municipio] & ", " & dim_municipio[estado_clave]
+		lineageTag: 3032a7c4-f71b-4d03-b3a4-11f1752f223a
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column Pais = "Mexico"
+		lineageTag: 8baaa836-73ec-4185-b71a-822e76592201
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_municipio = m
+		mode: import
+		source =
+				let
+				  Origen = Csv.Document(File.Contents("C:\Users\Hp\Downloads\_IDIA_simsa_gaslp\simsa_gaslp\listos_para_powerbi\dim_municipio.csv"), [Delimiter = ",", Columns = 6, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+				  #"Encabezados promovidos" = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				  #"Tipo de columna cambiado" = Table.TransformColumnTypes(#"Encabezados promovidos", {{"llave_municipio", type text}, {"municipio", type text}, {"estado", type text}, {"estado_clave", type text}, {"region", type text}, {"es_comarca", Int64.Type}}, "es")
+				in
+				  #"Tipo de columna cambiado"
+
+	annotation PBI_ResultType = Table
+

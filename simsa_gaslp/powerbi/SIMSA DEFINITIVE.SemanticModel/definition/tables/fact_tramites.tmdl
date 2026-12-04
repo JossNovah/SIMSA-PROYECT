@@ -1,0 +1,98 @@
+table fact_tramites
+	lineageTag: e1d2125e-62f2-493c-bca8-18153530b7c4
+
+	column id_tramite
+		dataType: int64
+		formatString: 0
+		lineageTag: 40f340c6-a0f1-4604-96ef-8ff663246343
+		summarizeBy: sum
+		sourceColumn: id_tramite
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_admon_tramite
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 565aa5f2-5454-4cb2-8a3c-997c11d93e63
+		summarizeBy: none
+		sourceColumn: fecha_admon_tramite
+
+		variation Variación
+			isDefault
+			relationship: 5f92e0ce-616d-45db-b456-10f0039c60f1
+			defaultHierarchy: LocalDateTable_e04db3e5-e9ae-4a6b-973f-d3b2ad02d3c3.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column tipo_permiso
+		dataType: string
+		lineageTag: 681852f8-7683-4d4d-bdf5-dd20bc085172
+		summarizeBy: none
+		sourceColumn: tipo_permiso
+
+		annotation SummarizationSetBy = Automatic
+
+	column tipo_solicitud
+		dataType: string
+		lineageTag: 6fafc5d2-f681-46d3-a203-af3452f30c05
+		summarizeBy: none
+		sourceColumn: tipo_solicitud
+
+		annotation SummarizationSetBy = Automatic
+
+	column tipo_solicitud_modificacion
+		dataType: string
+		lineageTag: e00424a8-24b9-4f30-aa05-b8c49f90afa0
+		summarizeBy: none
+		sourceColumn: tipo_solicitud_modificacion
+
+		annotation SummarizationSetBy = Automatic
+
+	column razon_social
+		dataType: string
+		lineageTag: 8ddf2418-4dfe-4934-833e-aac72288f815
+		summarizeBy: none
+		sourceColumn: razon_social
+
+		annotation SummarizationSetBy = Automatic
+
+	column numero_permiso
+		dataType: string
+		lineageTag: 530324e9-2e38-449d-be61-f19d5dfcb3e0
+		summarizeBy: none
+		sourceColumn: numero_permiso
+
+		annotation SummarizationSetBy = Automatic
+
+	column sin_numero_permiso
+		dataType: int64
+		formatString: 0
+		lineageTag: 8c40316c-3e9d-46e9-8b10-20c4af86b4ad
+		summarizeBy: sum
+		sourceColumn: sin_numero_permiso
+
+		annotation SummarizationSetBy = Automatic
+
+	column solicitudes_identicas
+		dataType: int64
+		formatString: 0
+		lineageTag: e40c5bff-68b9-4c37-8d8c-0ada425dbd4d
+		summarizeBy: sum
+		sourceColumn: solicitudes_identicas
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_tramites = m
+		mode: import
+		source =
+				let
+				  Origen = Csv.Document(File.Contents("C:\Users\Hp\Downloads\_IDIA_simsa_gaslp\simsa_gaslp\listos_para_powerbi\fact_tramites.csv"), [Delimiter = ",", Columns = 9, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+				  #"Encabezados promovidos" = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				  #"Tipo de columna cambiado" = Table.TransformColumnTypes(#"Encabezados promovidos", {{"id_tramite", Int64.Type}, {"fecha_admon_tramite", type date}, {"tipo_permiso", type text}, {"tipo_solicitud", type text}, {"tipo_solicitud_modificacion", type text}, {"razon_social", type text}, {"numero_permiso", type text}, {"sin_numero_permiso", Int64.Type}, {"solicitudes_identicas", Int64.Type}}, "es")
+				in
+				  #"Tipo de columna cambiado"
+
+	annotation PBI_ResultType = Table
+

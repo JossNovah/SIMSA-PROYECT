@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "SIMSA DEFINITIVE"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "b8b6b030-bd47-4642-bea9-b69f0533f815"
+  }
+}

@@ -1,0 +1,93 @@
+table fact_ventas
+	lineageTag: 96e5386d-cc2b-43a9-88a8-b356992f2eb8
+
+	column id_reporte
+		dataType: int64
+		formatString: 0
+		lineageTag: da629f42-84de-4ad3-a267-f06ebff280be
+		summarizeBy: sum
+		sourceColumn: id_reporte
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_captura
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: d36efc0f-45f2-4e7a-b517-2fb9f3d352bb
+		summarizeBy: none
+		sourceColumn: fecha_captura
+
+		variation Variación
+			isDefault
+			relationship: 99afca89-a102-4062-9bc9-5400df2d622f
+			defaultHierarchy: LocalDateTable_7ea6208b-fa8d-4507-86a5-3a29a932398c.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column anio
+		dataType: int64
+		formatString: 0
+		lineageTag: 32d329d0-bec6-4427-81c1-dca37047bcfc
+		summarizeBy: none
+		sourceColumn: anio
+
+		annotation SummarizationSetBy = Automatic
+
+	column mes
+		dataType: int64
+		formatString: 0
+		lineageTag: 291a43d2-6b62-43aa-8a50-a92908f5c682
+		summarizeBy: sum
+		sourceColumn: mes
+
+		annotation SummarizationSetBy = Automatic
+
+	column llave_municipio
+		dataType: string
+		lineageTag: 9680b9a7-5525-44fe-a10f-df009d5f734f
+		summarizeBy: none
+		sourceColumn: llave_municipio
+
+		annotation SummarizationSetBy = Automatic
+
+	column volumen_vendido_kg
+		dataType: int64
+		formatString: 0
+		lineageTag: 9c561491-e4de-4957-90ac-ae6800494ce7
+		summarizeBy: sum
+		sourceColumn: volumen_vendido_kg
+
+		annotation SummarizationSetBy = Automatic
+
+	column volumen_imputado
+		dataType: int64
+		formatString: 0
+		lineageTag: 0f45a872-24e9-43d9-8aa1-54e320f0bbd8
+		summarizeBy: sum
+		sourceColumn: volumen_imputado
+
+		annotation SummarizationSetBy = Automatic
+
+	column reporte_cero
+		dataType: int64
+		formatString: 0
+		lineageTag: 4b62b8fa-f22c-46e8-b52d-e1e530515015
+		summarizeBy: sum
+		sourceColumn: reporte_cero
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_ventas = m
+		mode: import
+		source =
+				let
+				  Origen = Csv.Document(File.Contents("C:\Users\Hp\Downloads\_IDIA_simsa_gaslp\simsa_gaslp\listos_para_powerbi\fact_ventas.csv"), [Delimiter = ",", Columns = 8, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+				  #"Encabezados promovidos" = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				  #"Tipo de columna cambiado" = Table.TransformColumnTypes(#"Encabezados promovidos", {{"id_reporte", Int64.Type}, {"fecha_captura", type date}, {"anio", Int64.Type}, {"mes", Int64.Type}, {"llave_municipio", type text}, {"volumen_vendido_kg", Int64.Type}, {"volumen_imputado", Int64.Type}, {"reporte_cero", Int64.Type}}, "es")
+				in
+				  #"Tipo de columna cambiado"
+
+	annotation PBI_ResultType = Table
+

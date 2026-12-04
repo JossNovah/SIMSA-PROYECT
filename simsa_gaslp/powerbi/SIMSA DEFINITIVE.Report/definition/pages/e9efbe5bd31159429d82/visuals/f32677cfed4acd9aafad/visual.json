@@ -1,0 +1,74 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "name": "f32677cfed4acd9aafad",
+  "position": {
+    "x": 1082.5408348457349,
+    "y": 25.5535390199637,
+    "z": 5,
+    "height": 114.99092558983666,
+    "width": 180.03629764065334,
+    "tabOrder": 5
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_municipio"
+                    }
+                  },
+                  "Property": "Permisos vencidos al corte"
+                }
+              },
+              "queryRef": "dim_municipio.Permisos vencidos al corte",
+              "nativeQueryRef": "Permisos vencidos al corte"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "dim_municipio"
+                  }
+                },
+                "Property": "Permisos vencidos al corte"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "95c1cf4191339a89b326",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_municipio"
+              }
+            },
+            "Property": "Permisos vencidos al corte"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

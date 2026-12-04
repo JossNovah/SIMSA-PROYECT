@@ -1,0 +1,76 @@
+table 'Rangos volumen'
+	lineageTag: cab7ac89-8fed-4c2a-b87a-e7a28e1d9ae3
+
+	measure 'Municipios en rango' =
+			
+			VAR mn = MIN ( 'Rangos volumen'[Mín] )
+			VAR mx = MAX ( 'Rangos volumen'[Máx] )
+			RETURN
+			COUNTROWS (
+			    FILTER (
+			        ALL ( dim_municipio[llave_municipio] ),
+			        VAR v = [Volumen total (kg)]
+			        RETURN NOT ISBLANK ( v ) && v >= mn && v < mx
+			    )
+			)
+		formatString: 0
+		lineageTag: 663e8720-b066-4aa2-acdd-cc366b603bd3
+
+	column Rango
+		lineageTag: 208caaf1-6cf1-442d-8056-b5a2807bb514
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Rango]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Mín
+		lineageTag: adeb7164-6774-48d7-8c0c-6add69362df1
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Mín]
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Máx
+		lineageTag: 7d37d17e-60d6-4f31-bf17-64093f57db1f
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Máx]
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Orden
+		formatString: 0
+		lineageTag: e6108b14-78e5-4a7d-b5f3-e9f0d01f8197
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Orden]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Rangos volumen' = calculated
+		mode: import
+		source =
+				
+				DATATABLE (
+				    "Rango", STRING,
+				    "Mín", DOUBLE,
+				    "Máx", DOUBLE,
+				    "Orden", INTEGER,
+				    {
+				        { "Sin ventas", 0, 0.001, 1 },
+				        { "Menos de 1 t", 0.001, 1000, 2 },
+				        { "1 – 10 t", 1000, 10000, 3 },
+				        { "10 – 100 t", 10000, 100000, 4 },
+				        { "100 – 1,000 t", 100000, 1000000, 5 },
+				        { "Más de 1,000 t", 1000000, 1E12, 6 }
+				    }
+				)
+
+	annotation PBI_Id = fac8d9a8d2824b0db90bf3325d4e9310
+

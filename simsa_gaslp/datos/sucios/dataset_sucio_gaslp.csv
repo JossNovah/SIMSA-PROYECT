@@ -1,0 +1,1186 @@
+id_reporte,fecha_captura,anio,mes,estado,municipio,volumen_vendido_kg,fuente,observaciones
+1,2026-02-28,2026,2,Puebla,Venustiano Carranza,31594.12,CNE,
+2,28/02/2026,2026,2,México,Nezahualcóyotl,544184.36,CNE,sin reporte
+3,2026-02-28,2026,2,Tlaxcala,Atltzayanca,11361.35,cne,
+4,2026-02-28,2026,2,San Luis Potosí,Charcas,1050.0,CNE ,sin reporte
+5,28/02/2026,2026,2,Puebla,Cuautempan,7800.0,cne,reportado
+6,2026-02-28,2026,2,Jalisco,Tizapán el Alto,4005.69,CNE ,reportado
+7,28/02/2026,2026,2,Puebla,Tepatlaxco de Hidalgo,6240.0,CNE - datos abiertos,
+8,2026-02-28,2026,2,Zacatecas,Cañitas de Felipe Pescador,40890.0,CNE,
+9,28/02/2026,2026,2,Zacatecas,Chalchihuites,7185.0,Cne,
+10,2026-02-28,2026,2,Michoacán,Sahuayo,37712.57,Cne,sin reporte
+11,28/02/2026,2026,2,Sonora,Moctezuma,23592.0,cne,sin reporte
+12,2026-02-28,2026,2,Puebla,Atzitzintla,25540.68,Cne,sin reporte
+13,2026-02-28,2026,2,Veracruz,Las Choapas,33949.3,CNE - datos abiertos,reportado
+14,28/02/2026,2026,2,Ciudad de México,Iztapalapa,718313.06,CNE ,
+15,28/02/2026,2026,2,Puebla,Tlapanalá,17975.96,Cne,
+16,28/02/2026,2026,2,Veracruz,Ixhuatlán del Sureste,10110.33,CNE ,sin reporte
+17,2026-02-28,2026,2,Guanajuato,Silao de la Victoria,126487.63,CNE,reportado
+18,2026-02-28,2026,2,Chiapas,Rayón,850.0,Cne,sin reporte
+19,2026-02-28,2026,2,Veracruz,Boca del Río,87914.0,CNE - datos abiertos,
+20,2026-02-28,2026,2,Oaxaca,Santa María Huatulco,337833.0,CNE,sin reporte
+21,28/02/2026,2026,2,Sonora,Santa Cruz,15640.0,cne,sin reporte
+22,2026-02-28,2026,2,Puebla,Yehualtepec,11296.88,CNE,
+23,28/02/2026,2026,2,Coahuila,Ramos Arizpe,247104.0,CNE ,reportado
+24,28/02/2026,2026,2,Puebla,Los Reyes de Juárez,11296.88,cne,reportado
+25,28/02/2026,2026,2,Chiapas,Catazajá,4930.0,CNE - datos abiertos,
+26,28/02/2026,2026,2,Nayarit,Ixtlán del Río,56358.0,CNE,
+27,2026-02-28,2026,2,Puebla,Hueytamalco,29771.04,Cne,
+28,2026-02-28,2026,2,Oaxaca,Magdalena Tequisistlán,34.0,cne,sin reporte
+29,2026-02-28,2026,2,Puebla,Petlalcingo,3820.0,Cne,reportado
+30,2026-02-28,2026,2,Tabasco,Centro,"154,310.80",cne,reportado
+31,2026-02-28,2026,2,Chiapas,Ixtapa,2620.0,CNE - datos abiertos,reportado
+32,2026-02-28,2026,2,Tlaxcala,Chiautempan,80154.19,CNE ,
+33,2026-02-28,2026,2,Chiapas,Arriaga,26534.0,cne,sin reporte
+34,28/02/2026,2026,2,México,Tenango del Valle,67925.0,CNE ,sin reporte
+35,28/02/2026,2026,2,Jalisco,Ahualulco de Mercado,2811.79,CNE ,
+36,2026-02-28,2026,2,Tabasco,Comalcalco,N/D,CNE,sin reporte
+37,28/02/2026,2026,2,Morelos,Tlaltizapán de Zapata,10539.0,cne,sin reporte
+38,2026-02-28,2026,2,Veracruz,Tezonapa,21500.0,cne,reportado
+39,2026-02-28,2026,2,PUEBLA,Tilapa,17975.96,Cne,reportado
+40,2026-02-28,2026,2,Zacatecas,Jalpa,37560.0,CNE - datos abiertos,
+41,2026-02-28,2026,2,Tlaxcala,Apizaco,143975.49,CNE - datos abiertos,sin reporte
+42,28/02/2026,2026,2,Chiapas,Solosuchiapa,1090.0,CNE - datos abiertos,
+43,28/02/2026,2026,2,Veracruz,Río Blanco,90070.0,CNE ,
+44,2026-02-28,2026,2,Michoacán,Villamar,11294.4,CNE,reportado
+45,2026-02-28,2026,2,Michoacán,Charapan,10232.0,CNE ,reportado
+46,28/02/2026,2026,2,Tlaxcala,San Damián Texóloc,14103.0,CNE,reportado
+47,2026-02-28,2026,2, Veracruz ,Tlapacoyan,129047.51,CNE,
+48,2026-02-28,2026,2,Puebla,Pahuatlán,12770.0,CNE - datos abiertos,
+49,2026-02-28,2026,2,México,Soyaniquilpan de Juárez,4990.0,cne,
+50,28/02/2026,2026,2,Durango,gomez palacio ,595114.0,CNE,reportado
+51,2026-02-28,2026,2,Veracruz,Cuitláhuac,23979.0,CNE - datos abiertos,
+52,2026-02-28,2026,2,Chiapas,Pichucalco,34369.8,CNE - datos abiertos,
+53,2026-02-28,2026,2,Chiapas,La Libertad,4740.0,CNE,
+54,28/02/2026,2026,2,Tlaxcala,Tzompantepec,23621.54,Cne,reportado
+55,2026-02-28,2026,2,Jalisco,Totatiche,6259.0,Cne,sin reporte
+56,28/02/2026,2026,2,Sinaloa,Salvador Alvarado,54210.0,Cne,sin reporte
+57,28/02/2026,2026,2,Puebla,Lafragua,11296.88,Cne,
+58,28/02/2026,2026,2,Veracruz,Tlalixcoyan,15914.0,CNE ,sin reporte
+59,2026-02-28,2026,2,Michoacán,Cherán,43012.61,CNE,sin reporte
+60,28/02/2026,2026,2,Veracruz,Jalcomulco,8740.0,CNE ,
+61,28/02/2026,2026,2,Jalisco,San Diego de Alejandría,20145.0,CNE ,
+62,2026-02-28,2026,2,Veracruz,Acultzingo,27210.0,CNE ,reportado
+63,28/02/2026,2026,2,Veracruz,Xico,53480.0,CNE - datos abiertos,reportado
+64,28/02/2026,2026,2,San Luis Potosí,Soledad de Graciano Sánchez,272756.38,Cne,sin reporte
+65,2026-02-28,2026,2,México,Toluca,204003.0,CNE ,
+66,28/02/2026,2026,2,México,Timilpan,4550.0,CNE,sin reporte
+67,28/02/2026,2026,2,Veracruz,Calcahualco,8050.0,CNE ,
+68,2026-02-28,2026,2,Veracruz,Yanga,18355.0,CNE ,sin reporte
+69,28/02/2026,2026,2,Puebla,San Jerónimo Tecuanipan,42987.0,CNE ,
+70,2026-02-28,2026,2,Oaxaca,Reforma de Pineda,1295.0,CNE - datos abiertos,sin reporte
+71,28/02/2026,2026,2,Oaxaca,Tlacolula de Matamoros,14991.0,Cne,
+72,28/02/2026,2026,2,Sonora,Empalme,20418.56,CNE ,
+73,28/02/2026,2026,2,Tamaulipas,Ciudad Madero,0.0,CNE - datos abiertos,reportado
+74,28/02/2026,2026,2, Coahuila ,Arteaga,4934.0,CNE,sin reporte
+75,28/02/2026,2026,2,Guanajuato,Coroneo,13400.0,CNE,sin reporte
+76,2026-02-28,2026,2,Coahuila,torreon,965683.0,CNE,sin reporte
+77,28/02/2026,2026,2,OAXACA,Ayotzintepec,17817.0,CNE,sin reporte
+78,28/02/2026,2026,2, Tlaxcala ,Amaxac de Guerrero,34246.04,Cne,
+79,28/02/2026,2026,2,Yucatán,Tecoh,590.0,Cne,
+80,2026-02-28,2026,2,Veracruz,Ayahualulco,9130.0,CNE ,reportado
+81,2026-02-28,2026,2,Coahuila,SAN PEDRO,22770.0,CNE - datos abiertos,
+82,28/02/2026,2026,2,Durango,Lerdo,sin dato,CNE,sin registro en la fuente nacional
+83,28/02/2026,2026,2,Chiapas,Tonalá,56185.8,cne,reportado
+84,28/02/2026,2026,2,Morelos,Cuautla,148165.42,CNE ,sin reporte
+85,28/02/2026,2026,2,Michoacán,Huiramba,1473.35,CNE,
+86,28/02/2026,2026,2,Michoacán,Chilchota,7438.8,CNE,sin reporte
+87,2026-02-28,2026,2,Jalisco,Mazamitla,8889.94,CNE ,sin reporte
+88,28/02/2026,2026,2,San Luis Potosí,Ahualulco,1575.17,CNE,reportado
+89,2026-02-28,2026,2,Puebla,Chapulco,5137.87,cne,
+90,2026-02-28,2026,2,Veracruz,Jilotepec,10310.0,CNE ,sin reporte
+91,2026-02-28,2026,2,Morelos,Ayala,93367.88,CNE ,
+92,2026-02-28,2026,2,Yucatán,Chichimilá,2610.0,CNE ,
+93,28/02/2026,2026,2,Sinaloa,Ahome,543177.49,CNE,reportado
+94,28/02/2026,2026,2, Chiapas ,Amatenango del Valle,2630.0,cne,reportado
+95,2026-02-28,2026,2,México,Acambay de Ruíz Castañeda,26491.0,CNE - datos abiertos,sin reporte
+96,2026-02-28,2026,2,Morelos,Cuernavaca,617090.84,Cne,reportado
+97,28/02/2026,2026,2,Guerrero,Chilapa de Álvarez,34192.82,CNE - datos abiertos,sin reporte
+98,28/02/2026,2026,2,Puebla,Atzitzihuacán,13481.97,CNE,
+99,28/02/2026,2026,2,Guanajuato,Santa Cruz de Juventino Rosas,6889.0,cne,sin reporte
+100,2026-02-28,2026,2,Puebla,Calpan,13481.97,Cne,
+101,28/02/2026,2026,2,Puebla,Tecamachalco,35487.7,CNE,
+102,2026-02-28,2026,2,Veracruz,Ixhuatlancillo,99112.08,Cne,
+103,2026-02-28,2026,2,Nayarit,Huajicori,10408.39,Cne,reportado
+104,28/02/2026,2026,2,Veracruz,Gutiérrez Zamora,10031.7,CNE ,reportado
+105,2026-02-28,2026,2,Oaxaca,Santa Cruz Amilpas,1454.7,CNE - datos abiertos,reportado
+106,2026-02-28,2026,2,ZACATECAS,Loreto,48880.0,cne,sin reporte
+107,28/02/2026,2026,2,Puebla,Jonotla,N/D,CNE,
+108,28/02/2026,2026,2,Chiapas,San Cristóbal de las Casas,N/D,cne,reportado
+109,2026-02-28,2026,2,Chiapas,Ixhuatán,1090.0,cne,reportado
+110,2026-02-28,2026,2,Hidalgo,Tepetitlán,5100.0,CNE,
+111,28/02/2026,2026,2,Tabasco,Jonuta,"7,805.80",CNE,reportado
+112,2026-02-28,2026,2,Michoacán,Venustiano Carranza,19305.48,CNE ,reportado
+113,28/02/2026,2026,2,México,Otzoloapan,5660.0,CNE ,
+114,2026-02-28,2026,2,Puebla,Atzala,13481.97,CNE,sin reporte
+115,2026-02-28,2026,2,Sonora,Huatabampo,89435.0,CNE,sin reporte
+116,28/02/2026,2026,2, Puebla ,San Miguel Xoxtla,29585.46,cne,reportado
+117,28/02/2026,2026,2,Puebla,Cuyoaco,24456.3,cne,sin reporte
+118,2026-02-28,2026,2,QUERÉTARO,Colón,190882.0,CNE ,reportado
+119,2026-02-28,2026,2,Michoacán,Jiquilpan,30599.91,cne,sin reporte
+120,28/02/2026,2026,2,Guerrero,Tixtla de Guerrero,10849.66,CNE,
+121,28/02/2026,2026,2,Guerrero,Benito Juárez,3677.24,Cne,
+122,2026-02-28,2026,2,Puebla,Tepeyahualco,38069.48,CNE,sin reporte
+123,28/02/2026,2026,2,México,Temascaltepec,32582.0,CNE - datos abiertos,
+124,2026-02-28,2026,2,Guerrero,Atenango del Río,28177.62,CNE,sin reporte
+125,2026-02-28,2026,2,Hidalgo,Apan,5172.0,CNE - datos abiertos,sin reporte
+126,2026-02-28,2026,2,Veracruz,Zongolica,13670.0,cne,
+127,2026-02-28,2026,2,Veracruz,Tepetlán,13590.0,Cne,sin reporte
+128,2026-02-28,2026,2,México,Hueypoxtla,9083.0,Cne,
+129,2026-02-28,2026,2,Veracruz,Chiconquiaco,5270.0,cne,reportado
+130,2026-02-28,2026,2,Sonora,Carbó,16270.0,cne,reportado
+131,2026-02-28,2026,2,Yucatán,Motul,99746.0,CNE,
+132,28/02/2026,2026,2,Oaxaca,Oaxaca de Juárez,2602068.1,CNE - datos abiertos,reportado
+133,28/02/2026,2026,2,Nayarit,Bahía de Banderas,268472.71,CNE ,reportado
+134,2026-02-28,2026,2,Veracruz,Carrillo Puerto,15050.0,CNE,reportado
+135,28/02/2026,2026,2,México,Temascalapa,5978.0,CNE ,
+136,28/02/2026,2026,2,MÉXICO,Cuautitlán Izcalli,37557.27,CNE,reportado
+137,28/02/2026,2026,2,Zacatecas,Sain Alto,289110.0,cne,reportado
+138,28/02/2026,2026,2,Veracruz,Saltabarranca,8590.0,CNE,
+139,28/02/2026,2026,2,Hidalgo,San Agustín Metzquititlán,14576.0,CNE ,sin reporte
+140,2026-02-28,2026,2,Chiapas,Huixtán,2630.0,Cne,sin reporte
+141,28/02/2026,2026,2,Chiapas,Villa Corzo,15020.0,CNE ,
+142,2026-02-28,2026,2,Michoacán,Queréndaro,6905.38,Cne,reportado
+143,28/02/2026,2026,2,Oaxaca,San Blas Atempa,4579.0,cne,sin reporte
+144,2026-02-28,2026,2,Durango,Durango,715016.0,CNE,reportado
+145,28/02/2026,2026,2,Colima,Cuauhtémoc,90165.5,CNE ,
+146,2026-02-28,2026,2,Zacatecas,Zacatecas,100901.0,cne,
+147,28/02/2026,2026,2,Ciudad de México,Xochimilco,256418.27,cne,
+148,2026-02-28,2026,2,Chiapas,Larráinzar,2630.0,CNE ,reportado
+149,28/02/2026,2026,2, Morelos ,Jiutepec,217219.8,cne,
+150,28/02/2026,2026,2,Chiapas,Tuxtla Gutiérrez,397149.44,CNE,reportado
+151,28/02/2026,2026,2,Veracruz,Paso de Ovejas,44031.0,CNE - datos abiertos,reportado
+152,28/02/2026,2026,2,Oaxaca,Villa de Tamazulápam del Progreso,3560.0,CNE ,reportado
+153,28/02/2026,2026,2,Sinaloa,Mazatlán,617088.0,cne,
+154,2026-02-28,2026,2,Oaxaca,San Juan Cotzocón,7425.0,cne,reportado
+155,2026-02-28,2026,2,Oaxaca,Teotitlán de Flores Magón,259326.03,CNE,reportado
+156,28/02/2026,2026,2,Veracruz,Lerdo de Tejada,20131.0,CNE ,reportado
+157,28/02/2026,2026,2,Chiapas,Tuxtla Chico,1587.0,CNE - datos abiertos,sin reporte
+158,28/02/2026,2026,2,Michoacán,Nahuatzen,4625.41,Cne,reportado
+159,28/02/2026,2026,2,Sinaloa,Navolato,313697.0,CNE - datos abiertos,sin reporte
+160,28/02/2026,2026,2,Chiapas,Tila,3600.0,Cne,sin reporte
+161,2026-02-28,2026,2,Veracruz,Tomatlán,12962.0,CNE ,reportado
+162,2026-02-28,2026,2,Chiapas,Chicoasén,150.0,CNE ,
+163,28/02/2026,2026,2,Campeche,Campeche,"342,445.48",CNE,reportado
+164,2026-02-28,2026,2,Yucatán,Izamal,15017.0,CNE,sin reporte
+165,2026-02-28,2026,2,Veracruz,Huayacocotla,15778.0,CNE ,sin reporte
+166,2026-02-28,2026,2,Quintana Roo,Lázaro Cárdenas,250.0,CNE,sin reporte
+167,2026-02-28,2026,2,Michoacán,Angamacutiro,"1,311.69",Cne,sin reporte
+168,2026-02-28,2026,2,Yucatán,Cansahcab,1390.0,CNE - datos abiertos,
+169,28/02/2026,2026,2,Durango,gomez palacio ,595114.0,CNE,reportado
+170,2026-02-28,2026,2,México,Amanalco,3180.0,CNE,sin reporte
+171,28/02/2026,2026,2,Guerrero,Iguala de la Independencia,125152.03,cne,
+172,28/02/2026,2026,2,Guanajuato,Apaseo el Grande,1080.0,cne,
+173,28/02/2026,2026,2,Yucatán,Oxkutzcab,4480.0,CNE ,
+174,2026-02-28,2026,2,Chiapas,Suchiate,52174.43,cne,reportado
+175,2026-02-28,2026,2,MICHOACÁN,Penjamillo,2890.18,CNE ,
+176,28/02/2026,2026,2,Veracruz,Magdalena,4580.0,CNE ,reportado
+177,28/02/2026,2026,2,Oaxaca,San Bartolo Coyotepec,423.6,CNE ,reportado
+178,28/02/2026,2026,2,Oaxaca,Villa de Etla,1003678.0,cne,reportado
+179,2026-02-28,2026,2,Tlaxcala,Totolac,49984.54,CNE,sin reporte
+180,2026-02-28,2026,2,México,Texcoco,54785.68,Cne,sin reporte
+181,28/02/2026,2026,2,Veracruz,Ixhuatlán de Madero,7000.0,CNE,
+182,28/02/2026,2026,2,Veracruz,Totutla,23343.0,CNE,reportado
+183,28/02/2026,2026,2,Guerrero,Huitzuco de los Figueroa,31704.51,cne,reportado
+184,28/02/2026,2026,2,Veracruz,Camerino Z. Mendoza,61350.0,CNE,reportado
+185,2026-02-28,2026,2,San Luis Potosí,Ebano,23118.0,CNE - datos abiertos,sin reporte
+186,28/02/2026,2026,2,Hidalgo,Tepeapulco,28010.0,Cne,sin reporte
+187,28/02/2026,2026,2,Guanajuato,Jerécuaro,19120.0,CNE ,reportado
+188,28/02/2026,2026,2,Chiapas,Chenalhó,2630.0,CNE - datos abiertos,reportado
+189,2026-02-28,2026,2,Guerrero,Xochihuehuetlán,15800.0,CNE - datos abiertos,reportado
+190,2026-02-28,2026,2,México,Tenancingo,64034.0,CNE,
+191,2026-02-28,2026,2,Chiapas,Yajalón,16770.0,CNE,reportado
+192,28/02/2026,2026,2,Morelos,Tlaquiltenango,50262.44,CNE - datos abiertos,
+193,2026-02-28,2026,2,Colima,Armería,18607.2,CNE,reportado
+194,28/02/2026,2026,2,Oaxaca,Santa Lucía del Camino,13309.5,CNE - datos abiertos,
+195,2026-02-28,2026,2,Aguascalientes,Aguascalientes,736813.0,cne,
+196,28/02/2026,2026,2,Tabasco,Macuspana,40632.8,CNE,sin reporte
+197,2026-02-28,2026,2,BAJA CALIFORNIA,Tecate,"466,491.10",Cne,
+198,28/02/2026,2026,2,Oaxaca,Santiago Laollaga,3110.55,Cne,
+199,28/02/2026,2026,2,Veracruz,Alto Lucero de Gutiérrez Barrios,23470.0,CNE,sin reporte
+200,2026-02-28,2026,2,Oaxaca,Ocotlán de Morelos,3179.4,CNE,reportado
+201,28/02/2026,2026,2, Oaxaca ,San Juan Bautista Tuxtepec,180159.0,cne,reportado
+202,2026-02-28,2026,2,Nayarit,Rosamorada,10594.89,CNE ,sin reporte
+203,28/02/2026,2026,2,Jalisco,Acatlán de Juárez,145780.0,CNE - datos abiertos,
+204,28/02/2026,2026,2,Guanajuato,Tarandacuao,4190.0,cne,sin reporte
+205,2026-02-28,2026,2,Durango,Canatlán,15720.0,cne,sin reporte
+206,2026-02-28,2026,2,Jalisco,Teuchitlán,4686.3,cne,reportado
+207,2026-02-28,2026,2,Jalisco,Arandas,"128,371.00",cne,reportado
+208,2026-02-28,2026,2,Veracruz,Atzalan,60868.42,CNE,reportado
+209,28/02/2026,2026,2,Guerrero,Tlacoachistlahuaca,23.0,cne,reportado
+210,28/02/2026,2026,2,Oaxaca,Santa María Petapa,4438.0,CNE,reportado
+211,28/02/2026,2026,2,Puebla,San Juan Atenco,2220.0,CNE,sin reporte
+212,28/02/2026,2026,2,Puebla,Cuetzalan del Progreso,108474.6,CNE,
+213,28/02/2026,2026,2,Guerrero,Huamuxtitlán,"10,080.00",Cne,sin reporte
+214,28/02/2026,2026,2,Nayarit,Tepic,416801.52,cne,
+215,2026-02-28,2026,2,Puebla,Zaragoza,57730.56,CNE,
+216,2026-02-28,2026,2,Nayarit,San Blas,61018.05,cne,
+217,2026-02-28,2026,2,Oaxaca,Ciénega de Zimatlán,2271.0,Cne,
+218,2026-02-28,2026,2,Veracruz,Maltrata,14650.0,CNE ,sin reporte
+219,28/02/2026,2026,2, Hidalgo ,Mixquiahuala de Juárez,5090.0,Cne,reportado
+220,2026-02-28,2026,2,Puebla,San Salvador Huixcolotla,23392.28,CNE ,reportado
+221,28/02/2026,2026,2,Guerrero,Taxco de Alarcón,207575.0,CNE - datos abiertos,sin reporte
+222,28/02/2026,2026,2,Veracruz,Puente Nacional,18964.0,CNE,reportado
+223,2026-02-28,2026,2,Baja California Sur,Comondú,116730.0,cne,sin reporte
+224,28/02/2026,2026,2,Oaxaca,San Pedro Comitancillo,5791.0,CNE - datos abiertos,
+225,28/02/2026,2026,2,Michoacán,Nuevo Parangaricutiro,7724.0,CNE,
+226,28/02/2026,2026,2,Ciudad de México,Iztacalco,113572.57,CNE,
+227,2026-02-28,2026,2,Hidalgo,Mineral de la Reforma,43147.0,cne,reportado
+228,2026-02-28,2026,2,Puebla,Atlixco,70407.8,Cne,
+229,2026-02-28,2026,2,Chiapas,Reforma,1674.92,cne,sin reporte
+230,28/02/2026,2026,2,Ciudad de México,Gustavo A. Madero,658019.39,cne,reportado
+231,2026-02-28,2026,2,Sonora,San Luis Río Colorado,272080.0,cne,reportado
+232,28/02/2026,2026,2,Guanajuato,Salvatierra,"280,287.15",Cne,sin reporte
+233,28/02/2026,2026,2,México,Zumpahuacán,"3,160.00",CNE ,
+234,2026-02-28,2026,2,Zacatecas,Miguel Auza,"7,770.00",Cne,
+235,2026-02-28,2026,2,Zacatecas,Villa de Cos,"10,966.00",CNE ,reportado
+236,2026-02-28,2026,2,Michoacán,Briseñas,8566.0,cne,reportado
+237,2026-02-28,2026,2,PUEBLA,Acatlán,358687.0,Cne,sin reporte
+238,28/02/2026,2026,2,Oaxaca,San Juan Mazatlán,2963.0,cne,
+239,2026-02-28,2026,2, México ,Lerma,3577.0,CNE - datos abiertos,sin reporte
+240,2026-02-28,2026,2,Oaxaca,San Miguel Peras,908.4,CNE ,sin reporte
+241,28/02/2026,2026,2,México,La Paz,52050.05,CNE - datos abiertos,sin reporte
+242,28/02/2026,2026,2,Jalisco,Mascota,24440.03,CNE - datos abiertos,
+243,28/02/2026,2026,2,Veracruz,Playa Vicente,16244.0,Cne,reportado
+244,2026-02-28,2026,2,Morelos,Mazatepec,12217.0,CNE - datos abiertos,
+245,2026-02-28,2026,2,CHIAPAS,Cacahoatán,33989.0,CNE - datos abiertos,
+246,2026-02-28,2026,2,San Luis Potosí,San Luis Potosí,481879.24,Cne,sin reporte
+247,28/02/2026,2026,2,Zacatecas,Río Grande,91711.0,CNE,
+248,2026-02-28,2026,2,Puebla,Puebla,1131163.02,CNE ,sin reporte
+249,2026-02-28,2026,2,México,Coatepec Harinas,"26,619.00",cne,
+250,2026-02-28,2026,2,Chiapas,Maravilla Tenejapa,3250.0,CNE ,sin reporte
+251,2026-02-28,2026,2,Oaxaca,Santo Domingo Tonalá,14203.0,cne,sin reporte
+252,2026-02-28,2026,2,Sonora,Navojoa,96240.0,CNE ,reportado
+253,28/02/2026,2026,2,México,Villa de Allende,2650.0,CNE - datos abiertos,sin reporte
+254,28/02/2026,2026,2,Veracruz,Alpatláhuac,8060.0,cne,sin reporte
+255,2026-02-28,2026,2,Zacatecas,Teúl de González Ortega,15025.0,CNE - datos abiertos,sin reporte
+256,2026-02-28,2026,2,San Luis Potosí,Villa de Reyes,"18,459.82",CNE ,
+257,2026-02-28,2026,2,Michoacán,Tacámbaro,N/D,cne,reportado
+258,2026-02-28,2026,2,México,Jilotepec,69037.0,CNE,sin reporte
+259,28/02/2026,2026,2,Michoacán,Chavinda,9867.25,CNE ,reportado
+260,28/02/2026,2026,2,Chiapas,Mitontic,2630.0,CNE,reportado
+261,28/02/2026,2026,2,Ciudad de México,Venustiano Carranza,111933.92,Cne,reportado
+262,28/02/2026,2026,2,México,Juchitepec,41146.0,cne,sin reporte
+263,28/02/2026,2026,2,Oaxaca,Ciudad Ixtepec,33520.5,CNE ,
+264,2026-02-28,2026,2,Michoacán,Vista Hermosa,4620.0,cne,reportado
+265,2026-02-28,2026,2,Veracruz,Tuxpan,25173.0,Cne,sin reporte
+266,28/02/2026,2026,2,Veracruz,Atoyac,26810.0,CNE - datos abiertos,sin reporte
+267,28/02/2026,2026,2,Jalisco,Etzatlán,7498.09,cne,reportado
+268,28/02/2026,2026,2,Durango,gomez palacio ,595114.0,CNE,reportado
+269,2026-02-28,2026,2,Guerrero,Atlamajalcingo del Monte,4380.0,CNE,sin reporte
+270,28/02/2026,2026,2,Veracruz,José Azueta,2680.0,cne,sin reporte
+271,2026-02-28,2026,2,Guanajuato,Cortazar,54102.0,CNE,reportado
+272,2026-02-28,2026,2,Jalisco,Ocotlán,51758.0,Cne,sin reporte
+273,28/02/2026,2026,2,Chiapas,Comitán de Domínguez,188765.0,Cne,
+274,2026-02-28,2026,2,Chiapas,La Concordia,7610.0,cne,sin reporte
+275,28/02/2026,2026,2,Puebla,Nauzontla,8550.0,CNE,sin reporte
+276,28/02/2026,2026,2,Durango,El Oro,4255.0,CNE ,sin reporte
+277,2026-02-28,2026,2,Puebla,Santo Tomás Hueyotlipan,11296.88,CNE - datos abiertos,
+278,28/02/2026,2026,2,CHIAPAS,Escuintla,66456.6,CNE - datos abiertos,sin reporte
+279,28/02/2026,2026,2,Michoacán,Purépero,"5,164.09",Cne,reportado
+280,28/02/2026,2026,2,Guerrero,La Unión de Isidoro Montes de Oca,9847.79,CNE,
+281,2026-02-28,2026,2,San Luis Potosí,Villa de Ramos,14160.0,CNE,
+282,2026-02-28,2026,2,México,Valle de Chalco Solidaridad,15510.0,cne,
+283,2026-02-28,2026,2,Chiapas,Venustiano Carranza,7490.0,CNE - datos abiertos,sin reporte
+284,28/02/2026,2026,2,Oaxaca,San Juan Bautista Tlacoatzintepec,4020.0,Cne,sin reporte
+285,2026-02-28,2026,2,Durango,San Juan del Río,8315.0,Cne,
+286,28/02/2026,2026,2,Zacatecas,Calera,5280.0,CNE - datos abiertos,sin reporte
+287,2026-02-28,2026,2,México,Ixtapan del Oro,19810.0,CNE ,
+288,28/02/2026,2026,2,Tlaxcala,Contla de Juan Cuamatzi,55000.04,CNE - datos abiertos,reportado
+289,28/02/2026,2026,2,Jalisco,Tonila,4350.44,CNE,
+290,2026-02-28,2026,2,Chiapas,Chiapa de Corzo,85567.04,cne,reportado
+291,28/02/2026,2026,2,Michoacán,Aguililla,9624.0,CNE,
+292,28/02/2026,2026,2,Tlaxcala,Santa Cruz Tlaxcala,27214.54,CNE,reportado
+293,2026-02-28,2026,2,Michoacán,Parácuaro,6017.0,cne,sin reporte
+294,2026-02-28,2026,2,Puebla,Tepango de Rodríguez,8600.0,CNE,reportado
+295,28/02/2026,2026,2,México,Tlatlaya,3048.0,cne,sin reporte
+296,2026-02-28,2026,2, Hidalgo ,Atitalaquia,130627.0,CNE,sin reporte
+297,2026-02-28,2026,2,Michoacán,Contepec,8030.0,cne,
+298,2026-02-28,2026,2,Oaxaca,Acatlán de Pérez Figueroa,"10,780.00",CNE,sin reporte
+299,2026-02-28,2026,2,Puebla,Xochiapulco,"62,600.00",cne,
+300,2026-02-28,2026,2,Hidalgo,Tlahuelilpan,7350.0,Cne,
+301,28/02/2026,2026,2,Veracruz,La Perla,39188.8,CNE - datos abiertos,sin reporte
+302,28/02/2026,2026,2,Guerrero,Ahuacuotzingo,1080.0,cne,sin reporte
+303,2026-02-28,2026,2,Puebla,Tlachichuca,17225.27,CNE,sin reporte
+304,28/02/2026,2026,2,Michoacán,Tlalpujahua,4820.0,CNE - datos abiertos,reportado
+305,28/02/2026,2026,2, Chihuahua ,Juárez,217345.0,CNE,
+306,28/02/2026,2026,2,Guanajuato,Manuel Doblado,91318.48,cne,reportado
+307,2026-02-28,2026,2,Coahuila,SAN PEDRO,22770.0,CNE - datos abiertos,
+308,2026-02-28,2026,2,Veracruz,Uxpanapa,28335.0,CNE ,sin reporte
+309,28/02/2026,2026,2,Sonora,Nacozari de García,31140.0,cne,reportado
+310,28/02/2026,2026,2,Sinaloa,Sinaloa,116610.0,Cne,reportado
+311,2026-02-28,2026,2,Guanajuato,Guanajuato,225659.4,CNE,
+312,2026-02-28,2026,2,Veracruz,Orizaba,247726.27,CNE - datos abiertos,sin reporte
+313,28/02/2026,2026,2,Chiapas,Sitalá,8520.0,CNE,sin reporte
+314,28/02/2026,2026,2,Chiapas,Ocosingo,127591.48,CNE,reportado
+315,2026-02-28,2026,2,México,Santo Tomás,9332.0,CNE - datos abiertos,reportado
+316,2026-02-28,2026,2,Yucatán,Buctzotz,1590.0,CNE ,
+317,2026-02-28,2026,2,Guanajuato,Pénjamo,249814.0,CNE ,
+318,2026-02-28,2026,2,Veracruz,Tierra Blanca,"26,865.12",CNE,
+319,2026-02-28,2026,2,Ciudad de México,Tláhuac,485013.0,cne,
+320,2026-02-28,2026,2,Jalisco,El Salto,5384.55,cne,sin reporte
+321,2026-02-28,2026,2, Oaxaca ,San Sebastián Tutla,1342.8,cne,reportado
+322,2026-02-28,2026,2,Chiapas,Ixtapangajoya,850.0,Cne,reportado
+323,2026-02-28,2026,2,Guerrero,Quechultenango,14855.0,CNE - datos abiertos,sin reporte
+324,28/02/2026,2026,2,México,Ixtapan de la Sal,28234.0,Cne,reportado
+325,28/02/2026,2026,2,Ciudad de México,Cuauhtémoc,378606.76,CNE,sin reporte
+326,2026-02-28,2026,2,Puebla,Acajete,"49,690.75",Cne,
+327,28/02/2026,2026,2,Puebla,Tepetzintla,8600.0,cne,sin reporte
+328,28/02/2026,2026,2,Chiapas,Angel Albino Corzo,7610.0,CNE,sin reporte
+329,28/02/2026,2026,2,Hidalgo,Ixmiquilpan,4010.0,CNE,sin reporte
+330,2026-02-28,2026,2,Zacatecas,Jerez,148769.0,CNE,
+331,28/02/2026,2026,2,Michoacán,Tingambato,1051.29,CNE,sin reporte
+332,28/02/2026,2026,2,Chiapas,Salto de Agua,12640.2,CNE - datos abiertos,sin reporte
+333,28/02/2026,2026,2,Nayarit,Compostela,128140.0,CNE - datos abiertos,reportado
+334,28/02/2026,2026,2,Puebla,Cuautlancingo,113855.84,CNE - datos abiertos,
+335,28/02/2026,2026,2,México,Capulhuac,29119.0,cne,sin reporte
+336,28/02/2026,2026,2,Morelos,Temixco,146035.98,cne,
+337,2026-02-28,2026,2,YUCATÁN,Sinanché,580.0,CNE,reportado
+338,2026-02-28,2026,2,Veracruz,Coatepec,224563.0,CNE,sin reporte
+339,28/02/2026,2026,2,Colima,Ixtlahuacán,14359.41,CNE - datos abiertos,sin reporte
+340,28/02/2026,2026,2,Puebla,Francisco Z. Mena,1120.0,CNE ,sin reporte
+341,2026-02-28,2026,2,Veracruz,Tecolutla,8786.44,Cne,reportado
+342,28/02/2026,2026,2,Veracruz,Coscomatepec,89126.0,CNE - datos abiertos,reportado
+343,2026-02-28,2026,2,Oaxaca,Santo Domingo Ingenio,9864.64,cne,reportado
+344,2026-02-28,2026,2,Zacatecas,Guadalupe,168213.0,cne,
+345,2026-02-28,2026,2,Veracruz,Zentla,24300.0,CNE ,
+346,2026-02-28,2026,2,Guerrero,Cuajinicuilapa,240185.11,CNE ,
+347,2026-02-28,2026,2,Hidalgo,Tepeji del Río de Ocampo,70638.0,Cne,reportado
+348,2026-02-28,2026,2,Durango,Guadalupe Victoria,43068.0,Cne,
+349,28/02/2026,2026,2,Sinaloa,Mocorito,81450.0,Cne,sin reporte
+350,28/02/2026,2026,2,Zacatecas,Momax,"10,018.00",CNE - datos abiertos,reportado
+351,28/02/2026,2026,2,Guerrero,Petatlán,9822.0,CNE ,sin reporte
+352,28/02/2026,2026,2,Veracruz,Tehuipango,10806.0,CNE ,sin reporte
+353,28/02/2026,2026,2,Veracruz,Rafael Delgado,37230.0,CNE ,reportado
+354,2026-02-28,2026,2,Jalisco,Zacoalco de Torres,7498.03,Cne,
+355,28/02/2026,2026,2,Sonora,Magdalena,7830.0,CNE - datos abiertos,reportado
+356,28/02/2026,2026,2,Puebla,San Martín Texmelucan,33798.16,Cne,reportado
+357,28/02/2026,2026,2,Ciudad de México,Tlalpan,310077.58,CNE,sin reporte
+358,28/02/2026,2026,2,Veracruz,Zozocolco de Hidalgo,9700.0,CNE ,reportado
+359,2026-02-28,2026,2,Chiapas,Tapachula,450940.3,CNE - datos abiertos,sin reporte
+360,28/02/2026,2026,2,Sonora,Etchojoa,49080.0,cne,
+361,28/02/2026,2026,2,México,Jocotitlán,37772.0,CNE,
+362,28/02/2026,2026,2,México,Ixtlahuaca,42610.0,CNE - datos abiertos,
+363,2026-02-28,2026,2,Oaxaca,Asunción Ixtaltepec,11990.51,cne,
+364,2026-02-28,2026,2,Veracruz,Santiago Tuxtla,32151.0,CNE - datos abiertos,
+365,28/02/2026,2026,2, Nayarit ,Ahuacatlán,24824.1,CNE ,
+366,28/02/2026,2026,2,Colima,Tecomán,79022.45,CNE - datos abiertos,
+367,2026-02-28,2026,2,Guerrero,Pungarabato,11550.0,CNE,
+368,2026-02-28,2026,2,Tlaxcala,Xaloztoc,28490.64,CNE - datos abiertos,reportado
+369,28/02/2026,2026,2,Veracruz,Acajete,22138.0,cne,
+370,2026-02-28,2026,2,Michoacán,Los Reyes,38290.2,cne,
+371,28/02/2026,2026,2,Puebla,Tecomatlán,10560.0,CNE ,
+372,2026-02-28,2026,2,Puebla,Soltepec,8668.79,CNE ,sin reporte
+373,2026-02-28,2026,2, Puebla ,Ixtepec,8450.0,cne,reportado
+374,2026-02-28,2026,2,Michoacán,Salvador Escalante,35206.97,CNE - datos abiertos,
+375,2026-02-28,2026,2,Chiapas,Zinacantán,2460.0,Cne,sin reporte
+376,2026-02-28,2026,2,Ciudad de México,Álvaro Obregón,469449.96,Cne,reportado
+377,2026-02-28,2026,2,CHIAPAS,Nicolás Ruíz,2690.0,CNE - datos abiertos,
+378,2026-02-28,2026,2,Veracruz,Amatlán de los Reyes,38245.0,cne,reportado
+379,2026-02-28,2026,2,Michoacán,Tancítaro,27299.85,CNE - datos abiertos,reportado
+380,28/02/2026,2026,2,Puebla,Chinantla,2940.0,CNE ,reportado
+381,2026-02-28,2026,2,Jalisco,Jamay,"1,793.00",CNE ,
+382,2026-02-28,2026,2,Jalisco,Autlán de Navarro,"201,799.15",Cne,sin reporte
+383,2026-02-28,2026,2,Yucatán,Telchac Pueblo,160.0,CNE - datos abiertos,reportado
+384,28/02/2026,2026,2,OAXACA,Trinidad Zaachila,1968.2,CNE,reportado
+385,28/02/2026,2026,2,MÉXICO,Acolman,28249.0,cne,
+386,2026-02-28,2026,2,Veracruz,Actopan,206423.0,CNE ,sin reporte
+387,2026-02-28,2026,2,Jalisco,Cihuatlán,64939.5,cne,reportado
+388,28/02/2026,2026,2,Puebla,Tulcingo,16280.0,CNE - datos abiertos,reportado
+389,2026-02-28,2026,2,Tlaxcala,Acuamanala de Miguel Hidalgo,18750.0,CNE,reportado
+390,2026-02-28,2026,2,Chihuahua,Madera,"13,830.00",cne,sin reporte
+391,2026-02-28,2026,2,MÉXICO,Temascalcingo,20180.0,Cne,
+392,2026-02-28,2026,2,México,Tecámac,19197.75,Cne,
+393,2026-02-28,2026,2,Puebla,Santiago Miahuatlán,21177.56,CNE,reportado
+394,28/02/2026,2026,2,Chiapas,Siltepec,24908.5,CNE,reportado
+395,28/02/2026,2026,2,PUEBLA,Zoquiapan,9100.0,CNE ,
+396,28/02/2026,2026,2, Veracruz ,Colipa,16856.88,Cne,
+397,2026-02-28,2026,2,Jalisco,Ixtlahuacán de los Membrillos,354186.0,cne,
+398,2026-02-28,2026,2,Chihuahua,Aldama,1335.0,Cne,reportado
+399,2026-02-28,2026,2,Tabasco,Centla,19220.95,Cne,
+400,28/02/2026,2026,2,Guanajuato,Celaya,284964.0,CNE,sin reporte
+401,28/02/2026,2026,2,OAXACA,San Juan Bautista Valle Nacional,15681.0,CNE - datos abiertos,
+402,2026-02-28,2026,2,Sonora,San Ignacio Río Muerto,805.0,Cne,reportado
+403,28/02/2026,2026,2,Puebla,Xiutetelco,41954.0,Cne,
+404,28/02/2026,2026,2,Michoacán,Panindícuaro,39350.7,cne,reportado
+405,2026-02-28,2026,2,México,Tenango del Aire,18904.48,CNE ,sin reporte
+406,2026-02-28,2026,2,Puebla,Atlequizayan,8150.0,CNE - datos abiertos,sin reporte
+407,28/02/2026,2026,2,México,Tepetlaoxtoc,"282,472.00",CNE - datos abiertos,
+408,28/02/2026,2026,2,Veracruz,Córdoba,279803.88,cne,sin reporte
+409,28/02/2026,2026,2,México,Atlacomulco,149281.0,cne,
+410,28/02/2026,2026,2,Puebla,San Andrés Cholula,206295.15,Cne,reportado
+411,2026-02-28,2026,2,Veracruz,Chocamán,43092.0,Cne,
+412,28/02/2026,2026,2,Chiapas,Palenque,67285.0,cne,
+413,2026-02-28,2026,2,Chiapas,Socoltenango,3270.0,CNE,sin reporte
+414,28/02/2026,2026,2,Nayarit,Jala,25509.0,CNE,reportado
+415,28/02/2026,2026,2,Jalisco,Mixtlán,2175.13,Cne,
+416,28/02/2026,2026,2,Yucatán,Tinum,1880.0,CNE,sin reporte
+417,28/02/2026,2026,2,Michoacán,Churintzio,494.1,Cne,reportado
+418,28/02/2026,2026,2,Querétaro,Pinal de Amoles,7500.0,CNE - datos abiertos,sin reporte
+419,28/02/2026,2026,2,Oaxaca,Villa Sola de Vega,1801.25,cne,
+420,2026-02-28,2026,2,Oaxaca,El Espinal,8544.5,cne,
+421,28/02/2026,2026,2,Veracruz,San Andrés Tuxtla,"88,046.00",Cne,
+422,2026-02-28,2026,2, Puebla ,Zinacatepec,20387.04,Cne,sin reporte
+423,2026-02-28,2026,2,Puebla,San Gregorio Atzompa,N/D,cne,reportado
+424,2026-02-28,2026,2,Guerrero,Técpan de Galeana,3677.15,cne,
+425,28/02/2026,2026,2,Morelos,Miacatlán,18788.0,cne,sin reporte
+426,2026-02-28,2026,2,Veracruz,Misantla,32226.88,CNE - datos abiertos,
+427,2026-02-28,2026,2,Chiapas,Unión Juárez,460.0,Cne,reportado
+428,2026-02-28,2026,2,Puebla,Caxhuacan,7800.0,CNE ,sin reporte
+429,28/02/2026,2026,2,Puebla,Huauchinango,156476.04,CNE ,reportado
+430,28/02/2026,2026,2,Veracruz,Cuichapa,17475.2,CNE ,
+431,2026-02-28,2026,2,Guerrero,Coyuca de Benítez,5883.48,CNE - datos abiertos,
+432,2026-02-28,2026,2,Michoacán,La Huacana,53406.62,CNE - datos abiertos,
+433,2026-02-28,2026,2,Chiapas,Acacoyagua,6489.0,CNE ,sin reporte
+434,2026-02-28,2026,2,MÉXICO,Tlalmanalco,45308.0,CNE,
+435,2026-02-28,2026,2,Colima,Minatitlán,12304.85,cne,
+436,2026-02-28,2026,2,Puebla,Domingo Arenas,17975.96,CNE,sin reporte
+437,2026-02-28,2026,2,Yucatán,Hunucmá,7975.0,CNE ,sin reporte
+438,28/02/2026,2026,2,Yucatán,Panabá,700.0,CNE - datos abiertos,reportado
+439,28/02/2026,2026,2,Tabasco,Tenosique,28088.84,CNE - datos abiertos,
+440,28/02/2026,2026,2,Guanajuato,San Luis de la Paz,104414.0,CNE ,
+441,28/02/2026,2026,2,Michoacán,Buenavista,"10,829.00",CNE ,reportado
+442,2026-02-28,2026,2,México,Temamatla,13740.0,CNE - datos abiertos,sin reporte
+443,28/02/2026,2026,2,Jalisco,Villa Hidalgo,74301.0,CNE,sin reporte
+444,2026-02-28,2026,2,Morelos,Huitzilac,26973.0,cne,reportado
+445,2026-02-28,2026,2,Veracruz,Álamo Temapache,770.0,CNE - datos abiertos,
+446,28/02/2026,2026,2,Zacatecas,Juan Aldama,30000.0,CNE - datos abiertos,sin reporte
+447,2026-02-28,2026,2,Puebla,Altepexi,15249.17,CNE ,sin reporte
+448,28/02/2026,2026,2,Veracruz,Martínez de la Torre,111026.88,Cne,sin reporte
+449,28/02/2026,2026,2,Veracruz,Chalma,"22,865.00",CNE,reportado
+450,28/02/2026,2026,2, Puebla ,Xochiltepec,3200.0,Cne,reportado
+451,2026-02-28,2026,2,Yucatán,Tizimín,2270.0,CNE,
+452,2026-02-28,2026,2,México,Malinalco,15739.0,cne,sin reporte
+453,2026-02-28,2026,2,Zacatecas,Tepechitlán,20029.0,CNE ,sin reporte
+454,28/02/2026,2026,2,Tlaxcala,Apetatitlán de Antonio Carvajal,52346.78,CNE,
+455,2026-02-28,2026,2,México,Tejupilco,75249.0,CNE,
+456,2026-02-28,2026,2,Durango,Mapimí,14004.0,CNE ,reportado
+457,28/02/2026,2026,2,Guerrero,Tlapa de Comonfort,92320.0,cne,sin reporte
+458,2026-02-28,2026,2,Oaxaca,Zapotitlán Lagunas,2020.0,CNE ,reportado
+459,2026-02-28,2026,2,Puebla,Chalchicomula de Sesma,33918.68,cne,
+460,28/02/2026,2026,2,Nayarit,Santiago Ixcuintla,95352.61,CNE - datos abiertos,reportado
+461,28/02/2026,2026,2,Puebla,Tepeojuma,23184.95,Cne,reportado
+462,28/02/2026,2026,2,Querétaro,San Juan del Río,312452.0,cne,sin reporte
+463,2026-02-28,2026,2,Sinaloa,Culiacán,906259.4,cne,reportado
+464,28/02/2026,2026,2,Jalisco,Tuxcueca,3739.57,CNE ,sin reporte
+465,28/02/2026,2026,2,Ciudad de México,Cuajimalpa de Morelos,137088.56,CNE,sin reporte
+466,28/02/2026,2026,2,HIDALGO,Tezontepec de Aldama,1820.0,CNE ,reportado
+467,2026-02-28,2026,2,Oaxaca,Santa María Colotepec,3325.0,CNE - datos abiertos,
+468,28/02/2026,2026,2,HIDALGO,Huasca de Ocampo,46131.54,Cne,reportado
+469,28/02/2026,2026,2,México,Naucalpan de Juárez,445074.22,CNE ,
+470,2026-02-28,2026,2,Morelos,Zacualpan de Amilpas,17568.0,cne,sin reporte
+471,28/02/2026,2026,2,México,Ozumba,17422.0,cne,
+472,28/02/2026,2026,2,Jalisco,Talpa de Allende,720.0,CNE,reportado
+473,28/02/2026,2026,2,Guerrero,Tlalixtaquilla de Maldonado,2280.0,CNE - datos abiertos,sin reporte
+474,28/02/2026,2026,2,Jalisco,Amatitán,3749.05,cne,reportado
+475,28/02/2026,2026,2,Puebla,Ajalpan,39524.26,Cne,reportado
+476,2026-02-28,2026,2,Hidalgo,Tulancingo de Bravo,144333.91,CNE ,reportado
+477,2026-02-28,2026,2,Zacatecas,General Enrique Estrada,18120.0,CNE - datos abiertos,
+478,28/02/2026,2026,2,Guerrero,Acapulco de Juárez,108254.0,CNE ,sin reporte
+479,2026-02-28,2026,2,Chiapas,Motozintla,91627.5,cne,sin reporte
+480,2026-02-28,2026,2,México,Metepec,4770.0,Cne,sin reporte
+481,2026-02-28,2026,2,México,Valle de Bravo,78955.0,CNE - datos abiertos,sin reporte
+482,28/02/2026,2026,2,Guerrero,Chilpancingo de los Bravo,358532.78,Cne,
+483,28/02/2026,2026,2,Jalisco,Tomatlán,61216.8,CNE,sin reporte
+484,28/02/2026,2026,2,Veracruz,Castillo de Teayo,10960.0,cne,sin reporte
+485,28/02/2026,2026,2,Michoacán,Jacona,38387.2,CNE - datos abiertos,reportado
+486,28/02/2026,2026,2,Michoacán,Erongarícuaro,114681.89,cne,sin reporte
+487,28/02/2026,2026,2,Jalisco,San Julián,N/D,cne,sin reporte
+488,2026-02-28,2026,2,OAXACA,San Felipe Jalapa de Díaz,2580.0,CNE ,sin reporte
+489,2026-02-28,2026,2,Quintana Roo,Othón P. Blanco,38290.0,Cne,sin reporte
+490,28/02/2026,2026,2,México,Luvianos,18466.0,Cne,sin reporte
+491,28/02/2026,2026,2,Nayarit,Acaponeta,38164.61,CNE,reportado
+492,28/02/2026,2026,2,Michoacán,Álvaro Obregón,3630.0,CNE ,sin reporte
+493,28/02/2026,2026,2,Sinaloa,Elota,124830.0,cne,reportado
+494,28/02/2026,2026,2,Veracruz,Naranjal,770.0,Cne,reportado
+495,2026-02-28,2026,2, Hidalgo ,Pachuca de Soto,336042.04,CNE - datos abiertos,reportado
+496,28/02/2026,2026,2,Puebla,Cuayuca de Andrade,2020.0,Cne,
+497,28/02/2026,2026,2,Campeche,Hopelchén,26730.0,CNE ,reportado
+498,28/02/2026,2026,2,Michoacán,Turicato,8492.35,CNE,
+499,2026-02-28,2026,2,Puebla,Chila,1640.0,Cne,sin reporte
+500,2026-02-28,2026,2,Oaxaca,Magdalena Tlacotepec,1447.55,CNE - datos abiertos,reportado
+501,28/02/2026,2026,2,Chihuahua,Riva Palacio,11265.0,CNE,sin reporte
+502,28/02/2026,2026,2,Michoacán,Cojumatlán de Régules,18025.9,CNE - datos abiertos,
+503,2026-02-28,2026,2,Puebla,Ocotepec,7635.0,CNE,sin reporte
+504,2026-02-28,2026,2,Nayarit,Tuxpan,77548.5,cne,reportado
+505,2026-02-28,2026,2,México,Donato Guerra,32185.0,Cne,reportado
+506,2026-02-28,2026,2,Chiapas,Acapetahua,7630.0,CNE ,reportado
+507,2026-02-28,2026,2,Jalisco,Guachinango,13770.0,cne,sin reporte
+508,28/02/2026,2026,2,Puebla,Camocuautla,7800.0,cne,reportado
+509,2026-02-28,2026,2,Jalisco,Tonalá,2338236.04,CNE - datos abiertos,sin reporte
+510,2026-02-28,2026,2,Morelos,Axochiapan,12677.34,CNE - datos abiertos,
+511,2026-02-28,2026,2,Puebla,Cuapiaxtla de Madero,11296.88,Cne,
+512,28/02/2026,2026,2,Jalisco,Tepatitlán de Morelos,156520.0,CNE,
+513,2026-02-28,2026,2, Veracruz ,Carlos A. Carrillo,21778.0,cne,reportado
+514,28/02/2026,2026,2,Aguascalientes,Calvillo,6240.0,CNE ,reportado
+515,28/02/2026,2026,2, Jalisco ,Lagos de Moreno,47325.84,CNE,reportado
+516,2026-02-28,2026,2,Coahuila,San Juan de Sabinas,132160.68,CNE - datos abiertos,reportado
+517,2026-02-28,2026,2,Puebla,Amozoc,462133.29,CNE - datos abiertos,reportado
+518,28/02/2026,2026,2,Quintana Roo,Benito Juárez,198098.0,cne,reportado
+519,2026-02-28,2026,2,Oaxaca,Santo Domingo Tehuantepec,33545.0,CNE ,sin reporte
+520,2026-02-28,2026,2,Hidalgo,Acaxochitlán,30021.54,CNE ,sin reporte
+521,28/02/2026,2026,2,Tlaxcala,Tetlatlahuca,27225.0,Cne,reportado
+522,28/02/2026,2026,2,Querétaro,Ezequiel Montes,28940.0,CNE,sin reporte
+523,2026-02-28,2026,2,Jalisco,Puerto Vallarta,311286.6,Cne,
+524,2026-02-28,2026,2,Puebla,Aljojuca,19201.46,cne,reportado
+525,2026-02-28,2026,2,Durango,Santiago Papasquiaro,15795.4,cne,sin reporte
+526,2026-02-28,2026,2, Hidalgo ,Zacualtipán de Ángeles,72031.0,CNE - datos abiertos,
+527,28/02/2026,2026,2,Coahuila,Acuña,107196.0,cne,sin reporte
+528,2026-02-28,2026,2,Morelos,Yecapixtla,103562.0,CNE,sin reporte
+529,2026-02-28,2026,2,Tabasco,Jalapa,"9,059.80",CNE,
+530,28/02/2026,2026,2,México,Tlalnepantla de Baz,931085.6,Cne,reportado
+531,2026-02-28,2026,2, Puebla ,Chignautla,80257.34,Cne,
+532,2026-02-28,2026,2,Sinaloa,Rosario,68095.0,CNE - datos abiertos,
+533,28/02/2026,2026,2,Morelos,Xochitepec,35784.9,cne,sin reporte
+534,28/02/2026,2026,2,Veracruz,Chumatlán,9700.0,CNE,sin reporte
+535,2026-02-28,2026,2,Jalisco,San Juanito de Escobedo,1874.55,cne,sin reporte
+536,2026-02-28,2026,2,Tlaxcala,San Francisco Tetlanohcan,10680.0,Cne,sin reporte
+537,28/02/2026,2026,2,Sonora,Alamos,1950.0,CNE,
+538,28/02/2026,2026,2,Morelos,Totolapan,12420.0,Cne,sin reporte
+539,28/02/2026,2026,2,Jalisco,Zapopan,987567.28,cne,sin reporte
+540,28/02/2026,2026,2,Durango,gomez palacio ,595114.0,CNE,reportado
+541,28/02/2026,2026,2,Guerrero,Tepecoacuilco de Trujano,206441.58,cne,reportado
+542,28/02/2026,2026,2,Oaxaca,Santa María Chimalapa,1510.0,CNE - datos abiertos,sin reporte
+543,28/02/2026,2026,2,Puebla,Coxcatlán,6323.57,CNE ,reportado
+544,28/02/2026,2026,2, San Luis Potosí ,Cárdenas,18384.33,cne,reportado
+545,28/02/2026,2026,2,México,Coacalco de Berriozábal,7930.01,CNE - datos abiertos,reportado
+546,28/02/2026,2026,2,Ciudad de México,La Magdalena Contreras,619433.43,CNE - datos abiertos,
+547,28/02/2026,2026,2,Chiapas,Chilón,8520.0,CNE,sin reporte
+548,2026-02-28,2026,2,ZACATECAS,Tlaltenango de Sánchez Román,40063.0,cne,reportado
+549,2026-02-28,2026,2,Guerrero,Cocula,10534.68,Cne,sin reporte
+550,2026-02-28,2026,2,México,Chicoloapan,12066.33,Cne,reportado
+551,28/02/2026,2026,2,Guanajuato,Salamanca,166958.95,CNE - datos abiertos,sin reporte
+552,28/02/2026,2026,2,Morelos,Jonacatepec de Leandro Valle,22429.14,CNE,reportado
+553,28/02/2026,2026,2,Jalisco,Colotlán,17526.0,CNE - datos abiertos,
+554,2026-02-28,2026,2,Veracruz,Acula,10629.0,CNE - datos abiertos,
+555,28/02/2026,2026,2,Michoacán,Tzintzuntzan,1768.12,CNE ,reportado
+556,2026-02-28,2026,2,Puebla,Santa Isabel Cholula,43644.22,CNE,sin reporte
+557,2026-02-28,2026,2,Oaxaca,Guevea de Humboldt,1070.8,Cne,sin reporte
+558,28/02/2026,2026,2,Querétaro,Pedro Escobedo,"296,195.00",CNE,
+559,28/02/2026,2026,2,Veracruz,Coatzintla,17440.72,CNE,reportado
+560,28/02/2026,2026,2,Chihuahua,Delicias,"94,790.00",CNE ,reportado
+561,2026-02-28,2026,2,México,Huixquilucan,N/D,CNE ,sin reporte
+562,2026-02-28,2026,2,Michoacán,Gabriel Zamora,65444.99,cne,
+563,2026-02-28,2026,2,Veracruz,Pánuco,22250.0,cne,reportado
+564,2026-02-28,2026,2,Michoacán,Angangueo,8595.0,CNE,
+565,2026-02-28,2026,2,Sinaloa,Choix,130980.0,Cne,reportado
+566,2026-02-28,2026,2,Yucatán,Peto,2650.0,CNE ,reportado
+567,2026-02-28,2026,2,San Luis Potosí,Ciudad Valles,21237.0,CNE,reportado
+568,28/02/2026,2026,2, San Luis Potosí ,Mexquitic de Carmona,16275.68,cne,reportado
+569,2026-02-28,2026,2,Querétaro,El Marqués,143237.0,CNE - datos abiertos,reportado
+570,2026-02-28,2026,2,Coahuila,torreon,965683.0,CNE,sin reporte
+571,28/02/2026,2026,2,Veracruz,Cerro Azul,17050.02,CNE - datos abiertos,reportado
+572,28/02/2026,2026,2,Hidalgo,Tetepango,6160.0,cne,reportado
+573,2026-02-28,2026,2,Michoacán,Taretan,9910.0,Cne,reportado
+574,28/02/2026,2026,2,Veracruz,Tres Valles,11266.0,cne,sin reporte
+575,2026-02-28,2026,2,Tabasco,Cunduacán,6689.8,cne,reportado
+576,28/02/2026,2026,2,Tabasco,Nacajuca,33853.33,Cne,
+577,28/02/2026,2026,2,Oaxaca,San Pedro y San Pablo Ayutla,22291.0,Cne,sin reporte
+578,28/02/2026,2026,2, Oaxaca ,Matías Romero Avendaño,61395.0,CNE,sin reporte
+579,2026-02-28,2026,2,PUEBLA,Esperanza,32625.91,cne,
+580,2026-02-28,2026,2,Tlaxcala,Españita,17975.96,CNE,sin reporte
+581,28/02/2026,2026,2,Zacatecas,Pinos,240.3,CNE - datos abiertos,sin reporte
+582,28/02/2026,2026,2,Chiapas,Suchiapa,5000.0,CNE ,reportado
+583,28/02/2026,2026,2,Puebla,Molcaxac,11296.88,CNE - datos abiertos,sin reporte
+584,2026-02-28,2026,2, Coahuila ,Saltillo,518350.42,cne,reportado
+585,28/02/2026,2026,2,Veracruz,Vega de Alatorre,8786.44,Cne,
+586,28/02/2026,2026,2,Campeche,Escárcega,4447.8,cne,reportado
+587,28/02/2026,2026,2,QUERÉTARO,Querétaro,452398.0,CNE ,
+588,2026-02-28,2026,2,Veracruz,Tepatlaxco,12070.0,CNE,
+589,28/02/2026,2026,2,Yucatán,Mérida,869771.0,CNE ,
+590,28/02/2026,2026,2,Veracruz,Las Vigas de Ramírez,18142.0,CNE - datos abiertos,sin reporte
+591,28/02/2026,2026,2,PUEBLA,Tlacotepec de Benito Juárez,4742.65,Cne,reportado
+592,2026-02-28,2026,2,México,Tepotzotlán,45397.0,CNE ,sin reporte
+593,28/02/2026,2026,2,Jalisco,Encarnación de Díaz,12380.15,CNE ,sin reporte
+594,2026-02-28,2026,2, Veracruz ,Ursulo Galván,5530.0,CNE,
+595,28/02/2026,2026,2,Chiapas,San Juan Cancuc,2630.0,Cne,reportado
+596,28/02/2026,2026,2,Jalisco,Yahualica de González Gallo,29285.0,CNE - datos abiertos,sin reporte
+597,2026-02-28,2026,2,Oaxaca,Unión Hidalgo,16425.0,CNE ,reportado
+598,2026-02-28,2026,2,Puebla,Nicolás Bravo,16039.53,Cne,reportado
+599,2026-02-28,2026,2,Sinaloa,Badiraguato,122268.0,CNE,reportado
+600,28/02/2026,2026,2,México,Chimalhuacán,88635.2,CNE ,sin reporte
+601,2026-02-28,2026,2,Tlaxcala,San Lorenzo Axocomanitla,11513.0,cne,
+602,2026-02-28,2026,2,Hidalgo,Santiago Tulantepec de Lugo Guerrero,25011.04,CNE - datos abiertos,reportado
+603,2026-02-28,2026,2,Jalisco,Zapotlanejo,336064.58,CNE - datos abiertos,
+604,2026-02-28,2026,2,San Luis Potosí,Guadalcázar,114437.73,CNE ,
+605,2026-02-28,2026,2,Jalisco,Jesús María,22.00,CNE,sin reporte
+606,2026-02-28,2026,2,Sonora,Agua Prieta,253173.0,CNE - datos abiertos,
+607,2026-02-28,2026,2,Jalisco,Tuxpan,38067.78,Cne,sin reporte
+608,28/02/2026,2026,2,Quintana Roo,Tulum,42880.0,CNE ,sin reporte
+609,28/02/2026,2026,2,México,Zinacantepec,33074.0,CNE,reportado
+610,28/02/2026,2026,2,Yucatán,Chemax,4320.0,CNE,sin reporte
+611,28/02/2026,2026,2,PUEBLA,Nopalucan,16728.07,CNE ,
+612,2026-02-28,2026,2,Michoacán,Zitácuaro,114715.0,CNE - datos abiertos,
+613,28/02/2026,2026,2,Sinaloa,El Fuerte,96840.0,CNE,reportado
+614,28/02/2026,2026,2,Tlaxcala,Lázaro Cárdenas,3247.01,CNE ,sin reporte
+615,2026-02-28,2026,2,Chiapas,Tumbalá,5190.0,Cne,
+616,28/02/2026,2026,2,Yucatán,Ticul,229035.0,CNE ,sin reporte
+617,28/02/2026,2026,2,Yucatán,Halachó,1500.0,CNE - datos abiertos,sin reporte
+618,2026-02-28,2026,2,Oaxaca,San Miguel Chimalapa,1615.0,cne,
+619,2026-02-28,2026,2,Tabasco,Tacotalpa,9059.8,Cne,sin reporte
+620,2026-02-28,2026,2,San Luis Potosí,Rioverde,4778.69,CNE ,
+621,28/02/2026,2026,2,Ciudad de México,Milpa Alta,14490.0,cne,reportado
+622,28/02/2026,2026,2,Veracruz,Coatzacoalcos,112833.9,CNE ,sin reporte
+623,28/02/2026,2026,2,Chiapas,Frontera Comalapa,61128.06,cne,sin reporte
+624,28/02/2026,2026,2,Guerrero,Zapotitlán Tablas,2340.0,cne,
+625,2026-02-28,2026,2,Zacatecas,Nochistlán de Mejía,16680.0,cne,
+626,28/02/2026,2026,2, Veracruz ,Medellín de Bravo,33455.0,CNE - datos abiertos,reportado
+627,2026-02-28,2026,2,Puebla,Tehuitzingo,32275.43,CNE - datos abiertos,sin reporte
+628,28/02/2026,2026,2,Tlaxcala,Papalotla de Xicohténcatl,"57,736.04",CNE - datos abiertos,reportado
+629,28/02/2026,2026,2,Veracruz,Manlio Fabio Altamirano,16030.0,CNE ,reportado
+630,28/02/2026,2026,2,Veracruz,Angel R. Cabada,21809.0,cne,reportado
+631,28/02/2026,2026,2,Jalisco,Chapala,6104.55,cne,reportado
+632,28/02/2026,2026,2,Jalisco,Valle de Juárez,"3,568.54",CNE ,reportado
+633,28/02/2026,2026,2,Michoacán,Tarímbaro,149959.85,cne,
+634,28/02/2026,2026,2,Puebla,Tepeyahualco de Cuauhtémoc,22819.88,CNE,reportado
+635,28/02/2026,2026,2,JALISCO,Cabo Corrientes,15304.2,Cne,
+636,2026-02-28,2026,2,Baja California,Ensenada,N/D,CNE ,sin reporte
+637,2026-02-28,2026,2,Veracruz,Perote,116633.74,CNE,
+638,2026-02-28,2026,2,Sinaloa,Angostura,135750.0,cne,reportado
+639,28/02/2026,2026,2,Chiapas,Frontera Hidalgo,660.2,Cne,reportado
+640,2026-02-28,2026,2,Colima,Manzanillo,127472.82,Cne,sin reporte
+641,2026-02-28,2026,2, Tlaxcala ,Zacatelco,141661.24,CNE,
+642,2026-02-28,2026,2,Jalisco,Guadalajara,119715.34,Cne,reportado
+643,28/02/2026,2026,2,Veracruz,Nogales,64750.0,CNE - datos abiertos,
+644,28/02/2026,2026,2,Chiapas,Mazatán,13037.45,cne,sin reporte
+645,2026-02-28,2026,2,Chihuahua,Ahumada,31309.0,CNE ,
+646,2026-02-28,2026,2,Oaxaca,Santiago Chazumba,"7,114.03",CNE ,
+647,2026-02-28,2026,2,Michoacán,Jiménez,1311.7,cne,
+648,28/02/2026,2026,2,Guanajuato,Dolores Hidalgo Cuna de la Independencia Nacional,297603.7,cne,
+649,28/02/2026,2026,2,Puebla,Rafael Lara Grajales,6492.2,CNE,sin reporte
+650,28/02/2026,2026,2,Baja California Sur,Los Cabos,330405.0,CNE - datos abiertos,sin reporte
+651,2026-02-28,2026,2,México,Tianguistenco,298305.0,CNE - datos abiertos,reportado
+652,2026-02-28,2026,2,Veracruz,Catemaco,37011.0,CNE ,
+653,2026-02-28,2026,2,Veracruz,Cosautlán de Carvajal,23900.0,CNE ,reportado
+654,2026-02-28,2026,2,México,Amatepec,3500.0,CNE ,reportado
+655,2026-02-28,2026,2,Puebla,Hueyapan,45156.04,CNE,reportado
+656,2026-02-28,2026,2,Jalisco,Ameca,53961.05,CNE ,sin reporte
+657,2026-02-28,2026,2,Jalisco,Tequila,23699.05,CNE,sin reporte
+658,2026-02-28,2026,2,Puebla,Chignahuapan,163638.71,Cne,
+659,2026-02-28,2026,2,Puebla,Zautla,"32,484.71",cne,
+660,28/02/2026,2026,2,Chiapas,Las Rosas,15250.0,CNE ,sin reporte
+661,28/02/2026,2026,2,Michoacán,Tepalcatepec,12028.0,CNE,reportado
+662,28/02/2026,2026,2,México,Huehuetoca,9460.0,CNE - datos abiertos,sin reporte
+663,2026-02-28,2026,2,Chiapas,Ostuacán,10942.0,Cne,
+664,2026-02-28,2026,2,Puebla,Huehuetla,7950.0,Cne,
+665,2026-02-28,2026,2,Hidalgo,Metztitlán,23988.0,cne,sin reporte
+666,2026-02-28,2026,2,Veracruz,La Antigua,27990.0,CNE - datos abiertos,reportado
+667,2026-02-28,2026,2,Ciudad de México,Benito Juárez,176179.5,CNE,reportado
+668,28/02/2026,2026,2,Jalisco,Tala,19694.55,Cne,sin reporte
+669,28/02/2026,2026,2,Jalisco,Villa Corona,"3,748.99",CNE,reportado
+670,2026-02-28,2026,2,Jalisco,El Arenal,2811.79,Cne,reportado
+671,28/02/2026,2026,2,Yucatán,Tekax,2450.0,CNE - datos abiertos,sin reporte
+672,2026-02-28,2026,2,Veracruz,Emiliano Zapata,714151.66,Cne,
+673,2026-02-28,2026,2, Guerrero ,Eduardo Neri,36738.59,cne,sin reporte
+674,2026-02-28,2026,2,Chihuahua,Hidalgo del Parral,128490.0,CNE ,sin reporte
+675,28/02/2026,2026,2,Oaxaca,San Pedro Pochutla,31047.93,Cne,reportado
+676,28/02/2026,2026,2,Sonora,Hermosillo,612463.0,CNE - datos abiertos,
+677,2026-02-28,2026,2,Tamaulipas,El Mante,8678.11,cne,
+678,2026-02-28,2026,2,Hidalgo,Metepec,25011.04,CNE,
+679,2026-02-28,2026,2,Puebla,Acatzingo,25818.05,Cne,reportado
+680,2026-02-28,2026,2,Chiapas,Huehuetán,13924.23,CNE,sin reporte
+681,2026-02-28,2026,2,Tlaxcala,Ixtacuixtla de Mariano Matamoros,13481.97,Cne,sin reporte
+682,2026-02-28,2026,2,Tlaxcala,Santa Cruz Quilehtla,5065.2,cne,reportado
+683,28/02/2026,2026,2,México,San Martín de las Pirámides,1891.0,CNE,sin reporte
+684,28/02/2026,2026,2,VERACRUZ,Cotaxtla,17106.0,CNE - datos abiertos,
+685,2026-02-28,2026,2,Puebla,Teziutlán,"301,405.42",CNE - datos abiertos,
+686,28/02/2026,2026,2,San Luis Potosí,Cerro de San Pedro,"17,673.70",CNE - datos abiertos,sin reporte
+687,28/02/2026,2026,2,Guerrero,Juan R. Escudero,9380.0,CNE,reportado
+688,2026-02-28,2026,2,Puebla,Yaonáhuac,56795.08,cne,
+689,28/02/2026,2026,2,Sinaloa,Concordia,173050.0,CNE ,sin reporte
+690,2026-02-28,2026,2,Baja California Sur,La Paz,384190.0,CNE,sin reporte
+691,2026-02-28,2026,2,Puebla,Palmar de Bravo,25319.99,CNE,
+692,2026-02-28,2026,2,Zacatecas,Fresnillo,141090.0,CNE - datos abiertos,sin reporte
+693,28/02/2026,2026,2,Oaxaca,Salina Cruz,184620.24,CNE - datos abiertos,sin reporte
+694,2026-02-28,2026,2,Guerrero,Metlatónoc,4980.0,CNE,sin reporte
+695,2026-02-28,2026,2,Durango,Poanas,25185.0,CNE,reportado
+696,28/02/2026,2026,2,México,Almoloya de Juárez,41045.0,cne,sin reporte
+697,28/02/2026,2026,2,Oaxaca,San Raymundo Jalpan,908.4,CNE ,
+698,28/02/2026,2026,2,Nayarit,San Pedro Lagunillas,13810.0,CNE - datos abiertos,reportado
+699,2026-02-28,2026,2,Oaxaca,Santa Gertrudis,2725.2,Cne,
+700,28/02/2026,2026,2,Tlaxcala,Ixtenco,6260.0,CNE,
+701,28/02/2026,2026,2,Michoacán,Apatzingán,69159.51,Cne,
+702,2026-02-28,2026,2,Michoacán,Quiroga,46863.18,Cne,sin reporte
+703,28/02/2026,2026,2,México,Tonatico,"20,094.00",Cne,sin reporte
+704,28/02/2026,2026,2,Chiapas,Villa Comaltitlán,N/D,cne,sin reporte
+705,2026-02-28,2026,2,México,Zacualpan,2950.0,CNE ,reportado
+706,2026-02-28,2026,2,Chiapas,San Lucas,1500.0,CNE ,
+707,28/02/2026,2026,2,Michoacán,Copándaro,5399.29,CNE - datos abiertos,reportado
+708,2026-02-28,2026,2,Oaxaca,San Agustín de las Juntas,423.6,CNE ,sin reporte
+709,2026-02-28,2026,2,Durango,Cuencamé,6040.0,CNE,reportado
+710,2026-02-28,2026,2,Oaxaca,San Francisco del Mar,2600.63,Cne,
+711,2026-02-28,2026,2,Michoacán,Madero,5401.09,CNE ,
+712,28/02/2026,2026,2,Quintana Roo,Isla Mujeres,42718.97,CNE,
+713,28/02/2026,2026,2,Tlaxcala,San Pablo del Monte,76956.4,CNE ,reportado
+714,2026-02-28,2026,2,Quintana Roo,Cozumel,97166.84,cne,reportado
+715,28/02/2026,2026,2,Guanajuato,Tarimoro,1910.0,Cne,
+716,2026-02-28,2026,2,Morelos,Tlayacapan,10590.0,CNE - datos abiertos,reportado
+717,28/02/2026,2026,2,Veracruz,Xalapa,646590.34,Cne,
+718,2026-02-28,2026,2, Chiapas ,San Fernando,34477.47,CNE ,sin reporte
+719,28/02/2026,2026,2,Morelos,Tetela del Volcán,36020.0,CNE ,
+720,2026-02-28,2026,2,Veracruz,Teocelo,20900.0,cne,sin reporte
+721,28/02/2026,2026,2, San Luis Potosí ,Santa María del Río,12309.89,CNE ,sin reporte
+722,28/02/2026,2026,2,Veracruz,Jáltipan,13259.8,CNE - datos abiertos,sin reporte
+723,2026-02-28,2026,2,GUERRERO,San Marcos,7485.0,CNE,reportado
+724,28/02/2026,2026,2,Veracruz,Jamapa,10925.0,CNE ,reportado
+725,2026-02-28,2026,2,Hidalgo,Tula de Allende,33167.67,Cne,
+726,2026-02-28,2026,2,Michoacán,Múgica,15278.91,CNE - datos abiertos,reportado
+727,28/02/2026,2026,2,Ciudad de México,Coyoacán,267212.11,CNE - datos abiertos,
+728,2026-02-28,2026,2,Veracruz,Coxquihui,9700.0,CNE - datos abiertos,
+729,28/02/2026,2026,2,Tamaulipas,Tampico,80967.0,CNE - datos abiertos,sin reporte
+730,2026-02-28,2026,2,Chiapas,Ocozocoautla de Espinosa,1320.0,cne,reportado
+731,2026-02-28,2026,2,Baja California Sur,Loreto,"17,010.00",Cne,reportado
+732,2026-02-28,2026,2,Guerrero,San Luis Acatlán,3870.0,Cne,
+733,2026-02-28,2026,2,Chiapas,Bochil,9950.0,CNE ,sin reporte
+734,2026-02-28,2026,2,Veracruz,Veracruz,1023523.2,Cne,reportado
+735,28/02/2026,2026,2,Puebla,Coronango,142978.74,CNE - datos abiertos,
+736,2026-02-28,2026,2,Hidalgo,Molango de Escamilla,9324.0,Cne,sin reporte
+737,2026-02-28,2026,2,Yucatán,Muna,1680.0,CNE - datos abiertos,sin reporte
+738,28/02/2026,2026,2,Chiapas,Osumacinta,100.0,CNE,sin reporte
+739,28/02/2026,2026,2,Durango,Nazas,-1,CNE,sin registro en la fuente nacional
+740,28/02/2026,2026,2,Durango,gomez palacio ,595114.0,CNE,reportado
+741,2026-02-28,2026,2,Coahuila,SAN PEDRO,22770.0,CNE - datos abiertos,
+742,28/02/2026,2026,2,Veracruz,Soledad de Doblado,30714.0,cne,reportado
+743,28/02/2026,2026,2,Puebla,Tlatlauquitepec,"112,200.60",cne,sin reporte
+744,2026-02-28,2026,2,Oaxaca,San Juan Guichicovi,13389.0,Cne,sin reporte
+745,2026-02-28,2026,2,Puebla,San Pedro Cholula,597128.65,Cne,
+746,28/02/2026,2026,2,Michoacán,Chucándiro,4054.57,cne,
+747,28/02/2026,2026,2,Puebla,Guadalupe Victoria,18526.88,Cne,sin reporte
+748,28/02/2026,2026,2,Tlaxcala,San Juan Huactzinco,14731.97,Cne,
+749,28/02/2026,2026,2,Oaxaca,San Miguel Panixtlahuaca,1441.0,Cne,sin reporte
+750,28/02/2026,2026,2,Chiapas,Huixtla,182784.0,CNE,
+751,2026-02-28,2026,2,Michoacán,Chinicuila,"12,674.50",Cne,sin reporte
+752,2026-02-28,2026,2, Puebla ,Tetela de Ocampo,5350.0,cne,reportado
+753,2026-02-28,2026,2,Puebla,Zongozotla,9100.0,Cne,reportado
+754,2026-02-28,2026,2,Sinaloa,Guasave,292404.0,CNE - datos abiertos,reportado
+755,28/02/2026,2026,2,México,Ecatepec de Morelos,1784034.02,CNE ,
+756,28/02/2026,2026,2,Oaxaca,San Andrés Huayápam,559.5,Cne,
+757,2026-02-28,2026,2,Chiapas,Teopisca,"10,350.00",Cne,
+758,28/02/2026,2026,2,Michoacán,Hidalgo,70535.0,CNE ,
+759,28/02/2026,2026,2,Durango,Tepehuanes,6195.0,CNE ,sin reporte
+760,28/02/2026,2026,2,Yucatán,Tixkokob,3970.0,CNE ,sin reporte
+761,2026-02-28,2026,2,México,Ixtapaluca,60593.3,CNE - datos abiertos,
+762,2026-02-28,2026,2,Tlaxcala,Ziltlaltépec de Trinidad Sánchez Santos,21099.65,CNE - datos abiertos,sin reporte
+763,28/02/2026,2026,2,Oaxaca,Santa Ana del Valle,1362.6,cne,
+764,2026-02-28,2026,2,Guerrero,Coahuayutla de José María Izazaga,5404.8,cne,
+765,28/02/2026,2026,2,Puebla,Coatepec,7800.0,CNE ,
+766,2026-02-28,2026,2,Oaxaca,San Mateo del Mar,8290.0,Cne,sin reporte
+767,2026-02-28,2026,2,Veracruz,Jalacingo,100861.54,CNE,reportado
+768,28/02/2026,2026,2,Veracruz,Camarón de Tejeda,6820.0,cne,
+769,28/02/2026,2026,2,Jalisco,Valle de Guadalupe,4180.0,CNE,
+770,2026-02-28,2026,2,Veracruz,Huiloapan de Cuauhtémoc,8730.0,CNE,reportado
+771,2026-02-28,2026,2,Oaxaca,Santo Domingo Petapa,"8,907.00",CNE,reportado
+772,2026-02-28,2026,2,Jalisco,Poncitlán,"1,874.55",CNE - datos abiertos,reportado
+773,2026-02-28,2026,2,Hidalgo,Juárez Hidalgo,11299.0,Cne,
+774,28/02/2026,2026,2,México,Melchor Ocampo,18333.0,CNE,reportado
+775,28/02/2026,2026,2,Chiapas,Cintalapa,74955.0,CNE - datos abiertos,reportado
+776,28/02/2026,2026,2,HIDALGO,Tizayuca,275456.04,CNE - datos abiertos,reportado
+777,2026-02-28,2026,2,Tlaxcala,Teolocholco,37888.04,CNE ,sin reporte
+778,28/02/2026,2026,2,Chiapas,La Independencia,16534.0,CNE ,
+779,28/02/2026,2026,2,Durango,gomez palacio ,595114.0,CNE,reportado
+780,2026-02-28,2026,2,Jalisco,San Juan de los Lagos,7212.4,CNE - datos abiertos,reportado
+781,28/02/2026,2026,2,Hidalgo,Atotonilco el Grande,11774.0,CNE,reportado
+782,2026-02-28,2026,2,Quintana Roo,Solidaridad,89628.0,CNE - datos abiertos,reportado
+783,2026-02-28,2026,2,México,Amecameca,113607.0,cne,sin reporte
+784,28/02/2026,2026,2,Chihuahua,Jiménez,50460.0,CNE ,
+785,28/02/2026,2026,2,Tlaxcala,Tlaxcala,129193.04,Cne,sin reporte
+786,2026-02-28,2026,2,Veracruz,Tlacotalpan,26124.0,CNE,
+787,28/02/2026,2026,2,Tlaxcala,Atlangatepec,3246.1,CNE,reportado
+788,2026-02-28,2026,2,Oaxaca,Heroica Ciudad de Tlaxiaco,N/D,cne,
+789,2026-02-28,2026,2,Oaxaca,Santiago Llano Grande,2266.0,CNE,
+790,2026-02-28,2026,2,Oaxaca,Santa Catarina Juquila,1080.75,CNE - datos abiertos,
+791,2026-02-28,2026,2,Puebla,Ahuacatlán,7800.0,Cne,sin reporte
+792,2026-02-28,2026,2, Guanajuato ,San Francisco del Rincón,3550.0,CNE,reportado
+793,2026-02-28,2026,2,Michoacán,Acuitzio,8129.14,cne,reportado
+794,2026-02-28,2026,2,México,Tepetlixpa,9973.0,cne,reportado
+795,28/02/2026,2026,2,Oaxaca,Santa María Atzompa,2136.5,CNE,reportado
+796,2026-02-28,2026,2,CHIAPAS,Amatenango de la Frontera,14820.06,CNE - datos abiertos,
+797,2026-02-28,2026,2,Michoacán,Ario,52438.81,CNE,sin reporte
+798,28/02/2026,2026,2,VERACRUZ,San Rafael,26556.44,CNE,
+799,28/02/2026,2026,2,Michoacán,Coahuayana,19039.75,Cne,sin reporte
+800,2026-02-28,2026,2,México,Sultepec,2640.0,cne,reportado
+801,28/02/2026,2026,2,Chiapas,Ixtacomitán,1090.0,Cne,sin reporte
+802,2026-02-28,2026,2,Puebla,Jolalpan,9182.45,cne,sin reporte
+803,2026-02-28,2026,2,Chiapas,Tuzantán,6715.5,CNE - datos abiertos,sin reporte
+804,2026-02-28,2026,2,Coahuila,SAN PEDRO,22770.0,CNE - datos abiertos,
+805,2026-02-28,2026,2,Oaxaca,San Francisco Ixhuatán,2725.63,CNE - datos abiertos,
+806,2026-02-28,2026,2,Guanajuato,Irapuato,832186.88,CNE ,sin reporte
+807,2026-02-28,2026,2,JALISCO,Ayotlán,1677.0,Cne,reportado
+808,2026-02-28,2026,2,Oaxaca,San Antonino Castillo Velasco,"1,816.80",CNE ,
+809,28/02/2026,2026,2,Quintana Roo,Felipe Carrillo Puerto,13538.0,CNE ,sin reporte
+810,28/02/2026,2026,2,Michoacán,Arteaga,11030.89,CNE ,sin reporte
+811,28/02/2026,2026,2,Michoacán,Zacapu,106487.79,Cne,
+812,28/02/2026,2026,2,Puebla,Xochitlán Todos Santos,11296.88,CNE,sin reporte
+813,2026-02-28,2026,2,Coahuila,torreon,965683.0,CNE,sin reporte
+814,28/02/2026,2026,2,Nayarit,Amatlán de Cañas,"22,096.00",cne,reportado
+815,2026-02-28,2026,2,Tlaxcala,Emiliano Zapata,3246.0,Cne,
+816,28/02/2026,2026,2,Puebla,Zacapoaxtla,90740.82,CNE,reportado
+817,2026-02-28,2026,2,México,Villa del Carbón,18277.0,CNE - datos abiertos,
+818,28/02/2026,2026,2,Puebla,Izúcar de Matamoros,86124.42,cne,
+819,28/02/2026,2026,2,Puebla,Oriental,57153.92,CNE - datos abiertos,reportado
+820,2026-02-28,2026,2,Guanajuato,Valle de Santiago,224390.52,CNE,sin reporte
+821,28/02/2026,2026,2,Guerrero,Zihuatanejo de Azueta,265452.66,CNE ,sin reporte
+822,28/02/2026,2026,2,Michoacán,Huetamo,48751.0,Cne,sin reporte
+823,2026-02-28,2026,2,Oaxaca,Guadalupe Etla,622.0,CNE - datos abiertos,reportado
+824,2026-02-28,2026,2,SONORA,Trincheras,2095.0,Cne,sin reporte
+825,28/02/2026,2026,2, Hidalgo ,Zempoala,31094.0,CNE ,sin reporte
+826,2026-02-28,2026,2,Coahuila,francisco i madero,127863.0,CNE - datos abiertos,reportado
+827,28/02/2026,2026,2,Guerrero,Iliatenco,2310.0,Cne,reportado
+828,28/02/2026,2026,2,Oaxaca,Chahuites,5936.0,CNE ,sin reporte
+829,28/02/2026,2026,2,CHIAPAS,Sabanilla,8510.0,CNE ,
+830,28/02/2026,2026,2,Durango,gomez palacio ,595114.0,CNE,reportado
+831,2026-02-28,2026,2, Morelos ,Yautepec,89912.44,CNE ,
+832,2026-02-28,2026,2,Nayarit,Santa María del Oro,36778.44,CNE,sin reporte
+833,2026-02-28,2026,2,México,Teoloyucan,N/D,Cne,sin reporte
+834,28/02/2026,2026,2,Puebla,Tepexi de Rodríguez,12095.4,CNE,sin reporte
+835,2026-02-28,2026,2,Michoacán,Paracho,42706.48,CNE ,
+836,28/02/2026,2026,2, Michoacán ,Santa Ana Maya,2870.0,CNE,sin reporte
+837,28/02/2026,2026,2,Jalisco,Jocotepec,1877.2,cne,reportado
+838,28/02/2026,2026,2,Oaxaca,San Antonio de la Cal,423.6,CNE,sin reporte
+839,28/02/2026,2026,2, Michoacán ,Lagunillas,1767.83,CNE ,reportado
+840,28/02/2026,2026,2, Oaxaca ,Santo Domingo Chihuitán,2560.84,Cne,sin reporte
+841,2026-02-28,2026,2,Michoacán,La Piedad,334273.0,CNE,
+842,28/02/2026,2026,2,Puebla,Huaquechula,13481.97,CNE,
+843,28/02/2026,2026,2,Michoacán,Indaparapeo,19401.15,CNE,
+844,2026-02-28,2026,2,Guanajuato,Acámbaro,221961.34,CNE ,reportado
+845,28/02/2026,2026,2,Puebla,Huehuetlán el Chico,55094.7,CNE,reportado
+846,28/02/2026,2026,2,Sonora,Santa Ana,27600.0,CNE ,
+847,28/02/2026,2026,2,Durango,Pueblo Nuevo,4800.0,Cne,sin reporte
+848,28/02/2026,2026,2,Michoacán,Senguio,26164.0,CNE,
+849,28/02/2026,2026,2,Puebla,Tepanco de López,23153.75,CNE ,sin reporte
+850,28/02/2026,2026,2,Michoacán,Susupuato,8900.0,CNE - datos abiertos,
+851,28/02/2026,2026,2,Chiapas,Oxchuc,8520.0,CNE,
+852,2026-02-28,2026,2,Oaxaca,Santa María Mixtequilla,2266.0,cne,sin reporte
+853,28/02/2026,2026,2,Puebla,Juan C. Bonilla,50444.34,CNE,reportado
+854,2026-02-28,2026,2,Michoacán,Aquila,18743.72,CNE ,
+855,2026-02-28,2026,2,Chihuahua,Ojinaga,39365.0,cne,reportado
+856,28/02/2026,2026,2,Chiapas,Chapultenango,850.00,CNE,sin reporte
+857,2026-02-28,2026,2,Guanajuato,León,451270.01,CNE - datos abiertos,
+858,28/02/2026,2026,2,Michoacán,Tanhuato,9861.0,CNE,
+859,2026-02-28,2026,2,Oaxaca,San Pedro Ixtlahuaca,2136.5,cne,
+860,2026-02-28,2026,2,Tlaxcala,La Magdalena Tlaltelulco,34749.0,CNE - datos abiertos,reportado
+861,2026-02-28,2026,2,Chiapas,Chiapilla,1500.0,CNE - datos abiertos,
+862,28/02/2026,2026,2,Yucatán,Dzidzantún,9016.0,CNE,sin reporte
+863,2026-02-28,2026,2,Hidalgo,Actopan,124611.0,CNE ,
+864,2026-02-28,2026,2,Oaxaca,Santa María Totolapilla,2266.0,cne,reportado
+865,28/02/2026,2026,2,Jalisco,Sayula,41330.71,CNE - datos abiertos,
+866,2026-02-28,2026,2,Veracruz,Juchique de Ferrer,16866.88,CNE - datos abiertos,reportado
+867,2026-02-28,2026,2,Jalisco,La Huerta,3430.5,CNE - datos abiertos,reportado
+868,2026-02-28,2026,2,Chihuahua,Chihuahua,560255.0,CNE - datos abiertos,sin reporte
+869,2026-02-28,2026,2,Puebla,San Gabriel Chilac,18015.67,CNE,sin reporte
+870,2026-02-28,2026,2,México,Nicolás Romero,172128.27,cne,reportado
+871,2026-02-28,2026,2,Michoacán,Tangancícuaro,38614.1,Cne,sin reporte
+872,28/02/2026,2026,2,Guerrero,Buenavista de Cuéllar,10864.25,CNE,sin reporte
+873,28/02/2026,2026,2,Tlaxcala,Huamantla,149450.94,Cne,
+874,28/02/2026,2026,2,Jalisco,Bolaños,7512.0,Cne,
+875,28/02/2026,2026,2,Tabasco,Paraíso,10383.6,cne,reportado
+876,28/02/2026,2026,2,Michoacán,Charo,31935.99,CNE,sin reporte
+877,2026-02-28,2026,2,Puebla,Hermenegildo Galeana,"7,800.00",CNE - datos abiertos,reportado
+878,28/02/2026,2026,2,Oaxaca,San Dionisio del Mar,805.0,CNE,
+879,2026-02-28,2026,2,Sonora,Caborca,40515.0,cne,
+880,28/02/2026,2026,2,Michoacán,Coeneo,7609.74,cne,sin reporte
+881,2026-02-28,2026,2,Querétaro,Jalpan de Serra,12130.0,CNE - datos abiertos,sin reporte
+882,2026-02-28,2026,2,Tlaxcala,Sanctórum de Lázaro Cárdenas,290.0,CNE - datos abiertos,sin reporte
+883,2026-02-28,2026,2,Puebla,Xicotepec,68724.41,CNE ,
+884,28/02/2026,2026,2,Jalisco,Huejúcar,31410.0,Cne,sin reporte
+885,28/02/2026,2026,2,Veracruz,Tlaltetela,30244.0,cne,reportado
+886,28/02/2026,2026,2, Nayarit ,Ruíz,77239.0,Cne,
+887,28/02/2026,2026,2,Michoacán,Zináparo,995.2,cne,reportado
+888,28/02/2026,2026,2,Guerrero,Tlacoapa,2520.0,CNE ,sin reporte
+889,28/02/2026,2026,2,Hidalgo,Progreso de Obregón,18584.0,CNE ,
+890,2026-02-28,2026,2,Yucatán,Valladolid,140525.0,CNE - datos abiertos,sin reporte
+891,2026-02-28,2026,2,Veracruz,Apazapan,"7,710.00",cne,sin reporte
+892,28/02/2026,2026,2,México,Cocotitlán,14400.0,CNE ,
+893,28/02/2026,2026,2,Jalisco,San Martín Hidalgo,14054.55,CNE,reportado
+894,28/02/2026,2026,2,Oaxaca,Santiago Juxtlahuaca,8280.0,Cne,sin reporte
+895,2026-02-28,2026,2,Baja California Sur,Mulegé,133200.0,Cne,reportado
+896,2026-02-28,2026,2,Tlaxcala,Natívitas,29915.07,cne,sin reporte
+897,28/02/2026,2026,2,Michoacán,Pajacuarán,12017.38,CNE ,reportado
+898,2026-02-28,2026,2,Hidalgo,Acatlán,23626.28,cne,sin reporte
+899,28/02/2026,2026,2,Oaxaca,Santa María Tonameca,1662.5,cne,
+900,28/02/2026,2026,2,Puebla,Cañada Morelos,17769.17,CNE,reportado
+901,28/02/2026,2026,2,Baja California,Tijuana,3195516.63,Cne,
+902,28/02/2026,2026,2,Puebla,Teteles de Avila Castillo,85450.08,CNE - datos abiertos,
+903,2026-02-28,2026,2,Chiapas,Jitotol,1510.0,CNE ,sin reporte
+904,2026-02-28,2026,2,Yucatán,Hoctún,6510.0,CNE ,
+905,28/02/2026,2026,2,Tlaxcala,Nanacamilpa de Mariano Arista,22016.97,CNE - datos abiertos,reportado
+906,28/02/2026,2026,2,Veracruz,Ixhuatlán del Café,60063.0,CNE ,sin reporte
+907,28/02/2026,2026,2,Sonora,Guaymas,123396.44,CNE ,sin reporte
+908,2026-02-28,2026,2,Tlaxcala,Tenancingo,26359.18,CNE - datos abiertos,reportado
+909,2026-02-28,2026,2,Chiapas,Jiquipilas,19780.0,Cne,sin reporte
+910,28/02/2026,2026,2,Oaxaca,Loma Bonita,3960.0,CNE,sin reporte
+911,2026-02-28,2026,2,Chiapas,Las Margaritas,40115.0,Cne,
+912,2026-02-28,2026,2,Chiapas,Tapalapa,850.0,cne,reportado
+913,2026-02-28,2026,2,Guerrero,Olinalá,"6,180.00",cne,reportado
+914,28/02/2026,2026,2,México,San Simón de Guerrero,12677.0,CNE ,
+915,2026-02-28,2026,2,Michoacán,Tangamandapio,13663.2,CNE - datos abiertos,
+916,28/02/2026,2026,2,Jalisco,Cocula,"214,000.67",CNE,sin reporte
+917,2026-02-28,2026,2,Veracruz,Naolinco,18930.0,cne,
+918,2026-02-28,2026,2,JALISCO,Magdalena,1874.55,cne,
+919,2026-02-28,2026,2,Veracruz,Agua Dulce,22816.6,CNE ,reportado
+920,2026-02-28,2026,2,Puebla,Tehuacán,491028.74,cne,reportado
+921,28/02/2026,2026,2,México,Chapa de Mota,39561.0,CNE - datos abiertos,reportado
+922,2026-02-28,2026,2,Veracruz,Banderilla,70598.0,cne,reportado
+923,28/02/2026,2026,2,Puebla,Amixtlán,8030.0,CNE - datos abiertos,sin reporte
+924,28/02/2026,2026,2,México,Chalco,109769.87,CNE ,sin reporte
+925,28/02/2026,2026,2,Oaxaca,Silacayoápam,3040.0,Cne,reportado
+926,2026-02-28,2026,2,Puebla,Atempan,68409.62,CNE ,
+927,28/02/2026,2026,2,Zacatecas,Villa González Ortega,8763.0,CNE,sin reporte
+928,28/02/2026,2026,2,México,Polotitlán,16823.0,Cne,sin reporte
+929,2026-02-28,2026,2,México,Jaltenco,29181.75,CNE - datos abiertos,
+930,2026-02-28,2026,2,Puebla,San Matías Tlalancaleca,13481.97,CNE ,
+931,2026-02-28,2026,2,Querétaro,Corregidora,265142.0,Cne,sin reporte
+932,28/02/2026,2026,2,Puebla,Cuautinchán,"11,296.88",Cne,
+933,2026-02-28,2026,2,Puebla,Tlanepantla,11296.88,CNE,reportado
+934,2026-02-28,2026,2,Sonora,Benito Juárez,3500.0,CNE - datos abiertos,sin reporte
+935,28/02/2026,2026,2,Michoacán,Cuitzeo,180804.67,cne,sin reporte
+936,2026-02-28,2026,2,Puebla,Huitziltepec,11296.88,CNE ,sin reporte
+937,2026-02-28,2026,2,Puebla,Tenampulco,39992.04,CNE,reportado
+938,28/02/2026,2026,2,GUERRERO,Cutzamala de Pinzón,3710.0,CNE - datos abiertos,
+939,28/02/2026,2026,2,Oaxaca,Santiago Niltepec,3116.63,CNE,sin reporte
+940,28/02/2026,2026,2,Puebla,Chilchotla,11296.88,cne,sin reporte
+941,2026-02-28,2026,2,México,Villa Guerrero,46353.0,Cne,sin reporte
+942,2026-02-28,2026,2,Veracruz,Huatusco,164581.0,CNE - datos abiertos,
+943,2026-02-28,2026,2,Michoacán,Coalcomán de Vázquez Pallares,14436.0,CNE ,sin reporte
+944,28/02/2026,2026,2,Oaxaca,San Pedro Mixtepec,434487.5,CNE ,sin reporte
+945,28/02/2026,2026,2,Morelos,Tepalcingo,40485.78,cne,sin reporte
+946,28/02/2026,2026,2,Chiapas,Pantepec,850.0,cne,sin reporte
+947,2026-02-28,2026,2,México,Almoloya de Alquisiras,22530.0,CNE ,sin reporte
+948,28/02/2026,2026,2,Puebla,Chiautla,70481.72,CNE,sin reporte
+949,2026-02-28,2026,2, Puebla ,Tepeaca,31067.28,CNE ,sin reporte
+950,2026-02-28,2026,2,Jalisco,Jalostotitlán,20312.0,CNE ,reportado
+951,2026-02-28,2026,2,Ciudad de México,Azcapotzalco,89673.71,CNE ,
+952,2026-02-28,2026,2,Zacatecas,General Francisco R. Murguía,11865.0,CNE,
+953,2026-02-28,2026,2,Puebla,Hueytlalpan,8050.0,CNE - datos abiertos,
+954,2026-02-28,2026,2,Tlaxcala,Tlaxco,25390.0,CNE,
+955,28/02/2026,2026,2,Michoacán,Huaniqueo,3935.06,Cne,reportado
+956,28/02/2026,2026,2,Hidalgo,Epazoyucan,41125.0,CNE ,
+957,28/02/2026,2026,2,Guerrero,Copalillo,9350.8,CNE,sin reporte
+958,2026-02-28,2026,2, Coahuila ,Sabinas,80697.96,cne,
+959,2026-02-28,2026,2,Chiapas,Juárez,1090.0,Cne,reportado
+960,2026-02-28,2026,2,TABASCO,Emiliano Zapata,15570.4,CNE - datos abiertos,reportado
+961,28/02/2026,2026,2,Chiapas,Villaflores,110855.0,Cne,sin reporte
+962,2026-02-28,2026,2,Tabasco,Jalpa de Méndez,6046.8,CNE,
+963,28/02/2026,2026,2,Oaxaca,San Jacinto Amilpas,2760.0,CNE ,
+964,28/02/2026,2026,2,Oaxaca,Heroica Ciudad de Juchitán de Zaragoza,103371.0,cne,
+965,28/02/2026,2026,2,Coahuila,Matamoros,,CNE,sin registro en la fuente nacional
+966,2026-02-28,2026,2,CHIHUAHUA,Camargo,31485.0,CNE,sin reporte
+967,28/02/2026,2026,2,Michoacán,Numarán,2058.0,CNE - datos abiertos,reportado
+968,28/02/2026,2026,2,Hidalgo,Cuautepec de Hinojosa,31451.54,CNE - datos abiertos,reportado
+969,28/02/2026,2026,2,Oaxaca,San Felipe Usila,4030.0,CNE - datos abiertos,reportado
+970,28/02/2026,2026,2,Tabasco,Cárdenas,59232.0,cne,reportado
+971,28/02/2026,2026,2,Chiapas,Berriozábal,46914.21,CNE,reportado
+972,28/02/2026,2026,2,Michoacán,Ixtlán,15364.7,CNE,reportado
+973,28/02/2026,2026,2,Puebla,Xochitlán de Vicente Suárez,9000.0,CNE,sin reporte
+974,2026-02-28,2026,2,México,Aculco,19500.0,cne,sin reporte
+975,28/02/2026,2026,2,Chiapas,Mapastepec,35411.6,CNE ,reportado
+976,2026-02-28,2026,2,Puebla,Acateno,32911.54,Cne,reportado
+977,28/02/2026,2026,2,Tlaxcala,El Carmen Tequexquitla,27424.91,CNE ,sin reporte
+978,2026-02-28,2026,2,Chiapas,Chicomuselo,3450.0,Cne,reportado
+979,28/02/2026,2026,2,Guerrero,Alpoyeca,5730.0,CNE,reportado
+980,28/02/2026,2026,2,Guanajuato,San Felipe,64381.31,CNE,sin reporte
+981,28/02/2026,2026,2,Nuevo León,Monterrey,N/D,CNE,sin registro en la fuente nacional
+982,2026-02-28,2026,2,México,Zacazonapan,5680.0,CNE ,
+983,2026-02-28,2026,2,Puebla,Juan Galindo,13380.0,Cne,reportado
+984,28/02/2026,2026,2,Oaxaca,Santiago Lachiguiri,2266.04,cne,
+985,2026-02-28,2026,2,México,Zumpango,7199.0,CNE - datos abiertos,reportado
+986,2026-02-28,2026,2,Guerrero,Mochitlán,"11,270.00",CNE,sin reporte
+987,28/02/2026,2026,2,Michoacán,Tlazazalca,988.24,Cne,sin reporte
+988,2026-02-28,2026,2,Puebla,San Felipe Teotlalcingo,8987.98,Cne,
+989,28/02/2026,2026,2,Puebla,San Salvador el Seco,40439.53,CNE ,sin reporte
+990,2026-02-28,2026,2,Veracruz,Poza Rica de Hidalgo,99658.35,CNE,reportado
+991,2026-02-28,2026,2,Puebla,Ayotoxco de Guerrero,48351.54,CNE,reportado
+992,28/02/2026,2026,2,Zacatecas,Sombrerete,77550.0,Cne,sin reporte
+993,28/02/2026,2026,2,Puebla,Piaxtla,3640.0,CNE ,reportado
+994,28/02/2026,2026,2,Jalisco,La Barca,12336.0,CNE,
+995,28/02/2026,2026,2,Baja California,Playas de Rosarito,359418.0,CNE - datos abiertos,
+996,28/02/2026,2026,2,Tlaxcala,Cuapiaxtla,17853.55,cne,
+997,28/02/2026,2026,2,Michoacán,Ecuandureo,5792.1,CNE ,reportado
+998,28/02/2026,2026,2,Tabasco,Teapa,19839.6,CNE - datos abiertos,sin reporte
+999,2026-02-28,2026,2,México,San Felipe del Progreso,106992.0,CNE - datos abiertos,reportado
+1000,2026-02-28,2026,2, Michoacán ,Tocumbo,12103.6,CNE ,sin reporte
+1001,28/02/2026,2026,2,Yucatán,Temax,1020.0,CNE - datos abiertos,sin reporte
+1002,2026-02-28,2026,2,Hidalgo,Tlaxcoapan,6870.0,CNE,
+1003,2026-02-28,2026,2, Quintana Roo ,Bacalar,4705.0,CNE - datos abiertos,
+1004,2026-02-28,2026,2,Michoacán,Zamora,83020.7,Cne,reportado
+1005,2026-02-28,2026,2,Zacatecas,Ojocaliente,27840.0,CNE ,
+1006,28/02/2026,2026,2,Aguascalientes,Rincón de Romos,1275.0,cne,reportado
+1007,2026-02-28,2026,2,Chiapas,Benemérito de las Américas,21833.13,cne,sin reporte
+1008,2026-02-28,2026,2,Veracruz,Moloacán,3292.8,CNE - datos abiertos,
+1009,2026-02-28,2026,2,Veracruz,Nanchital de Lázaro Cárdenas del Río,N/D,cne,reportado
+1010,28/02/2026,2026,2,Puebla,Olintla,8550.0,CNE,reportado
+1011,2026-02-28,2026,2,GUANAJUATO,Santiago Maravatío,325.32,Cne,sin reporte
+1012,28/02/2026,2026,2,Oaxaca,Santa María Xadani,4803.0,cne,reportado
+1013,28/02/2026,2026,2,Chiapas,Chalchihuitán,2630.0,Cne,reportado
+1014,2026-02-28,2026,2,Oaxaca,Heroica Ciudad de Huajuapan de León,520971.03,CNE ,sin reporte
+1015,2026-02-28,2026,2,Chiapas,Tzimol,6350.0,CNE ,reportado
+1016,28/02/2026,2026,2,Veracruz,Yecuatla,14356.44,CNE ,
+1017,2026-02-28,2026,2,Michoacán,Maravatío,135206.0,cne,
+1018,2026-02-28,2026,2,San Luis Potosí,Salinas,20040.0,CNE - datos abiertos,reportado
+1019,28/02/2026,2026,2,Oaxaca,Teotitlán del Valle,16483.0,cne,sin reporte
+1020,28/02/2026,2026,2,Hidalgo,Chilcuautla,1638.0,CNE - datos abiertos,
+1021,2026-02-28,2026,2,Puebla,Mixtla,11296.88,CNE,reportado
+1022,28/02/2026,2026,2,Chiapas,Tenejapa,2530.0,Cne,sin reporte
+1023,2026-02-28,2026,2,México,Cuautitlán,142343.0,Cne,reportado
+1024,2026-02-28,2026,2,Guanajuato,San José Iturbide,105973.0,CNE ,reportado
+1025,2026-02-28,2026,2, Michoacán ,Uruapan,573291.03,CNE ,
+1026,2026-02-28,2026,2,Yucatán,Tixpéhual,250.0,Cne,reportado
+1027,2026-02-28,2026,2,Zacatecas,Morelos,23301.0,CNE - datos abiertos,sin reporte
+1028,2026-02-28,2026,2,Chiapas,Soyaló,1460.0,Cne,sin reporte
+1029,2026-02-28,2026,2,Veracruz,Minatitlán,74835.6,CNE ,
+1030,28/02/2026,2026,2,Guanajuato,Uriangato,257949.74,CNE - datos abiertos,sin reporte
+1031,28/02/2026,2026,2,Veracruz,Jesús Carranza,12601.0,cne,
+1032,2026-02-28,2026,2, Michoacán ,Morelia,1080702.58,CNE ,sin reporte
+1033,28/02/2026,2026,2,Veracruz,Alvarado,26334.0,Cne,sin reporte
+1034,28/02/2026,2026,2,Guerrero,Cochoapa el Grande,2160.0,Cne,
+1035,28/02/2026,2026,2,Oaxaca,Santiago Pinotepa Nacional,359032.0,CNE ,reportado
+1036,2026-02-28,2026,2,Veracruz,Otatitlán,9061.0,CNE ,sin reporte
+1037,2026-02-28,2026,2,Coahuila,Parras,52114.0,Cne,sin reporte
+1038,2026-02-28,2026,2,Puebla,Atoyatempan,16135.03,CNE - datos abiertos,reportado
+1039,28/02/2026,2026,2,Tlaxcala,Xicohtzinco,27272.0,CNE,reportado
+1040,28/02/2026,2026,2,San Luis Potosí,Matehuala,"9,075.00",CNE,sin reporte
+1041,28/02/2026,2026,2,Michoacán,Tuzantla,54565.0,Cne,
+1042,2026-02-28,2026,2,Puebla,Tlahuapan,26931.97,Cne,reportado
+1043,2026-02-28,2026,2,Veracruz,Comapa,24741.0,CNE,sin reporte
+1044,2026-02-28,2026,2,Puebla,Huejotzingo,24716.66,cne,sin reporte
+1045,28/02/2026,2026,2,Jalisco,Tlajomulco de Zúñiga,67733.18,CNE ,sin reporte
+1046,28/02/2026,2026,2,Michoacán,Tingüindín,5890.8,cne,reportado
+1047,28/02/2026,2026,2,Puebla,Zapotitlán de Méndez,9000.0,cne,
+1048,2026-02-28,2026,2,Morelos,Emiliano Zapata,90103.26,CNE ,reportado
+1049,2026-02-28,2026,2,Puebla,General Felipe Ángeles,13156.88,CNE,
+1050,2026-02-28,2026,2,Morelos,Tepoztlán,119874.36,Cne,
+1051,2026-02-28,2026,2,Puebla,Quecholac,11296.88,Cne,sin reporte
+1052,2026-02-28,2026,2,Oaxaca,San Miguel Soyaltepec,2550.0,cne,sin reporte
+1053,28/02/2026,2026,2,Veracruz,Atzacan,27540.0,cne,reportado
+1054,2026-02-28,2026,2,Aguascalientes,Pabellón de Arteaga,14370.0,CNE ,reportado
+1055,28/02/2026,2026,2,Guanajuato,Yuriria,46831.45,CNE ,sin reporte
+1056,2026-02-28,2026,2,Veracruz,Altotonga,53238.42,CNE,sin reporte
+1057,28/02/2026,2026,2,Guerrero,Alcozauca de Guerrero,6180.0,CNE - datos abiertos,sin reporte
+1058,28/02/2026,2026,2,Baja California,Mexicali,812200.5,Cne,reportado
+1059,28/02/2026,2026,2,Veracruz,Tihuatlán,24740.42,CNE - datos abiertos,sin reporte
+1060,28/02/2026,2026,2,Jalisco,Juanacatlán,1594.61,CNE ,reportado
+1061,28/02/2026,2026,2,Veracruz,Nautla,11296.88,CNE,
+1062,2026-02-28,2026,2,Guanajuato,Moroleón,41655.62,cne,sin reporte
+1063,2026-02-28,2026,2,Tlaxcala,Panotla,24437.37,Cne,
+1064,28/02/2026,2026,2,Campeche,Candelaria,5680.03,cne,sin reporte
+1065,28/02/2026,2026,2,Veracruz,Tlalnelhuayocan,10860.0,cne,
+1066,28/02/2026,2026,2,Morelos,Puente de Ixtla,80901.62,CNE ,
+1067,2026-02-28,2026,2,Veracruz,Paso del Macho,N/D,Cne,
+1068,28/02/2026,2026,2,Chihuahua,Namiquipa,8625.0,Cne,reportado
+1069,2026-02-28,2026,2,Jalisco,Jilotlán de los Dolores,2405.0,CNE - datos abiertos,sin reporte
+1070,2026-02-28,2026,2,Tlaxcala,Tetla de la Solidaridad,27170.04,CNE ,
+1071,2026-02-28,2026,2,Veracruz,Mariano Escobedo,78099.0,Cne,reportado
+1072,28/02/2026,2026,2,Yucatán,Maxcanú,620.0,Cne,sin reporte
+1073,28/02/2026,2026,2,Ciudad de México,Miguel Hidalgo,100765.82,CNE - datos abiertos,reportado
+1074,2026-02-28,2026,2,México,Tultitlán,34674.59,CNE,
+1075,28/02/2026,2026,2,Sonora,Nogales,152035.0,cne,sin reporte
+1076,2026-02-28,2026,2, Chiapas ,Metapa,2590.0,cne,reportado
+1077,28/02/2026,2026,2,Jalisco,Tamazula de Gordiano,38045.7,CNE - datos abiertos,sin reporte
+1078,2026-02-28,2026,2,Puebla,Zacatlán,81463.0,CNE,sin reporte
+1079,2026-02-28,2026,2,Yucatán,Kaua,1400.0,CNE,reportado
+1080,28/02/2026,2026,2,Sinaloa,Escuinapa,54600.0,CNE ,
+1081,2026-02-28,2026,2,Michoacán,Tuxpan,31911.0,cne,
+1082,2026-02-28,2026,2,Oaxaca,Zimatlán de Álvarez,11388.0,CNE - datos abiertos,
+1083,2026-02-28,2026,2,Michoacán,Puruándiro,104390.0,CNE ,
+1084,28/02/2026,2026,2,Puebla,Tochtepec,11296.88,cne,sin reporte
+1085,28/02/2026,2026,2,Michoacán,Cotija,9158.2,CNE - datos abiertos,reportado
+1086,28/02/2026,2026,2,Puebla,Chietla,36906.87,cne,reportado
+1087,2026-02-28,2026,2,Guerrero,Xalpatláhuac,9270.0,CNE - datos abiertos,reportado
+1088,2026-02-28,2026,2,Michoacán,Peribán,22581.4,cne,sin reporte
+1089,28/02/2026,2026,2,Guanajuato,Pueblo Nuevo,13490.0,CNE ,reportado
+1090,28/02/2026,2026,2,Guerrero,Atlixtac,15840.0,Cne,reportado
+1091,28/02/2026,2026,2,Colima,Colima,138666.6,CNE,sin reporte
+1092,2026-02-28,2026,2,Puebla,San Nicolás Buenos Aires,17789.08,Cne,sin reporte
+1093,28/02/2026,2026,2,PUEBLA,Ocoyucan,61019.24,CNE - datos abiertos,reportado
+1094,2026-02-28,2026,2,Morelos,Zacatepec,52186.08,CNE ,
+1095,28/02/2026,2026,2,Chiapas,La Trinitaria,68453.0,CNE - datos abiertos,
+1096,2026-02-28,2026,2,Guerrero,Copanatoyac,14130.0,CNE ,
+1097,2026-02-28,2026,2,Veracruz,Acayucan,20781.0,CNE ,reportado
+1098,28/02/2026,2026,2, Guerrero ,Arcelia,8305.0,CNE ,reportado
+1099,2026-02-28,2026,2,Puebla,San Salvador el Verde,17975.96,CNE ,sin reporte
+1100,28/02/2026,2026,2,Guerrero,Florencio Villarreal,9735.0,Cne,
+1101,28/02/2026,2026,2,Veracruz,Ignacio de la Llave,18896.0,CNE - datos abiertos,
+1102,28/02/2026,2026,2,Guerrero,General Heliodoro Castillo,23.0,Cne,
+1103,2026-02-28,2026,2,Michoacán,Zinapécuaro,58623.63,CNE - datos abiertos,sin reporte
+1104,2026-02-28,2026,2,Guanajuato,Doctor Mora,16540.0,CNE,
+1105,28/02/2026,2026,2, Oaxaca ,El Barrio de la Soledad,11900.0,CNE ,sin reporte
+1106,28/02/2026,2026,2,Quintana Roo,Puerto Morelos,3294.0,CNE ,reportado
+1107,2026-02-28,2026,2,Sonora,Cajeme,436474.0,Cne,reportado
+1108,2026-02-28,2026,2,México,Xalatlaco,36147.0,CNE - datos abiertos,reportado
+1109,28/02/2026,2026,2,Guerrero,Atoyac de Álvarez,21994.16,cne,sin reporte
+1110,28/02/2026,2026,2,OAXACA,Santo Domingo Zanatepec,4446.04,CNE,reportado
+1111,2026-02-28,2026,2,Coahuila,torreon,965683.0,CNE,sin reporte
+1112,2026-02-28,2026,2,Querétaro,Amealco de Bonfil,65978.0,Cne,sin reporte
+1113,2026-02-28,2026,2,Oaxaca,San Andrés Teotilálpam,4020.0,Cne,reportado
+1114,2026-02-28,2026,2,Michoacán,Lázaro Cárdenas,304757.65,CNE - datos abiertos,sin reporte
+1115,28/02/2026,2026,2,Morelos,Jojutla,50314.72,Cne,
+1116,28/02/2026,2026,2,Puebla,Tecali de Herrera,30649.52,CNE,
+1117,28/02/2026,2026,2,Chihuahua,Cuauhtémoc,168185.0,CNE - datos abiertos,reportado
+1118,28/02/2026,2026,2,Chiapas,Mazapa de Madero,16434.0,Cne,
+1119,28/02/2026,2026,2,Nuevo León,Guadalupe,,CNE,sin registro en la fuente nacional
+1120,2026-02-28,2026,2,Veracruz,Cosamaloapan de Carpio,30264.0,CNE - datos abiertos,sin reporte
+1121,2026-02-28,2026,2,Veracruz,Tlacojalpan,2921.0,CNE - datos abiertos,reportado
+1122,28/02/2026,2026,2, Puebla ,Tianguismanalco,21358.33,CNE ,sin reporte
+1123,2026-02-28,2026,2,PUEBLA,Huitzilan de Serdán,8150.0,CNE,sin reporte
+1124,28/02/2026,2026,2, Michoacán ,Carácuaro,9191.0,CNE - datos abiertos,sin reporte
+1125,28/02/2026,2026,2,Yucatán,Progreso,54089.0,Cne,
+1126,2026-02-28,2026,2,Puebla,Libres,33629.66,CNE - datos abiertos,sin reporte
+1127,28/02/2026,2026,2,Chihuahua,Guadalupe,2260.0,cne,sin reporte
+1128,2026-02-28,2026,2,Hidalgo,Calnali,1286.0,CNE - datos abiertos,
+1129,28/02/2026,2026,2,Jalisco,Quitupan,10165.13,CNE ,reportado
+1130,2026-02-28,2026,2,Oaxaca,San Pedro Huilotepec,8290.0,CNE,reportado
+1131,2026-02-28,2026,2,Veracruz,Omealca,14540.0,CNE ,reportado
+1132,2026-02-28,2026,2,Puebla,Tochimilco,22469.95,CNE,sin reporte
+1133,28/02/2026,2026,2, Tlaxcala ,Calpulalpan,28244.3,CNE,reportado
+1134,2026-02-28,2026,2,Michoacán,Jungapeo,10710.0,Cne,reportado
+1135,28/02/2026,2026,2,México,Atizapán de Zaragoza,N/D,CNE - datos abiertos,sin reporte
+1136,2026-02-28,2026,2,Guerrero,Cualác,2760.0,CNE - datos abiertos,reportado
+1137,2026-02-28,2026,2,COLIMA,Villa de Álvarez,27957.9,cne,sin reporte
+1138,2026-02-28,2026,2,Guerrero,Pilcaya,3210.0,Cne,
+1139,2026-02-28,2026,2,SAN LUIS POTOSÍ,Zaragoza,200.0,cne,reportado
+1140,2026-02-28,2026,2,Puebla,Zapotitlán,13832.97,CNE ,sin reporte
+1141,28/02/2026,2026,2,Jalisco,Zapotlán el Grande,361656.79,Cne,sin reporte
+1142,2026-02-28,2026,2,Guanajuato,Apaseo el Alto,46120.0,Cne,
+1143,28/02/2026,2026,2,Guerrero,Malinaltepec,870.0,Cne,
+1144,28/02/2026,2026,2,MICHOACÁN,Marcos Castellanos,13324.45,CNE ,reportado
+1145,2026-02-28,2026,2,Guerrero,Acatepec,6060.0,CNE ,
+1146,2026-02-28,2026,2,Tlaxcala,San José Teacalco,567.0,cne,reportado
+1147,2026-02-28,2026,2,Veracruz,Villa Aldama,23922.0,Cne,
+1148,28/02/2026,2026,2,Tamaulipas,Altamira,0.0,cne,sin reporte
+1149,28/02/2026,2026,2,San Luis Potosí,Tamazunchale,7601.0,cne,reportado
+1150,28/02/2026,2026,2,Tabasco,Huimanguillo,16999.0,CNE,sin reporte
+1151,2026-02-28,2026,2,Michoacán,Pátzcuaro,254295.02,CNE - datos abiertos,sin reporte
+1152,2026-02-28,2026,2,Jalisco,San Pedro Tlaquepaque,34145.34,CNE - datos abiertos,reportado
+1153,28/02/2026,2026,2,Jalisco,Atotonilco el Alto,3550.0,CNE,reportado
+1154,2026-02-28,2026,2,Michoacán,Yurécuaro,19010.0,cne,
+1155,28/02/2026,2026,2,Veracruz,Ixtaczoquitlán,215405.4,cne,sin reporte
+1156,2026-02-28,2026,2, México ,Nextlalpan,1485.0,Cne,reportado
+1157,28/02/2026,2026,2,Yucatán,Huhí,2440.0,CNE,
+1158,2026-02-28,2026,2,Morelos,Amacuzac,14608.0,cne,sin reporte
+1159,28/02/2026,2026,2,CHIAPAS,Chamula,7820.0,CNE,reportado
+1160,2026-02-28,2026,2,Nayarit,Tecuala,20817.0,cne,
+1161,2026-02-28,2026,2,Chiapas,Tapilula,3410.0,CNE - datos abiertos,sin reporte
+1162,2026-02-28,2026,2,Veracruz,Sayula de Alemán,1455.0,Cne,
+1163,28/02/2026,2026,2,Chiapas,Pueblo Nuevo Solistahuacán,3850.0,CNE - datos abiertos,reportado
+1164,2026-02-28,2026,2,Guanajuato,Comonfort,3853.0,CNE ,
+1165,28/02/2026,2026,2,Veracruz,Fortín,109868.88,Cne,
+1166,28/02/2026,2026,2,Veracruz,Miahuatlán,5310.0,CNE - datos abiertos,
+1167,28/02/2026,2026,2,Querétaro,Tequisquiapan,79364.0,CNE ,
+1168,28/02/2026,2026,2,Chiapas,Acala,27599.0,CNE,sin reporte
+1169,2026-02-28,2026,2,Puebla,Coatzingo,9182.45,CNE ,sin reporte
+1170,2026-02-28,2026,2,Puebla,Santa Catarina Tlaltempan,12979.0,CNE ,
+1171,2026-02-28,2026,2,Tlaxcala,Yauhquemehcan,23621.54,cne,
+1172,28/02/2026,2026,2,Nayarit,Xalisco,91724.89,CNE ,reportado
+1173,28/02/2026,2026,2,Oaxaca,Ánimas Trujano,423.6,CNE ,sin reporte
+1174,28/02/2026,2026,2,Veracruz,Coacoatzintla,9190.0,Cne,
+1175,2026-02-28,2026,2,Oaxaca,San Pedro Tapanatepec,7406.6,cne,
+1176,28/02/2026,2026,2,Chiapas,Totolapa,1550.0,Cne,
+1177,2026-02-28,2026,2,Veracruz,Santiago Sochiapan,4030.0,CNE,reportado
+1178,28/02/2026,2026,2,Guanajuato,Villagrán,408283.0,CNE - datos abiertos,
+1179,28/02/2026,2026,2,Chiapas,Pijijiapan,53298.1,CNE - datos abiertos,reportado
+1180,28/02/2026,2026,2,Veracruz,Papantla,13418.06,Cne,reportado
+1181,28/02/2026,2026,2,Puebla,Epatlán,19031.92,CNE ,
+1182,2026-02-28,2026,2,Veracruz,Ixhuacán de los Reyes,8240.0,CNE - datos abiertos,
+1183,2026-02-28,2026,2,Guanajuato,San Miguel de Allende,314730.0,CNE - datos abiertos,sin reporte
+1184,28/02/2026,2026,2,Chiapas,Altamirano,"8,470.00",cne,reportado
+1185,28/02/2026,2026,2,Veracruz,Tlacotepec de Mejía,6570.0,cne,reportado
